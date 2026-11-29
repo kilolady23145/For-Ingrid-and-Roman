@@ -1,213 +1,205 @@
 {
-  "selected_id": 9,
-  "date": "2026-11-27",
+  "selected_id": 10,
+  "date": "2026-11-30",
   "category": "🌱 Science Frontier",
   "level": "US Grade 7–8 (Lexile 1050L｜CEFR B2)",
-  "title": "Farming Beyond Earth: How NASA Plans to Feed Astronauts on Mars",
-  "title_zh": "太空農場啟航：NASA 如何為未來的火星探險家打造新鮮菜單",
-  "image_caption": "Hydroponic chambers illuminate fresh strawberries and dwarf crops under specialized LED arrays designed for deep-space agriculture.（水耕生長艙在專為深空農業研發的特殊 LED 光譜照射下，孕育出鮮紅草莓與矮生作物。）",
+  "title": "Farming in Zero Gravity: NASA Launches Pioneering Space Crop System to the ISS",
+  "title_zh": "零重力太空農場啟航：NASA 最新太空作物系統登陸國際太空站",
+  "image_caption": "A Cygnus spacecraft delivers advanced plant cultivation chambers to the International Space Station, helping astronauts pioneer orbital agriculture.（天鵝座太空船向國際太空站運送先進植物培育艙，協助太空人開拓軌道農業。）",
   "paragraphs": [
     {
-      "en": "As humanity actively prepares for ambitious voyages back to the lunar surface and onward toward the desolate red plains of Mars, aerospace scientists confront a daunting logistical hurdle: keeping astronauts adequately nourished across interplanetary distances. Crew members aboard the International Space Station rely heavily on periodic cargo resupply missions carrying shelf-stable, vacuum-sealed rations; however, explorers venturing into deep space will inevitably endure years of profound isolation without any terrestrial deliveries. Over extended timeframes, packaged provisions inevitably suffer nutritional degradation and lose appealing texture. Consequently, NASA horticulturalists and bioengineers are currently pioneering sophisticated cultivation techniques designed to transform cramped spacecraft compartments into miniature, thriving greenhouses, ensuring that future crews can harvest crisp, freshly grown produce millions of miles from Earth.",
-      "zh": "隨著人類積極籌備重返月球表面、進而踏上荒涼火星赤色平原的遠大航程，航太科學家面臨著一項艱鉅的後勤挑戰：如何讓太空人在跨行星的漫長旅途中獲得充足的營養。目前國際太空站上的太空人主要仰賴定期運送的常溫真空密封補給口糧；然而，邁向深空探索的先鋒們將不可避免地面臨長達數年、沒有任何來自地球補給的極度孤立狀態。歷經長時間存放後，包裝食品的營養成分無可避免會逐漸降解，口感也會大打折扣。因此，美國國家航空暨太空總署（NASA）的園藝學家與生物工程師正開創精密的栽培技術，旨在將狹窄的太空船艙打造成生機蓬勃的微型溫室，確保未來隊員在距離地球數百萬英里之外，也能採收爽脆的新鮮蔬果。"
+      "en": "When humanity eventually journeys across millions of miles toward Mars, travelers cannot rely entirely on prepackaged rations that gradually lose vital nutrients over extended missions. Addressing this daunting obstacle, NASA has launched a pioneering space crop production system aboard Northrop Grumman's twenty-fifth Commercial Resupply Services mission (NG-25) to the International Space Station. The unmanned Cygnus spacecraft, loaded with thousands of pounds of scientific cargo, rendezvoused with the orbital laboratory to deliver cutting-edge agricultural hardware. This ambitious investigation aims to transform how astronauts cultivate fresh produce in the harsh, weightless environment of low Earth orbit, providing a sustainable foundation for long-duration interplanetary exploration.",
+      "zh": "當人類未來踏上跨越數百萬英里前往火星的漫長旅程時，太空人絕不能完全依賴預先包裝的口糧，因為這些儲備糧食在長期任務中會逐漸流失關鍵養分。為克服這項艱鉅挑戰，美國國家航空暨太空總署（NASA）藉由諾斯洛普·格魯曼第 25 次商業補給服務任務（NG-25），將開創性的太空作物生產系統送往國際太空站。裝載數千磅科研貨物的無人天鵝座太空船與軌道實驗室完成對接，交付了最尖端的農業設備。這項雄心勃勃的研究旨在改變太空人在近地軌道嚴酷且失重的環境中培育新鮮農作物的方式，為長期星際探索奠定永續基礎。"
     },
     {
-      "en": "Cultivating lush vegetation in the unforgiving environment of microgravity requires overcoming severe physical limitations that never exist on our home planet. Without gravity to distribute moisture evenly through soil and guide subterranean root architecture, agricultural engineers must deploy specialized hydroponic and aeroponic delivery systems that directly mist suspended roots with water and mineral solutions. Furthermore, artificial LED lighting arrays must be meticulously calibrated to maximize photosynthetic efficiency while minimizing overall electrical consumption. Recent spaceflight trials have illuminated promising candidate crops, including compact dwarf tomatoes, nutrient-dense leafy greens, and succulent strawberries. These vibrant additions supply vital dietary fiber, essential vitamins, and cellular antioxidants that cannot remain completely stable in prepackaged meals over multiple years.",
-      "zh": "在微重力這種嚴苛環境中培育茂盛植被，必須克服在我們母星上從未出現過的嚴峻物理限制。在沒有重力引導水分均勻滲透土壤、亦無法規範地下根系生長方向的情況下，農業工程師必須部署專門的水耕與氣霧耕輸送系統，將水分與礦物養分以細霧形式直接噴灑於懸空的根部。此外，人工 LED 照明陣列必須經過精密校準，在將耗電量降至最低的同時，將光合作用效率推向極致。近期的太空飛行測試凸顯了幾種極具潛力的候選作物，包括精巧的矮生番茄、高營養密度的綠葉蔬菜以及多汁的草莓。這些生機盎然的農產能補充膳食纖維、必需維生素以及細胞抗氧化劑，而這些關鍵營養在長年存放的預包裝口糧中是無法長時間維持穩定的。"
+      "en": "Cultivating vegetation without terrestrial soil or gravity requires sophisticated engineering and automated precision. Within the station's specialized growth chambers, botanical specimens thrive under tailored light-emitting diode arrays that simulate natural sunlight wavelengths while conserving precious electricity. In microgravity, fluids behave irregularly, refusing to flow downward toward root systems; consequently, specialized porous membranes deliver moisture and essential minerals directly to roots through capillary action rather than conventional irrigation. Simultaneously, integrated sensors meticulously monitor ambient humidity, carbon dioxide concentrations, and ambient temperature, enabling autonomous adjustments that sustain optimal photosynthetic efficiency throughout each developmental stage.",
+      "zh": "在缺乏地球土壤或重力的環境中種植植物，需要極為精密的工程技術與自動化調節。在太空站的專用植物生長艙內，植物樣本在量身打造的 LED 陣列下蓬勃生長，這些燈光模擬自然陽光波長，同時節省寶貴的電能。在微重力環境下，液體的流動極不規則，不會自然向下滲入根系；因此，特製的多孔薄膜藉由毛細現象將水分與必需礦物質直接輸送至根部，取代傳統灌溉。與此同時，內建感測器嚴密監控環境濕度、二氧化碳濃度與周遭溫度，讓系統能自主調節，維持植物在各生長階段的最佳光合作用效率。"
     },
     {
-      "en": "Beyond providing fundamental biological sustenance, researchers increasingly emphasize that fresh botanicals deliver profound psychological benefits for isolated spacefarers navigating the void. Sustained behavioral monotony and persistent sensory deprivation represent serious threats to crew mental health during multi-year interplanetary expeditions. Regularly tending living flora introduces dynamic foliage, vivid natural pigmentation, and rich earthy aromas into an otherwise sterile, mechanical cabin environment. Behavioral scientists observe that the daily routine of nurturing fragile seedlings bolsters emotional resilience and combats pervasive fatigue, providing astronauts with an indispensable sensory tether to the living terrestrial biosphere they left behind.",
-      "zh": "除了提供基礎的生理營養支持，研究人員愈發強調新鮮植物能為穿梭於虛空之中的孤獨太空人帶來深遠的心理助益。在為期數年的跨行星探險期間，長期的生活單調與持續的感官剝奪，對機組人員的心靈健康構成了嚴重威脅。規律照料具有生命的植物，能為原本冰冷、機械化且無菌的太空艙注入生動的枝葉、鮮豔的自然色彩與濃郁的泥土芬芳。行為科學家觀察發現，日常細心呵護脆弱幼苗的過程能顯著增強心理韌性並排解無所不在的疲勞感，為太空人提供一條不可或缺的感官紐帶，維繫著他們與身後生機盎然的地球生物圈之間的連結。"
+      "en": "Beyond mechanical hurdles, researchers are investigating the profound biological stresses that cosmic radiation and microgravity inflict upon plant physiology. Previous space botany trials revealed that cosmic stressors frequently trigger anomalous cellular defenses, which can disrupt standard genetic expression and stunt growth. By contrasting orbital specimens against identical terrestrial control groups on Earth, NASA scientists can pinpoint specific genetic adaptations that enable crops to withstand cosmic perils. The current experiment evaluates novel dwarf varieties engineered to maximize caloric and nutritional yields within confined volumes, ensuring crew members receive indispensable antioxidants without exhausting restricted cabin resources.",
+      "zh": "除了機械層面的挑戰，研究人員也正深入探討宇宙輻射與微重力對植物生理造成的深刻生理壓力。過往的太空植物學試驗顯示，宇宙壓力源經常誘發異常的細胞防禦反應，進而擾亂正常的基因表現並阻礙植株生長。藉由將軌道上的樣本與地球上完全相同的地面對照組進行比對，NASA 科學家能精確找出讓作物耐受宇宙危害的特定基因適應特徵。本次實驗評估了新培育的矮生品種，這些品種經過特殊設計，能在受限空間內大幅提升熱量與營養產出，確保組員在不耗盡有限艙內資源的前提下，獲得不可或缺的抗氧化物質。"
     },
     {
-      "en": "Nevertheless, perfecting extraterrestrial agriculture remains a challenging endeavor fraught with intricate biological complexities. Scientists must rigorously investigate how long-term exposure to cosmic radiation alters plant genetics and microbial dynamics inside sealed atmospheres. Despite these daunting obstacles, the technological breakthroughs harvested from space farming promise extraordinary dividends here on Earth. By engineering closed-loop, resource-efficient agricultural systems capable of flourishing under extreme spacecraft constraints, researchers are simultaneously pioneering revolutionary vertical farming methods that could alleviate severe food scarcity and conserve critical freshwater in drought-stricken regions across our warming globe.",
-      "zh": "儘管如此，完善外星農業仍是一項充滿錯綜複雜生物難題的艱鉅任務。科學家必須嚴格探究長期暴露於宇宙輻射下，會如何改變植物基因以及封閉大氣環境中的微生物動態。儘管阻礙重重，從太空農業研發中所獲取的技術突破，卻有望為地球帶來非凡的回饋與效益。透過打造能在極端太空船限制下蓬勃運作的閉環、高資源效率農業系統，研究人員也正同步開創革命性的垂直農法，這將有助於緩解嚴重的糧食匱乏問題，並為我們日益暖化的地球上遭受乾旱侵襲的地區節省極為珍貴的淡水資源。"
+      "en": "Ultimately, the implications of this extraterrestrial research extend far beyond deep-space voyaging. Developing closed-loop farming systems that drastically reduce water consumption, optimize artificial illumination, and eliminate synthetic pesticides provides valuable insights for fragile agricultural ecosystems facing climate turbulence on Earth. Discoveries gleaned in orbit could revolutionize indoor vertical farming, bolster urban food security, and help nourish arid regions vulnerable to devastating droughts. As humanity reaches outward toward neighboring worlds, the humble seeds germinating aboard the space station demonstrate that flourishing in the cosmos begins with safeguarding sustainability both among the stars and right at home.",
+      "zh": "最終，這項地外科研的深遠意涵遠遠超越了深空航行本身。研發能大幅減少水資源消耗、最佳化人工照明並消除化學農藥的封閉循環農業系統，為地球上正面臨氣候動盪的脆弱農業生態系提供了極具價值的啟示。從軌道實驗中獲取的寶貴知識，有望徹底革新室內垂直農業、強化城市糧食安全，並協助滋養極易遭遇毀滅性乾旱的乾旱地區。當人類朝著鄰近星球邁步探索之際，在太空站內萌芽的謙遜種子證明了一件事：在宇宙中繁榮茁壯，始於守護群星間與地球家園的雙重永續。"
     }
   ],
   "vocabulary": {
-    "hurdle": {
-      "word": "hurdle",
-      "syllables": "hur·dle",
-      "pos": "n. 名詞",
-      "zh": "障礙；難關",
-      "explanation": "指達成特定目標前必須克服的困難或挑戰，常比喻抽象難題。",
-      "example": "Overcoming the communication delay is a major hurdle for deep-space missions."
+    "daunting": {
+      "word": "daunting",
+      "syllables": "daunt·ing",
+      "pos": "adj. 形容詞",
+      "zh": "令人生畏的；艱鉅的",
+      "explanation": "形容任務極度困難或令人感到畏縮，常用於描述龐大科技挑戰。",
+      "example": "Preparing for a multi-year voyage to Mars presents a daunting engineering obstacle."
     },
-    "degradation": {
-      "word": "degradation",
-      "syllables": "deg·ra·da·tion",
-      "pos": "n. 名詞",
-      "zh": "退化；降解",
-      "explanation": "指品質、強度或營養價值隨時間或環境因素逐漸衰退的過程。",
-      "example": "Exposure to high heat accelerated the degradation of the vitamins in the food."
+    "sustainable": {
+      "word": "sustainable",
+      "syllables": "sus·tain·a·ble",
+      "pos": "adj. 形容詞",
+      "zh": "永續的；能持續發展的",
+      "explanation": "指資源使用能在不耗盡物質或損害環境的前提下長期維持。",
+      "example": "Engineers are designing sustainable life-support systems for deep space habitats."
     },
-    "cultivation": {
-      "word": "cultivation",
-      "syllables": "cul·ti·va·tion",
-      "pos": "n. 名詞",
-      "zh": "耕作；栽培",
-      "explanation": "指有計畫地整地、播種並照料植物以促進其生長的農業過程。",
-      "example": "The successful cultivation of crops in arid climates requires precise irrigation."
+    "sophisticated": {
+      "word": "sophisticated",
+      "syllables": "so·phis·ti·cat·ed",
+      "pos": "adj. 形容詞",
+      "zh": "複雜精密的；先進的",
+      "explanation": "指設備、系統或技術高度發展且構造精密細緻。",
+      "example": "The laboratory relies on sophisticated instruments to record tiny biological shifts."
     },
-    "limitations": {
-      "word": "limitation",
-      "syllables": "lim·i·ta·tion",
-      "pos": "n. 名詞",
-      "zh": "限制；局限",
-      "explanation": "指阻礙行動、能力或發展的條件或邊界，文中指微重力環境的阻礙。",
-      "example": "Engineers designed a compact greenhouse to bypass the physical limitations of the station."
+    "consequently": {
+      "word": "consequently",
+      "syllables": "con·se·quent·ly",
+      "pos": "adv. 副詞",
+      "zh": "結果；因此",
+      "explanation": "因果連接副詞，用來引出前述原因所自然產生的具體結果。",
+      "example": "Water does not flow downward in orbit; consequently, scientists designed root membranes."
     },
-    "calibrated": {
-      "word": "calibrate",
-      "syllables": "cal·i·brate",
+    "meticulously": {
+      "word": "meticulously",
+      "syllables": "me·tic·u·lous·ly",
+      "pos": "adv. 副詞",
+      "zh": "一絲不苟地；極其細心地",
+      "explanation": "描述處理工作或觀察數據時非常仔細、注意微小細節。",
+      "example": "Technicians meticulously calibrated the sensors to detect slight fluctuations in oxygen."
+    },
+    "autonomous": {
+      "word": "autonomous",
+      "syllables": "au·ton·o·mous",
+      "pos": "adj. 形容詞",
+      "zh": "自主的；自動調節的",
+      "explanation": "指機械、裝置或系統不需外在人工干預即可自行運作與決策。",
+      "example": "The growth chamber employs autonomous controls to manage light cycles."
+    },
+    "optimal": {
+      "word": "optimal",
+      "syllables": "op·ti·mal",
+      "pos": "adj. 形容詞",
+      "zh": "最佳的；最適當的",
+      "explanation": "指在特定條件限制下能夠產生最佳成效或最高效率的狀態。",
+      "example": "The greenhouse must maintain optimal humidity for delicate seedling growth."
+    },
+    "profound": {
+      "word": "profound",
+      "syllables": "pro·found",
+      "pos": "adj. 形容詞",
+      "zh": "深遠的；深刻的",
+      "explanation": "形容影響力巨大、意味深長，或某種程度極其顯著。",
+      "example": "Weightlessness has a profound influence on how fluids move within plant stems."
+    },
+    "anomalous": {
+      "word": "anomalous",
+      "syllables": "a·nom·a·lous",
+      "pos": "adj. 形容詞",
+      "zh": "異常的；不合常規的",
+      "explanation": "指與標準模式、預期或常規規律不同的特殊現象。",
+      "example": "The botanists detected anomalous cell division patterns caused by cosmic rays."
+    },
+    "pinpoint": {
+      "word": "pinpoint",
+      "syllables": "pin·point",
       "pos": "v. 動詞",
-      "zh": "精密校準；精確調整",
-      "explanation": "指對儀器或光譜等參數進行微調，以達到最佳準確度或工作效能。",
-      "example": "The sensors were carefully calibrated before the scientific experiment commenced."
-    },
-    "efficiency": {
-      "word": "efficiency",
-      "syllables": "ef·fi·cien·cy",
-      "pos": "n. 名詞",
-      "zh": "效率；功效",
-      "explanation": "指以最少的能源、時間或資源換取最大產出或效果的能力。",
-      "example": "Modern solar panels operate with much greater electrical efficiency than older models."
-    },
-    "sustenance": {
-      "word": "sustenance",
-      "syllables": "sus·te·nance",
-      "pos": "n. 名詞",
-      "zh": "營養補給；生計",
-      "explanation": "指維持生命或健康所必需的食物、養分或支持來源。",
-      "example": "The stranded hikers carried enough dried food to provide adequate sustenance for a week."
-    },
-    "deprivation": {
-      "word": "deprivation",
-      "syllables": "dep·ri·va·tion",
-      "pos": "n. 名詞",
-      "zh": "剝奪；匱乏",
-      "explanation": "指長期缺少某種生活必需品或感官刺激（如色彩、聲音）的狀態。",
-      "example": "Extended sensory deprivation in dark chambers can disrupt human cognitive function."
-    },
-    "resilience": {
-      "word": "resilience",
-      "syllables": "re·sil·ience",
-      "pos": "n. 名詞",
-      "zh": "心理韌性；復原力",
-      "explanation": "指遭遇打擊、壓力或困境後迅速調適並恢復元氣的心理素質。",
-      "example": "Team activities during long isolation help build emotional resilience among scientists."
+      "zh": "精準指出；準確查明",
+      "explanation": "準確查明問題、特徵或位置所在，常用於科研分析。",
+      "example": "Careful experiments allow scientists to pinpoint the exact genes regulating drought tolerance."
     },
     "indispensable": {
       "word": "indispensable",
       "syllables": "in·dis·pen·sa·ble",
       "pos": "adj. 形容詞",
-      "zh": "不可或缺的；必需的",
-      "explanation": "表示極為重要、絕對不能缺少的人事物，具不可替代性。",
-      "example": "Fresh water and breathable oxygen are indispensable assets for space habitation."
+      "zh": "不可或缺的；絕對必要的",
+      "explanation": "指對某項運作、生存或目標達成極度重要，絕不可缺少。",
+      "example": "Fresh vegetables supply indispensable vitamins that prevent disease during long spaceflights."
     },
-    "fraught": {
-      "word": "fraught",
-      "syllables": "fraught",
-      "pos": "adj. 形容詞",
-      "zh": "充滿（危險或困難）的",
-      "explanation": "多與介係詞 with 連用，形容情勢伴隨大量令人擔憂的阻礙或風險。",
-      "example": "The deep-sea drilling mission was fraught with technical complications and bad weather."
-    },
-    "dynamics": {
-      "word": "dynamics",
-      "syllables": "dy·nam·ics",
+    "implications": {
+      "word": "implications",
+      "syllables": "im·pli·ca·tions",
       "pos": "n. 名詞",
-      "zh": "動態變化；動力學",
-      "explanation": "指系統內部多種相互作用力量或生命體相互影響的演變過程。",
-      "example": "Researchers tracked the population dynamics of bacteria living within the water tanks."
+      "zh": "深遠影響；隱含意義",
+      "explanation": "常作複數，指某項行動或發現可能產生的潛在結果或連帶效應。",
+      "example": "The success of the experiment carries important implications for global agriculture."
     },
-    "dividends": {
-      "word": "dividend",
-      "syllables": "div·i·dend",
-      "pos": "n. 名詞",
-      "zh": "附帶效益；紅利",
-      "explanation": "比喻因前期努力、投資或科技研發而在日後獲得的額外豐厚回報。",
-      "example": "Investing in early STEM education pays long-term dividends for future technological innovation."
-    },
-    "alleviate": {
-      "word": "alleviate",
-      "syllables": "al·le·vi·ate",
-      "pos": "v. 動詞",
-      "zh": "減輕；緩解",
-      "explanation": "指使痛苦、嚴重問題、缺乏或負擔變得較容易承受或降低嚴重度。",
-      "example": "The new reservoir was constructed to alleviate severe water shortages in the dry valley."
+    "gleaned": {
+      "word": "gleaned",
+      "syllables": "gleaned",
+      "pos": "v. 動詞 (過去分詞)",
+      "zh": "獲取；費心蒐集而來",
+      "explanation": "指經過耐心探索或仔細分析後，慢慢收集或領悟出有價值知識。",
+      "example": "Valuable knowledge gleaned from orbital trials will assist indoor farmers across the globe."
     }
   },
   "quiz": [
     {
-      "question": "1. What is the central idea of the passage?",
+      "question": "1. What is the central idea of the article?",
       "options": [
-        "A. NASA has developed a new prepackaged diet that can completely replace fresh food on Mars.",
-        "B. Advanced space agricultural techniques are vital for providing nutrition and psychological well-being during deep-space travel, while offering Earth-based farming solutions.",
-        "C. Severe cosmic radiation will permanently prevent astronauts from growing any leafy crops beyond low-Earth orbit.",
-        "D. Hydroponic farming has fully resolved all logistical obstacles associated with establishing human colonies on the Moon."
-      ],
-      "answer": 1,
-      "explanation": "全文主旨闡述太空農業對於太空人長期航行的生理營養、心理調適不可或缺，且其技術回饋還能協助解決地球上的缺糧與缺水難題，因此選項 B 最能完整概括主旨。"
-    },
-    {
-      "question": "2. According to paragraph 2, why must agricultural engineers deploy specialized aeroponic or hydroponic systems in microgravity?",
-      "options": [
-        "A. Because prepackaged soil is too heavy and flammable to transport into space.",
-        "B. Because artificial LED lights do not illuminate traditional soil effectively.",
-        "C. Because microgravity prevents moisture from moving evenly through soil and guiding root growth.",
-        "D. Because microgravity causes earthworms and beneficial soil bacteria to mutate aggressively."
-      ],
-      "answer": 2,
-      "explanation": "根據第二段第二句「Without gravity to distribute moisture evenly through soil and guide subterranean root architecture...」，正是因為缺少重力使水分無法在土壤中均勻分佈且無法引導根系生長，才必須使用水耕或氣霧耕系統，故選 C。"
-    },
-    {
-      "question": "3. As used in paragraph 3, what does the word 'indispensable' most nearly mean?",
-      "options": [
-        "A. Essential",
-        "B. Fragile",
-        "C. Temporary",
-        "D. Decorative"
+        "A. NASA launched a pioneer space crop system to develop sustainable orbital agriculture and address agricultural challenges on Earth.",
+        "B. Astronauts aboard the ISS rely exclusively on prepackaged rations because cultivating edible plants in orbit has proven impossible.",
+        "C. The commercial space industry has replaced government agencies in funding all deep-space agricultural experiments.",
+        "D. Earthbound vertical farms are relocating completely to outer space to avoid climate turbulence and drought."
       ],
       "answer": 0,
-      "explanation": "在第三段末句中，「indispensable sensory tether」意指植物是太空人與地球生物圈之間「絕對不可或缺的」感官紐帶。Essential 意為「絕對必要的、不可缺少的」，與原意最為貼近。"
+      "explanation": "本文的核心主旨是 NASA 透過 NG-25 任務發送開創性太空作物培育系統，除了為長期太空任務建立永續糧食供應，更能為地球農業提供解決方案。"
     },
     {
-      "question": "4. Based on the passage, what can be inferred about the limitations of prepackaged rations on a multi-year Mars mission?",
+      "question": "2. According to paragraph 2, how does the specialized growth chamber deliver water to plant roots without gravity?",
       "options": [
-        "A. They completely spoil and become toxic within the first few weeks of flight.",
-        "B. They degrade in essential nutritional value and fail to fulfill crew members' psychological sensory needs over time.",
-        "C. They require more electrical energy to refrigerate than cultivating fresh produce requires.",
-        "D. They will be entirely discarded because astronauts prefer eating dehydrated algae cakes."
+        "A. By spraying heavy downward showers of liquid at set intervals",
+        "B. By using specialized porous membranes that utilize capillary action",
+        "C. By spinning the entire orbital station to generate artificial gravity",
+        "D. By depending on astronaut crew members to manually pour water daily"
       ],
       "answer": 1,
-      "explanation": "綜合第一段（長時間放置包裝口糧會面臨營養降解）、第二段末（維生素與抗氧化劑無法多年維持穩定）與第三段（單調太空生活需要植物帶來感官與心理撫慰），可推論預包裝食品隨時間會流失關鍵營養，且無法滿足心理感官需求，故選 B。"
+      "explanation": "根據第二段說明，在微重力下液體無法向下流動，因此系統利用特製的多孔薄膜（porous membranes）藉由毛細現象（capillary action）將水分直接導引至植物根部。"
     },
     {
-      "question": "5. What is the primary rhetorical purpose of paragraph 4?",
+      "question": "3. Which word is closest in meaning to 'anomalous' as used in paragraph 3?",
       "options": [
-        "A. To argue that space research is far too expensive to justify continuing in the 21st century.",
-        "B. To acknowledge persistent scientific hurdles while demonstrating how space farming innovation directly benefits terrestrial sustainability.",
-        "C. To list every genetic mutation that cosmic radiation creates in strawberry seeds.",
-        "D. To demonstrate that vertical farming in cities was developed long before NASA considered space travel."
+        "A. Predictable",
+        "B. Irregular",
+        "C. Beneficial",
+        "D. Artificial"
       ],
       "answer": 1,
-      "explanation": "第四段前半段點出太空農業仍面臨輻射與密閉微生物等挑戰（acknowledge obstacles），後半段則指出研發出的節水閉環技術能為地球乾旱地區帶來糧食安全等實質好處（terrestrial sustainability），故選 B。"
+      "explanation": "在第三段中，「anomalous」意指「異常的、不合常規的」，與「irregular（不規則的、反常的）」意思最為相近。"
     },
     {
-      "question": "6. According to paragraph 3, how does the act of tending living flora alleviate the psychological strain on astronauts?",
+      "question": "4. What can be inferred about the reason researchers compare space crops with terrestrial control groups?",
       "options": [
-        "A. It replaces the rigorous physical exercise required on the spacecraft.",
-        "B. It introduces natural aromas, colors, and nurturing routines that combat monotony and sensory deprivation.",
-        "C. It allows astronauts to generate their own personal oxygen tanks without spacecraft scrubbers.",
-        "D. It eliminates all feelings of homesickness by convincing crew members they never left Earth."
+        "A. They want to eliminate plants entirely from future missions to save cabin space.",
+        "B. Earth-grown crops are inferior in nutritional content compared to zero-gravity crops.",
+        "C. Isolating the specific biological changes caused by microgravity and radiation requires a baseline comparison.",
+        "D. NASA intends to sell space-grown vegetables in international grocery markets."
+      ],
+      "answer": 2,
+      "explanation": "文中指出科學家將太空樣本與地球上的對照組比對，目的是為了精準找出因太空環境（輻射與微重力）所誘發的特殊基因變化，因此對照組是作為比對基準不可或缺的設計。"
+    },
+    {
+      "question": "5. What is the primary organizational purpose of the final paragraph?",
+      "options": [
+        "A. To provide detailed chemical formulas of the nutrients used in space farming",
+        "B. To connect outer-space technological innovations with practical terrestrial benefits",
+        "C. To critique the high financial cost of uncrewed commercial resupply launches",
+        "D. To list the biographical backgrounds of the botanists working at NASA"
       ],
       "answer": 1,
-      "explanation": "第三段第三、四句明確指出，照料植物帶來了生動枝葉、自然色彩與泥土香氣，能打破冰冷單調的環境，呵護幼苗的日常常規更能增強心理韌性並排解感官匱乏與疲倦，故選 B。"
+      "explanation": "第四段旨在深化主題，將軌道農業技術（如節水、省電、無農藥封閉系統）與解決地球面臨的氣候動盪及糧食安全問題相互連結，展現其對地球的具體助益。"
+    },
+    {
+      "question": "6. According to the text, what causes cosmic stressors to disrupt plant growth in space?",
+      "options": [
+        "A. Excessive sunlight burning the leaves inside orbital modules",
+        "B. Cosmic radiation and microgravity triggering unusual cellular defense reactions",
+        "C. Cold atmospheric drafts entering through opened airlocks",
+        "D. Harmful synthetic pesticides leaking into automated water systems"
+      ],
+      "answer": 1,
+      "explanation": "第三段明確指出，宇宙輻射與微重力帶來的生理壓力常會觸發植物異常的細胞防禦機制（anomalous cellular defenses），進而干擾基因表現並阻礙植株正常生長。"
     }
   ],
-  "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/bps/space-crops/SpaceCrops_thanksgiving.jpg?w=1366&#038;h=618&#038;fit=clip",
-  "source_url": "https://science.nasa.gov/directorates/smd/nasa-eyes-crop-candidates-for-future-menus/",
+  "image_url": "https://images-assets.nasa.gov/image/jsc2026e415098/jsc2026e415098~large.jpg?w=1920&#038;h=1080&#038;fit=clip&#038;crop=faces%2Cfocalpoint",
+  "source_url": "https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research/",
   "cloud_audio": {
     "cloud_uk_male": {
       "label": "🇬🇧 雲端真人級｜UK English Male (英式男主播)",
