@@ -1,205 +1,213 @@
 {
-  "selected_id": 10,
-  "date": "2026-11-30",
-  "category": "🌱 Science Frontier",
+  "selected_id": 6,
+  "date": "2026-12-02",
+  "category": "🧬 Science Frontier",
   "level": "US Grade 7–8 (Lexile 1050L｜CEFR B2)",
-  "title": "Farming in Zero Gravity: NASA Launches Pioneering Space Crop System to the ISS",
-  "title_zh": "零重力太空農場啟航：NASA 最新太空作物系統登陸國際太空站",
-  "image_caption": "A Cygnus spacecraft delivers advanced plant cultivation chambers to the International Space Station, helping astronauts pioneer orbital agriculture.（天鵝座太空船向國際太空站運送先進植物培育艙，協助太空人開拓軌道農業。）",
+  "title": "NASA Launches Open-Source AI Model to Unlock Space Biology and Human Medicine",
+  "title_zh": "NASA 推出開源人工智慧模型 BridgeRNA 解密太空生物學與地球醫學新紀元",
+  "image_caption": "NASA's newly launched BridgeRNA AI model analyzes spaceflight biological data to help researchers protect astronaut health and revolutionize terrestrial medicine. / NASA 最新推出的 BridgeRNA 人工智慧模型分析太空飛行生物數據，協助研究人員保護太空人健康並改寫地球醫學。",
   "paragraphs": [
     {
-      "en": "When humanity eventually journeys across millions of miles toward Mars, travelers cannot rely entirely on prepackaged rations that gradually lose vital nutrients over extended missions. Addressing this daunting obstacle, NASA has launched a pioneering space crop production system aboard Northrop Grumman's twenty-fifth Commercial Resupply Services mission (NG-25) to the International Space Station. The unmanned Cygnus spacecraft, loaded with thousands of pounds of scientific cargo, rendezvoused with the orbital laboratory to deliver cutting-edge agricultural hardware. This ambitious investigation aims to transform how astronauts cultivate fresh produce in the harsh, weightless environment of low Earth orbit, providing a sustainable foundation for long-duration interplanetary exploration.",
-      "zh": "當人類未來踏上跨越數百萬英里前往火星的漫長旅程時，太空人絕不能完全依賴預先包裝的口糧，因為這些儲備糧食在長期任務中會逐漸流失關鍵養分。為克服這項艱鉅挑戰，美國國家航空暨太空總署（NASA）藉由諾斯洛普·格魯曼第 25 次商業補給服務任務（NG-25），將開創性的太空作物生產系統送往國際太空站。裝載數千磅科研貨物的無人天鵝座太空船與軌道實驗室完成對接，交付了最尖端的農業設備。這項雄心勃勃的研究旨在改變太空人在近地軌道嚴酷且失重的環境中培育新鮮農作物的方式，為長期星際探索奠定永續基礎。"
+      "en": "As humanity stands on the precipice of long-duration space travel toward the Moon and Mars, space agencies face a formidable biological dilemma: protecting the human body from harsh cosmic radiation and microgravity. To conquer this complex hurdle, NASA has officially launched BridgeRNA, a groundbreaking open-source machine learning foundation model trained on vast biological datasets gathered over decades of microgravity research. This sophisticated artificial intelligence system allows researchers to decipher intricate genetic responses with unprecedented speed. By illuminating how living organisms adapt to extreme cosmic environments, this pioneering technology effectively bridges the historical divide between deep-space biology and advanced terrestrial medicine.",
+      "zh": "當人類即將踏上通往月球與火星的長期太空旅行之際，太空機構正面臨一個嚴峻的生物學困境：如何保護人體免受惡劣的宇宙輻射與微重力傷害。為了克服這一複雜障礙，美國國家航空暨太空總署（NASA）正式推出了 BridgeRNA，這是一個突破性的開源機器學習基底模型，利用數十年來微重力研究累積的龐大生物數據集訓練而成。這套先進的人工智慧系統使研究人員能夠以前所未有的速度解析複雜的基因反應。透過闡明生物體如何適應極端宇宙環境，這項前瞻技術有效架起了深空生物學與先進地球醫學之間的歷史橋樑。"
     },
     {
-      "en": "Cultivating vegetation without terrestrial soil or gravity requires sophisticated engineering and automated precision. Within the station's specialized growth chambers, botanical specimens thrive under tailored light-emitting diode arrays that simulate natural sunlight wavelengths while conserving precious electricity. In microgravity, fluids behave irregularly, refusing to flow downward toward root systems; consequently, specialized porous membranes deliver moisture and essential minerals directly to roots through capillary action rather than conventional irrigation. Simultaneously, integrated sensors meticulously monitor ambient humidity, carbon dioxide concentrations, and ambient temperature, enabling autonomous adjustments that sustain optimal photosynthetic efficiency throughout each developmental stage.",
-      "zh": "在缺乏地球土壤或重力的環境中種植植物，需要極為精密的工程技術與自動化調節。在太空站的專用植物生長艙內，植物樣本在量身打造的 LED 陣列下蓬勃生長，這些燈光模擬自然陽光波長，同時節省寶貴的電能。在微重力環境下，液體的流動極不規則，不會自然向下滲入根系；因此，特製的多孔薄膜藉由毛細現象將水分與必需礦物質直接輸送至根部，取代傳統灌溉。與此同時，內建感測器嚴密監控環境濕度、二氧化碳濃度與周遭溫度，讓系統能自主調節，維持植物在各生長階段的最佳光合作用效率。"
+      "en": "At its scientific core, BridgeRNA utilizes advanced computational algorithms to analyze complex molecular sequences, focusing specifically on ribonucleic acid (RNA)—the vital cellular messenger that governs gene expression. When living tissues endure the severe environmental stresses of spaceflight, their cellular pathways alter dramatically to compensate for physiological strain. BridgeRNA meticulously evaluates millions of genetic sequences, identifying subtle structural modifications and regulatory patterns that traditional analytical methods frequently overlook. Consequently, scientists can now accurately simulate cellular behavior under extreme stress, predicting potential tissue degradation during prolonged space missions without relying solely on expensive physical experiments.",
+      "zh": "在科學核心運作上，BridgeRNA 利用先進的計算演算法來分析複雜的分子序列，特別聚焦於核糖核酸（RNA）——調節基因表達的關鍵細胞信使。當活體組織承受太空飛行嚴酷的環境壓力時，其細胞路徑會發生劇烈改變以補償生理負擔。BridgeRNA 縝密地評估數百萬個基因序列，找出傳統分析方法經常忽略的微小結構變異與調節模式。因此，科學家現在能夠準確模擬極端壓力下的細胞行為，預測長期太空任務期間可能的組織退化，而無需完全依賴昂貴的實體實驗。"
     },
     {
-      "en": "Beyond mechanical hurdles, researchers are investigating the profound biological stresses that cosmic radiation and microgravity inflict upon plant physiology. Previous space botany trials revealed that cosmic stressors frequently trigger anomalous cellular defenses, which can disrupt standard genetic expression and stunt growth. By contrasting orbital specimens against identical terrestrial control groups on Earth, NASA scientists can pinpoint specific genetic adaptations that enable crops to withstand cosmic perils. The current experiment evaluates novel dwarf varieties engineered to maximize caloric and nutritional yields within confined volumes, ensuring crew members receive indispensable antioxidants without exhausting restricted cabin resources.",
-      "zh": "除了機械層面的挑戰，研究人員也正深入探討宇宙輻射與微重力對植物生理造成的深刻生理壓力。過往的太空植物學試驗顯示，宇宙壓力源經常誘發異常的細胞防禦反應，進而擾亂正常的基因表現並阻礙植株生長。藉由將軌道上的樣本與地球上完全相同的地面對照組進行比對，NASA 科學家能精確找出讓作物耐受宇宙危害的特定基因適應特徵。本次實驗評估了新培育的矮生品種，這些品種經過特殊設計，能在受限空間內大幅提升熱量與營養產出，確保組員在不耗盡有限艙內資源的前提下，獲得不可或缺的抗氧化物質。"
+      "en": "Engineering this transformative platform presented substantial technical and logistical obstacles for NASA’s bioinformaticians. Researchers had to painstakingly integrate disparate biological datasets collected across diverse missions—ranging from early Space Shuttle flights to contemporary International Space Station experiments—into a standardized format. Furthermore, committing to an open-source framework required rigorous algorithmic testing to ensure maximum accuracy while democratizing access for global research institutions. Project leaders emphasize that public access accelerates discovery, enabling international laboratories to contribute raw genomic data, refine predictive accuracy, and uncover hidden biological mechanisms that a single research team might never detect alone.",
+      "zh": "對 NASA 的生物資訊學家而言，開發這項具變革性的平台帶來了重大技術與後勤挑戰。研究人員必須辛苦地將數十年來從各式任務（從早期的太空梭飛行到現代的國際太空站實驗）收集到的差異極大的生物數據集整合為標準化格式。此外，致力於開源架構需要進行嚴格的演算法測試，以確保最大準確性，同時實現全球研究機構的資源民主化。計畫領導者強調，開放大眾取得能加速科學發現，讓國際實驗室得以貢獻原始基因組數據、提升預測精確度，並揭示單一研究團隊無法獨自發現的隱藏生物機制。"
     },
     {
-      "en": "Ultimately, the implications of this extraterrestrial research extend far beyond deep-space voyaging. Developing closed-loop farming systems that drastically reduce water consumption, optimize artificial illumination, and eliminate synthetic pesticides provides valuable insights for fragile agricultural ecosystems facing climate turbulence on Earth. Discoveries gleaned in orbit could revolutionize indoor vertical farming, bolster urban food security, and help nourish arid regions vulnerable to devastating droughts. As humanity reaches outward toward neighboring worlds, the humble seeds germinating aboard the space station demonstrate that flourishing in the cosmos begins with safeguarding sustainability both among the stars and right at home.",
-      "zh": "最終，這項地外科研的深遠意涵遠遠超越了深空航行本身。研發能大幅減少水資源消耗、最佳化人工照明並消除化學農藥的封閉循環農業系統，為地球上正面臨氣候動盪的脆弱農業生態系提供了極具價值的啟示。從軌道實驗中獲取的寶貴知識，有望徹底革新室內垂直農業、強化城市糧食安全，並協助滋養極易遭遇毀滅性乾旱的乾旱地區。當人類朝著鄰近星球邁步探索之際，在太空站內萌芽的謙遜種子證明了一件事：在宇宙中繁榮茁壯，始於守護群星間與地球家園的雙重永續。"
+      "en": "The ultimate significance of BridgeRNA extends far beyond assisting astronauts during interplanetary voyages. By discovering how cells repair damaged genetic material under cosmic stress, medical researchers on Earth can leverage these insights to develop targeted treatments for severe human illnesses, such as cardiovascular disease, radiation-induced cellular damage, and age-related muscle degeneration. As NASA prepares for ambitious future missions, this accessible AI tool serves as a compelling reminder that exploring space consistently generates invaluable biomedical breakthroughs at home. Ultimately, learning how living organisms thrive among the stars may unlock the secrets to safeguarding human health across our planet.",
+      "zh": "BridgeRNA 的最終意義遠不止於在跨行星航行期間協助太空人。透過探索細胞如何在宇宙壓力下修復受損的基因物質，地球上的醫學研究人員可以利用這些洞察來開發針對重大人類疾病的標靶療法，例如心血管疾病、輻射引起的細胞損傷以及與年齡相關的肌肉退化。隨著 NASA 為野心勃勃的未來任務做準備，這款可公開取得的人工智慧工具提醒著人們，探索太空始終能在國內催生出寶貴的生醫突破。最終，學會生物體如何在群星之間茁壯成長，或許正是解開守護全人類健康之關鍵的鑰匙。"
     }
   ],
   "vocabulary": {
-    "daunting": {
-      "word": "daunting",
-      "syllables": "daunt·ing",
-      "pos": "adj. 形容詞",
-      "zh": "令人生畏的；艱鉅的",
-      "explanation": "形容任務極度困難或令人感到畏縮，常用於描述龐大科技挑戰。",
-      "example": "Preparing for a multi-year voyage to Mars presents a daunting engineering obstacle."
+    "precipice": {
+      "word": "precipice",
+      "syllables": "prec·i·pice",
+      "pos": "n. 名詞",
+      "zh": "懸崖；險境",
+      "explanation": "指處於極度危險或重大歷史轉折點的邊緣狀態。",
+      "example": "The country stood on the precipice of a major technological revolution."
     },
-    "sustainable": {
-      "word": "sustainable",
-      "syllables": "sus·tain·a·ble",
+    "formidable": {
+      "word": "formidable",
+      "syllables": "for·mi·da·ble",
       "pos": "adj. 形容詞",
-      "zh": "永續的；能持續發展的",
-      "explanation": "指資源使用能在不耗盡物質或損害環境的前提下長期維持。",
-      "example": "Engineers are designing sustainable life-support systems for deep space habitats."
+      "zh": "艱巨的；令人敬畏的",
+      "explanation": "形容任務或對手極其難以克服或應對，令人感到敬畏。",
+      "example": "Climbing Mount Everest remains a formidable challenge for many experienced hikers."
     },
-    "sophisticated": {
-      "word": "sophisticated",
-      "syllables": "so·phis·ti·cat·ed",
+    "decipher": {
+      "word": "decipher",
+      "syllables": "de·ci·pher",
+      "pos": "v. 動詞",
+      "zh": "解讀；破譯",
+      "explanation": "指將複雜、難懂或加密的訊息成功分析並理解。",
+      "example": "Geneticists worked tirelessly to decipher the complex code of human DNA."
+    },
+    "unprecedented": {
+      "word": "unprecedented",
+      "syllables": "un·prec·e·dent·ed",
       "pos": "adj. 形容詞",
-      "zh": "複雜精密的；先進的",
-      "explanation": "指設備、系統或技術高度發展且構造精密細緻。",
-      "example": "The laboratory relies on sophisticated instruments to record tiny biological shifts."
+      "zh": "史無前例的",
+      "explanation": "表示過去從未發生過或未有先例可循的創新現象。",
+      "example": "The rapid development of the vaccine occurred at an unprecedented speed."
     },
-    "consequently": {
-      "word": "consequently",
-      "syllables": "con·se·quent·ly",
+    "algorithms": {
+      "word": "algorithm",
+      "syllables": "al·go·rithm",
+      "pos": "n. 名詞",
+      "zh": "演算法",
+      "explanation": "計算機執行特定運算或解決問題所遵循的一系列邏輯步驟。",
+      "example": "Modern social media platforms use complex algorithms to personalize newsfeeds."
+    },
+    "govern": {
+      "word": "govern",
+      "syllables": "gov·ern",
+      "pos": "v. 動詞",
+      "zh": "治理；控制；決定",
+      "explanation": "指支配、控制或決定系統與組織的運作規律。",
+      "example": "Physical laws govern the movement of planets around the sun."
+    },
+    "dramatically": {
+      "word": "dramatically",
+      "syllables": "dra·mat·i·cal·ly",
       "pos": "adv. 副詞",
-      "zh": "結果；因此",
-      "explanation": "因果連接副詞，用來引出前述原因所自然產生的具體結果。",
-      "example": "Water does not flow downward in orbit; consequently, scientists designed root membranes."
+      "zh": "劇烈地；顯著地",
+      "explanation": "形容變化或發展幅度非常巨大且引人注目。",
+      "example": "Air quality improved dramatically after the city banned older diesel vehicles."
     },
     "meticulously": {
       "word": "meticulously",
       "syllables": "me·tic·u·lous·ly",
       "pos": "adv. 副詞",
-      "zh": "一絲不苟地；極其細心地",
-      "explanation": "描述處理工作或觀察數據時非常仔細、注意微小細節。",
-      "example": "Technicians meticulously calibrated the sensors to detect slight fluctuations in oxygen."
+      "zh": "縝密地；極其仔細地",
+      "explanation": "指極度注重細節、絲毫不馬虎地處理事務。",
+      "example": "The museum curator meticulously restored the ancient medieval painting."
     },
-    "autonomous": {
-      "word": "autonomous",
-      "syllables": "au·ton·o·mous",
-      "pos": "adj. 形容詞",
-      "zh": "自主的；自動調節的",
-      "explanation": "指機械、裝置或系統不需外在人工干預即可自行運作與決策。",
-      "example": "The growth chamber employs autonomous controls to manage light cycles."
-    },
-    "optimal": {
-      "word": "optimal",
-      "syllables": "op·ti·mal",
-      "pos": "adj. 形容詞",
-      "zh": "最佳的；最適當的",
-      "explanation": "指在特定條件限制下能夠產生最佳成效或最高效率的狀態。",
-      "example": "The greenhouse must maintain optimal humidity for delicate seedling growth."
-    },
-    "profound": {
-      "word": "profound",
-      "syllables": "pro·found",
-      "pos": "adj. 形容詞",
-      "zh": "深遠的；深刻的",
-      "explanation": "形容影響力巨大、意味深長，或某種程度極其顯著。",
-      "example": "Weightlessness has a profound influence on how fluids move within plant stems."
-    },
-    "anomalous": {
-      "word": "anomalous",
-      "syllables": "a·nom·a·lous",
-      "pos": "adj. 形容詞",
-      "zh": "異常的；不合常規的",
-      "explanation": "指與標準模式、預期或常規規律不同的特殊現象。",
-      "example": "The botanists detected anomalous cell division patterns caused by cosmic rays."
-    },
-    "pinpoint": {
-      "word": "pinpoint",
-      "syllables": "pin·point",
-      "pos": "v. 動詞",
-      "zh": "精準指出；準確查明",
-      "explanation": "準確查明問題、特徵或位置所在，常用於科研分析。",
-      "example": "Careful experiments allow scientists to pinpoint the exact genes regulating drought tolerance."
-    },
-    "indispensable": {
-      "word": "indispensable",
-      "syllables": "in·dis·pen·sa·ble",
-      "pos": "adj. 形容詞",
-      "zh": "不可或缺的；絕對必要的",
-      "explanation": "指對某項運作、生存或目標達成極度重要，絕不可缺少。",
-      "example": "Fresh vegetables supply indispensable vitamins that prevent disease during long spaceflights."
-    },
-    "implications": {
-      "word": "implications",
-      "syllables": "im·pli·ca·tions",
+    "degradation": {
+      "word": "degradation",
+      "syllables": "deg·ra·da·tion",
       "pos": "n. 名詞",
-      "zh": "深遠影響；隱含意義",
-      "explanation": "常作複數，指某項行動或發現可能產生的潛在結果或連帶效應。",
-      "example": "The success of the experiment carries important implications for global agriculture."
+      "zh": "退化；惡化",
+      "explanation": "指結構、品質或功能隨著時間逐漸變差的過程。",
+      "example": "Environmentalists expressed concern over the severe degradation of coastal soil."
     },
-    "gleaned": {
-      "word": "gleaned",
-      "syllables": "gleaned",
-      "pos": "v. 動詞 (過去分詞)",
-      "zh": "獲取；費心蒐集而來",
-      "explanation": "指經過耐心探索或仔細分析後，慢慢收集或領悟出有價值知識。",
-      "example": "Valuable knowledge gleaned from orbital trials will assist indoor farmers across the globe."
+    "transformative": {
+      "word": "transformative",
+      "syllables": "trans·form·a·tive",
+      "pos": "adj. 形容詞",
+      "zh": "具變革性的",
+      "explanation": "形容能夠產生根本性改變或重大創新的力量與技術。",
+      "example": "Artificial intelligence is having a transformative effect on global healthcare."
+    },
+    "disparate": {
+      "word": "disparate",
+      "syllables": "dis·pa·rate",
+      "pos": "adj. 形容詞",
+      "zh": "截然不同的；異質的",
+      "explanation": "形容來源、性質或類型相差極大且難以連結的要素。",
+      "example": "The scientist gathered data from disparate sources to form her unified theory."
+    },
+    "democratizing": {
+      "word": "democratize",
+      "syllables": "de·moc·ra·tize",
+      "pos": "v. 動詞",
+      "zh": "使大眾化；普及化",
+      "explanation": "指讓一般社會大眾或廣泛機構都能平等取得資源或技術。",
+      "example": "The internet played a crucial role in democratizing access to worldwide information."
+    },
+    "leverage": {
+      "word": "leverage",
+      "syllables": "lev·er·age",
+      "pos": "v. 動詞",
+      "zh": "善加利用；槓桿化",
+      "explanation": "指充分發揮既有資源或技術優勢以達成最大效益。",
+      "example": "Doctors can leverage big data to predict disease outbreaks more accurately."
+    },
+    "safeguarding": {
+      "word": "safeguard",
+      "syllables": "safe·guard",
+      "pos": "v. 動詞",
+      "zh": "保護；捍衛",
+      "explanation": "採取預防措施設法維護安全，避免遭受損害或威脅。",
+      "example": "New safety procedures were implemented for safeguarding factory workers."
     }
   },
   "quiz": [
     {
       "question": "1. What is the central idea of the article?",
       "options": [
-        "A. NASA launched a pioneer space crop system to develop sustainable orbital agriculture and address agricultural challenges on Earth.",
-        "B. Astronauts aboard the ISS rely exclusively on prepackaged rations because cultivating edible plants in orbit has proven impossible.",
-        "C. The commercial space industry has replaced government agencies in funding all deep-space agricultural experiments.",
-        "D. Earthbound vertical farms are relocating completely to outer space to avoid climate turbulence and drought."
-      ],
-      "answer": 0,
-      "explanation": "本文的核心主旨是 NASA 透過 NG-25 任務發送開創性太空作物培育系統，除了為長期太空任務建立永續糧食供應，更能為地球農業提供解決方案。"
-    },
-    {
-      "question": "2. According to paragraph 2, how does the specialized growth chamber deliver water to plant roots without gravity?",
-      "options": [
-        "A. By spraying heavy downward showers of liquid at set intervals",
-        "B. By using specialized porous membranes that utilize capillary action",
-        "C. By spinning the entire orbital station to generate artificial gravity",
-        "D. By depending on astronaut crew members to manually pour water daily"
-      ],
-      "answer": 1,
-      "explanation": "根據第二段說明，在微重力下液體無法向下流動，因此系統利用特製的多孔薄膜（porous membranes）藉由毛細現象（capillary action）將水分直接導引至植物根部。"
-    },
-    {
-      "question": "3. Which word is closest in meaning to 'anomalous' as used in paragraph 3?",
-      "options": [
-        "A. Predictable",
-        "B. Irregular",
-        "C. Beneficial",
-        "D. Artificial"
-      ],
-      "answer": 1,
-      "explanation": "在第三段中，「anomalous」意指「異常的、不合常規的」，與「irregular（不規則的、反常的）」意思最為相近。"
-    },
-    {
-      "question": "4. What can be inferred about the reason researchers compare space crops with terrestrial control groups?",
-      "options": [
-        "A. They want to eliminate plants entirely from future missions to save cabin space.",
-        "B. Earth-grown crops are inferior in nutritional content compared to zero-gravity crops.",
-        "C. Isolating the specific biological changes caused by microgravity and radiation requires a baseline comparison.",
-        "D. NASA intends to sell space-grown vegetables in international grocery markets."
+        "A. NASA has built new space shuttles to collect complex RNA samples from Mars.",
+        "B. Prolonged microgravity causes permanent and irreversible tissue degradation in astronauts.",
+        "C. NASA launched an open-source AI model, BridgeRNA, to advance both space biology and terrestrial medicine.",
+        "D. International space stations are shutting down biological research due to inconsistent data formats."
       ],
       "answer": 2,
-      "explanation": "文中指出科學家將太空樣本與地球上的對照組比對，目的是為了精準找出因太空環境（輻射與微重力）所誘發的特殊基因變化，因此對照組是作為比對基準不可或缺的設計。"
+      "explanation": "本文主要介紹 NASA 推出的開源 AI 模型 BridgeRNA，其透過解析微重力下基因反應的生物數據，同時促進深空生物學與地球醫療的突破。"
     },
     {
-      "question": "5. What is the primary organizational purpose of the final paragraph?",
+      "question": "2. According to paragraph 2, why is analyzing ribonucleic acid (RNA) critical to understanding astronaut health?",
       "options": [
-        "A. To provide detailed chemical formulas of the nutrients used in space farming",
-        "B. To connect outer-space technological innovations with practical terrestrial benefits",
-        "C. To critique the high financial cost of uncrewed commercial resupply launches",
-        "D. To list the biographical backgrounds of the botanists working at NASA"
+        "A. RNA is the primary structural component of bones and muscle tissue.",
+        "B. RNA governs gene expression and changes dramatically under cosmic stress.",
+        "C. RNA replaces damaged radiation shielding inside modern spacecraft.",
+        "D. RNA acts as an energy fuel source for cells during spaceflight."
       ],
       "answer": 1,
-      "explanation": "第四段旨在深化主題，將軌道農業技術（如節水、省電、無農藥封閉系統）與解決地球面臨的氣候動盪及糧食安全問題相互連結，展現其對地球的具體助益。"
+      "explanation": "根據第二段，RNA 是掌控基因表達的關鍵細胞信使，當組織承受太空飛行的壓力時，RNA 路徑會大幅改變，因此分析 RNA 是預測細胞變化的關鍵。"
     },
     {
-      "question": "6. According to the text, what causes cosmic stressors to disrupt plant growth in space?",
+      "question": "3. Which of the following is closest in meaning to the word 'disparate' as used in paragraph 3?",
       "options": [
-        "A. Excessive sunlight burning the leaves inside orbital modules",
-        "B. Cosmic radiation and microgravity triggering unusual cellular defense reactions",
-        "C. Cold atmospheric drafts entering through opened airlocks",
-        "D. Harmful synthetic pesticides leaking into automated water systems"
+        "A. Highly dangerous and toxic",
+        "B. Consisting of fundamentally different elements",
+        "C. Exactly identical in format",
+        "D. Completely useless and outdated"
       ],
       "answer": 1,
-      "explanation": "第三段明確指出，宇宙輻射與微重力帶來的生理壓力常會觸發植物異常的細胞防禦機制（anomalous cellular defenses），進而干擾基因表現並阻礙植株正常生長。"
+      "explanation": "在第三段中，disparate 指跨越數十年、從不同任務中收集到的「截然不同／異質的」數據集。"
+    },
+    {
+      "question": "4. What can be inferred about space biology research before the creation of BridgeRNA?",
+      "options": [
+        "A. Traditional analytical tools often missed subtle genetic patterns, and datasets were hard to integrate.",
+        "B. Biological data from space shuttle flights was kept secret and never used by scientists.",
+        "C. Experiments conducted on the International Space Station yielded no usable health data.",
+        "D. Scientists relied entirely on computer simulations rather than live biological tests."
+      ],
+      "answer": 0,
+      "explanation": "文章二、三段提到，過往傳統方法容易忽略微小遺傳模式，且來自不同年代任務的數據散亂不一，可推論 BridgeRNA 出現前研究面臨數據整合與分析工具不足的瓶頸。"
+    },
+    {
+      "question": "5. What is the main structural purpose of the third paragraph?",
+      "options": [
+        "A. To provide detailed medical instructions for treating cosmic radiation sickness.",
+        "B. To explain the engineering challenges NASA overcame and the collaborative benefit of open-sourcing the model.",
+        "C. To compare NASA's software with commercial artificial intelligence products.",
+        "D. To argue that space missions are too expensive and should be replaced by computer models."
+      ],
+      "answer": 1,
+      "explanation": "第三段主要說明生物資訊學家在整合數據時遭遇的技術挑戰，以及將 BridgeRNA 開源以促進全球科學合作的目的。"
+    },
+    {
+      "question": "6. According to the author, how can medical researchers on Earth benefit from NASA's BridgeRNA?",
+      "options": [
+        "A. By building faster space telescopes to observe cosmic radiation.",
+        "B. By discovering cellular repair mechanisms that help treat illnesses like muscle degeneration and cancer.",
+        "C. By eliminating the need to conduct clinical drug trials on terrestrial patients.",
+        "D. By creating artificial oxygen molecules for deep-sea underwater living."
+      ],
+      "answer": 1,
+      "explanation": "第四段指出，透過探索細胞在宇宙壓力下修復基因物質的機制，地球上的研究人員可將這些洞察用於開發癌症、心血管疾病與肌肉退化等疾病的標靶療法。"
     }
   ],
-  "image_url": "https://images-assets.nasa.gov/image/jsc2026e415098/jsc2026e415098~large.jpg?w=1920&#038;h=1080&#038;fit=clip&#038;crop=faces%2Cfocalpoint",
-  "source_url": "https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research/",
+  "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/ai-for-science/iss-7.jpeg?w=2048&#038;h=2048&#038;fit=clip",
+  "source_url": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
   "cloud_audio": {
     "cloud_uk_male": {
       "label": "🇬🇧 雲端真人級｜UK English Male (英式男主播)",
