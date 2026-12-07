@@ -1,0 +1,253 @@
+{
+  "selected_id": 6,
+  "date": "2026-12-08",
+  "category": "🔭 Space & Cosmos",
+  "level": "US Grade 7–8 (Lexile 1050L｜CEFR B2)",
+  "title": "Cosmic Canvas Unveiled: NASA’s Roman Telescope Delivers Its First Panoramic Masterpieces",
+  "title_zh": "浩瀚宇宙全景揭幕：NASA 羅曼太空望遠鏡首波壯麗影像震撼登場",
+  "image_caption": "A stunning wide-field composite showcases NASA's Roman Space Telescope capturing thousands of distant galaxies and stellar nurseries across vast cosmic vistas.（美國太空總署羅曼太空望遠鏡釋出首批全景影像，以極致解析度同時捕捉浩瀚星系與恆星搖籃。）",
+  "paragraphs": [
+    {
+      "en": "For decades, deep-space exploration relied on narrow cosmic snapshots, offering astronomers exquisite detail across tiny slivers of the sky while leaving the surrounding celestial tapestry shrouded in mystery. That limitation transformed dramatically this week when NASA unveiled the very first images captured by the revolutionary Nancy Grace Roman Space Telescope. Presented at the American Geophysical Union annual meeting, the collection of seven breathtaking views showcases the observatory’s extraordinary ability to conduct high-resolution wide-field surveys. From star-forming stellar nurseries in the Orion Nebula to the crowded, dust-choked core of our Milky Way galaxy, these debut portraits signal an audacious new era in observational astrophysics, proving that humanity can finally map the cosmos both broadly and deeply at the same time.",
+      "zh": "數十年來，深空探索一直仰賴狹窄的宇宙快照，天文學家雖能在一小片天空中看見精緻細節，周遭的星空織錦卻依然隱沒在迷霧之中。本週，隨著美國太空總署（NASA）公開革命性的南西．葛瑞斯．羅曼太空望遠鏡（Nancy Grace Roman Space Telescope）首波觀測影像，這項限制迎來了戲劇性的突破。這批於美國地球物理聯盟年會發表的七幅壯麗影像，展現了這座天文台執行高解析度廣角巡天的卓越能力。從獵戶座大星雲中孕育恆星的搖籃，到銀河系塵埃密布的擁擠核心，這些首發肖像標誌著觀測天文物理學邁向大膽新紀元，證明人類終於能同時兼顧廣闊與深入的宇宙測繪。"
+    },
+    {
+      "en": "Named in honor of NASA's pioneering first chief of astronomy, the Roman observatory operates with an optical design engineered to bridge a historical scientific divide. While flagship instruments like the Hubble and James Webb Space Telescopes peer intensively through microscopic celestial pinholes, Roman possesses a panoramic field of view at least one hundred times larger than Hubble’s, without sacrificing optical clarity. Equipped with a colossal 288-megapixel infrared camera alongside an experimental starlight-blocking coronagraph, the telescope effectively sweeps through vast cosmic territories in hours rather than months. By gathering sprawling datasets at unprecedented speeds, the spacecraft functions as a gigantic cosmic cartographer, seamlessly capturing millions of distant galaxies and untangling the intricate gravitational interactions that govern them.",
+      "zh": "這座以 NASA 首位天文學主任命名的羅曼天文台，其光學設計旨在化解長久以來的科研限制。哈伯與韋伯等旗艦太空望遠鏡猶如透過微小針孔進行高倍率深入凝視，羅曼卻擁有至少比哈伯大上一百倍的全景視野，且完全不犧牲光學解析度。望遠鏡配備高達 2.88 億畫素的紅外線相機，以及能遮擋恆星強光的實驗性日冕儀，僅需數小時便能掃描以往耗費數月才能覆蓋的廣大天區。透過以前所未見的速度蒐集海量數據，這艘太空船宛如一位巨大的宇宙製圖師，無縫捕捉數百萬個遙遠星系，並釐清主宰星系運行的錯綜複雜重力交互作用。"
+    },
+    {
+      "en": "Astrophysicists analyzing the initial transmissions expressed genuine astonishment at the unprecedented sharpness across such vast spatial dimensions. In one single snapshot of the distant galaxy cluster Abell 3128, located more than 800 million light-years away, Roman illuminated thousands of previously undetected background galaxies scattered like luminescent confetti. Scientists emphasize that these wide panoramic vistas do not merely produce stunning aesthetics; they eliminate observational selection bias that often plagues localized celestial studies. However, managing this unprecedented torrent of optical information presents monumental logistical hurdles. Ground-based computing facilities must process petabytes of raw astronomical data daily, requiring specialized machine-learning algorithms to autonomously catalog emerging celestial phenomena, detect fleeting supernovae, and distinguish elusive exoplanets.",
+      "zh": "分析首波傳輸數據的天文物理學家，對如此龐大空間維度下展現的極致清晰度讚嘆不已。在距離地球超過八億光年的阿貝爾 3128（Abell 3128）遙遠星系團單張快照中，羅曼望遠鏡照亮了數千個以往未曾被偵測到的背景星系，宛如灑落宇宙的發光碎紙花。科學家強調，這些廣角全景不僅帶來視覺震撼，更能消除困擾局部天文研究的觀測選擇偏差。然而，管理這股前所未有的龐大光學資訊流也帶來了艱鉅的後勤挑戰。地面運算設施每天必須處理數千兆位元組（PB）的原始天文資料，亟需專門的機器學習演算法自動分類新發現的天體現象、捕捉轉瞬即逝的超新星，並辨別難以捉摸的系外行星。"
+    },
+    {
+      "en": "Ultimately, the debut of the Nancy Grace Roman Space Telescope represents more than an extraordinary technological triumph; it provides humanity with a panoramic window into the invisible forces sculpting our universe. Over its scheduled primary mission, Roman will assemble panoramic cosmic movies to illuminate the mysterious accelerating expansion driven by dark energy and decipher the enigmatic distribution of invisible dark matter. Furthermore, its groundbreaking coronagraph will directly isolate the feeble reflected light of alien worlds orbiting distant stars. By unifying expansive breadth with immaculate precision, this majestic orbital observatory promises to revolutionize our fundamental understanding of cosmic evolution, forever reshaping how subsequent generations perceive our place within the cosmos.",
+      "zh": "歸根究底，南西．葛瑞斯．羅曼太空望遠鏡的首度亮相，不僅是卓越的科技勝利，更為人類開啟了一扇俯瞰形塑宇宙無形力量的全景之窗。在預定的主要任務期間，羅曼望遠鏡將製作宇宙全景動態縮時影像，藉此釐清暗能量驅動的宇宙加速膨脹之謎，並解讀隱形暗物質的神秘分佈。此外，其突破性的日冕儀能直接隔絕強光，捕捉環繞遙遠恆星之異星世界所反射的微弱光芒。透過將遼闊視野與無瑕精度完美結合，這座雄偉的軌道天文台勢必將徹底變革我們對宇宙演化的根本理解，並永遠改寫後代對人類在浩瀚宇宙中定位的認知。"
+    }
+  ],
+  "vocabulary": {
+    "tapestry": {
+      "word": "tapestry",
+      "syllables": "tap·es·try",
+      "pos": "n. 名詞",
+      "zh": "織錦；錯綜複雜的景象",
+      "explanation": "指由多種元素交織而成的豐富景觀，文中比喻繁複壯麗的宇宙星空。",
+      "example": "The night sky formed a magnificent tapestry of twinkling stars and distant nebulae."
+    },
+    "observatory": {
+      "word": "observatory",
+      "syllables": "ob·serv·a·to·ry",
+      "pos": "n. 名詞",
+      "zh": "天文台；觀測所",
+      "explanation": "指裝備精密儀器用於觀測天體或自然現象的設施或太空飛行器。",
+      "example": "The mountain summit provided an ideal location for the new astronomical observatory."
+    },
+    "panoramic": {
+      "word": "panoramic",
+      "syllables": "pan·o·ram·ic",
+      "pos": "adj. 形容詞",
+      "zh": "全景的；廣角俯瞰的",
+      "explanation": "形容視野極度寬廣、能一覽無遺展現全貌的視角或畫面。",
+      "example": "The satellite camera captured a panoramic view of the entire hurricane system."
+    },
+    "colossal": {
+      "word": "colossal",
+      "syllables": "co·los·sal",
+      "pos": "adj. 形容詞",
+      "zh": "巨大的；龐大的",
+      "explanation": "用來形容體積、規模或容量異常龐大，遠超過一般標準。",
+      "example": "Engineers constructed a colossal radio dish to listen for signals from deep space."
+    },
+    "cartographer": {
+      "word": "cartographer",
+      "syllables": "car·tog·ra·pher",
+      "pos": "n. 名詞",
+      "zh": "製圖師；測繪專家",
+      "explanation": "專門繪製與製作地圖的人，文中借指測繪浩瀚宇宙分布的望遠鏡。",
+      "example": "Early navigators relied heavily on the detailed charts drawn by a skilled cartographer."
+    },
+    "luminescent": {
+      "word": "luminescent",
+      "syllables": "lu·mi·nes·cent",
+      "pos": "adj. 形容詞",
+      "zh": "發光的；發冷光的",
+      "explanation": "形容物體在未經高溫燃燒下所發出的柔和明亮光芒。",
+      "example": "Certain deep-sea jellyfish emit a luminescent glow to ward off predators."
+    },
+    "bias": {
+      "word": "bias",
+      "syllables": "bi·as",
+      "pos": "n. 名詞",
+      "zh": "偏頗；偏差",
+      "explanation": "指因採樣或觀測角度侷限，導致研究結果偏向特定方向的系統性誤差。",
+      "example": "The scientists widened their sample size to eliminate potential statistical bias."
+    },
+    "torrent": {
+      "word": "torrent",
+      "syllables": "tor·rent",
+      "pos": "n. 名詞",
+      "zh": "滔滔不絕的洪流；巨量湧入",
+      "explanation": "比喻資訊、數據或問題像急流般大量且快速地湧現。",
+      "example": "The new weather station transmitted a steady torrent of meteorological data."
+    },
+    "logistical": {
+      "word": "logistical",
+      "syllables": "lo·gis·ti·cal",
+      "pos": "adj. 形容詞",
+      "zh": "後勤的；運籌組織的",
+      "explanation": "涉及複雜事務的組織、協調、資料傳輸或物資分配管理的性質。",
+      "example": "Organizing an Antarctic scientific expedition requires solving complex logistical problems."
+    },
+    "distinguish": {
+      "word": "distinguish",
+      "syllables": "dis·tin·guish",
+      "pos": "v. 動詞",
+      "zh": "區分；辨識",
+      "explanation": "指仔細觀察並辨識出微小差異，將不同事物準確分門別類。",
+      "example": "Advanced telescopes can distinguish dim exoplanets from the intense glare of their host stars."
+    },
+    "elusive": {
+      "word": "elusive",
+      "syllables": "e·lu·sive",
+      "pos": "adj. 形容詞",
+      "zh": "難以捉摸的；罕見隱蔽的",
+      "explanation": "形容事物難以被發現、捕捉、辨識或精確理解。",
+      "example": "Astronomers spent decades searching for the elusive ripples of gravitational waves."
+    },
+    "enigmatic": {
+      "word": "enigmatic",
+      "syllables": "en·ig·mat·ic",
+      "pos": "adj. 形容詞",
+      "zh": "神秘莫測的；難以理解的",
+      "explanation": "形容事物充滿謎團，令人困惑且富有深層探索價值。",
+      "example": "Dark matter remains one of the most enigmatic puzzles in modern physics."
+    },
+    "precision": {
+      "word": "precision",
+      "syllables": "pre·ci·sion",
+      "pos": "n. 名詞",
+      "zh": "精準度；細緻嚴謹",
+      "explanation": "指測量、計算或機械操作達到極度精確且毫無偏差的狀態。",
+      "example": "The robotic arm moved the fragile lens into place with immaculate precision."
+    },
+    "revolutionize": {
+      "word": "revolutionize",
+      "syllables": "rev·o·lu·tion·ize",
+      "pos": "v. 動詞",
+      "zh": "徹底變革；帶來根本性突破",
+      "explanation": "指引進全新觀念或技術，徹底改變某個領域的既有運作模式。",
+      "example": "The invention of the steam engine helped revolutionize global transportation."
+    }
+  },
+  "quiz": [
+    {
+      "question": "What is the central idea of the article?",
+      "options": [
+        "A. NASA has decommissioned older telescopes to focus entirely on automated machine-learning software.",
+        "B. The Nancy Grace Roman Space Telescope combines wide-field panoramic views with sharp precision, ushering in a revolutionary era of cosmic exploration.",
+        "C. Ground-based computing centers lack the financial resources to process astronomical images transmitted from orbit.",
+        "D. Scientists have confirmed that dark energy is slowing down the cosmic expansion of the Milky Way."
+      ],
+      "answer": 1,
+      "explanation": "全文核心探討 NASA 最新發表的南西．葛瑞斯．羅曼太空望遠鏡首批影像，說明其如何兼具極大視野（廣角）與高解析度，大幅革新深空探索與天文物理研究。"
+    },
+    {
+      "question": "According to paragraph 2, what primary optical advantage does the Roman Space Telescope possess compared to the Hubble Space Telescope?",
+      "options": [
+        "A. It operates exclusively using ground-based radio waves rather than spaceborne cameras.",
+        "B. It has a panoramic field of view at least 100 times larger while preserving optical sharpness.",
+        "C. It is designed to capture images only in black and white to save electrical power.",
+        "D. It replaces all cameras with physical mirrors that can only be adjusted by astronauts."
+      ],
+      "answer": 1,
+      "explanation": "根據第二段明確指出，羅曼望遠鏡的視野比哈伯望遠鏡大上至少 100 倍（\"possesses a panoramic field of view at least one hundred times larger than Hubble’s, without sacrificing optical clarity\"），且不犧牲解析清晰度。"
+    },
+    {
+      "question": "As used in paragraph 3, which word is closest in meaning to 'torrent'?",
+      "options": [
+        "A. Overwhelming flood",
+        "B. Total absence",
+        "C. Slight trickle",
+        "D. Mechanical breakdown"
+      ],
+      "answer": 0,
+      "explanation": "文中 'torrent of optical information' 指大量湧入的光學資訊洪流。因此選項 A（Overwhelming flood，排山倒海的洪水/巨量）最符合語境。"
+    },
+    {
+      "question": "Based on the passage, what can be inferred about the operational challenges of managing Roman's astronomical data?",
+      "options": [
+        "A. Astronomers must manually examine every single image by eye because computers cannot process pixels.",
+        "B. The telescope will likely be shut down early due to an inability to transmit images back to Earth.",
+        "C. The sheer volume of raw incoming data requires advanced automated artificial intelligence to detect and analyze cosmic phenomena efficiently.",
+        "D. Scientists will keep the data secret until all exoplanets in the galaxy are officially named."
+      ],
+      "answer": 2,
+      "explanation": "第三段提及地面設施每日需處理數 PB 的龐大数据，亟需機器學習演算法自動分類天體並辨識超新星與系外行星，可合理推論出必須依賴先進自動化 AI 才能有效率地處理巨量資料。"
+    },
+    {
+      "question": "What is the primary rhetorical purpose of paragraph 4?",
+      "options": [
+        "A. To detail the historical biography and early childhood of Nancy Grace Roman.",
+        "B. To criticize previous space missions for failing to discover extraterrestrial life.",
+        "C. To outline the broader scientific significance of the mission, such as probing dark energy and distant alien worlds.",
+        "D. To provide a step-by-step engineering manual on how to assemble coronagraph mirrors."
+      ],
+      "answer": 2,
+      "explanation": "第四段作為全文總結，著重闡述羅曼望遠鏡的深遠科學意義，包括研究暗能量、繪製暗物質分佈以及直接探測系外行星等前瞻性目標。"
+    },
+    {
+      "question": "According to paragraph 3, why are expansive panoramic surveys scientifically preferable to narrow, localized observations?",
+      "options": [
+        "A. They help eliminate observational selection bias that often distorts localized cosmic studies.",
+        "B. They cost significantly less to construct and launch into low-Earth orbit.",
+        "C. They allow researchers to avoid using infrared wavelengths altogether.",
+        "D. They prevent ground-based telescopes from interfering with space satellite paths."
+      ],
+      "answer": 0,
+      "explanation": "第三段明確提到，廣角全景視野不僅具有視覺美感，更重要的是能消除困擾局部觀測的選擇偏差（\"they eliminate observational selection bias that often plagues localized celestial studies\"）。"
+    }
+  ],
+  "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/roman-first-7.jpg?w=2048",
+  "source_url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+  "cloud_audio": {
+    "cloud_uk_male": {
+      "label": "🇬🇧 雲端真人級｜UK English Male (英式男主播)",
+      "title": "data/archive/audio/cloud_uk_male_title.mp3",
+      "paragraphs": [
+        "data/archive/audio/cloud_uk_male_p0.mp3",
+        "data/archive/audio/cloud_uk_male_p1.mp3",
+        "data/archive/audio/cloud_uk_male_p2.mp3",
+        "data/archive/audio/cloud_uk_male_p3.mp3"
+      ]
+    },
+    "cloud_us_male": {
+      "label": "🇺🇸 雲端真人級｜US English Male (美式男主播)",
+      "title": "data/archive/audio/cloud_us_male_title.mp3",
+      "paragraphs": [
+        "data/archive/audio/cloud_us_male_p0.mp3",
+        "data/archive/audio/cloud_us_male_p1.mp3",
+        "data/archive/audio/cloud_us_male_p2.mp3",
+        "data/archive/audio/cloud_us_male_p3.mp3"
+      ]
+    },
+    "cloud_uk_female": {
+      "label": "🇬🇧 雲端真人級｜UK English Female (英式女主播)",
+      "title": "data/archive/audio/cloud_uk_female_title.mp3",
+      "paragraphs": [
+        "data/archive/audio/cloud_uk_female_p0.mp3",
+        "data/archive/audio/cloud_uk_female_p1.mp3",
+        "data/archive/audio/cloud_uk_female_p2.mp3",
+        "data/archive/audio/cloud_uk_female_p3.mp3"
+      ]
+    },
+    "cloud_us_female": {
+      "label": "🇺🇸 雲端真人級｜US English Female (美式女主播)",
+      "title": "data/archive/audio/cloud_us_female_title.mp3",
+      "paragraphs": [
+        "data/archive/audio/cloud_us_female_p0.mp3",
+        "data/archive/audio/cloud_us_female_p1.mp3",
+        "data/archive/audio/cloud_us_female_p2.mp3",
+        "data/archive/audio/cloud_us_female_p3.mp3"
+      ]
+    }
+  }
+}
