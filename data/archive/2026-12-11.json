@@ -1,0 +1,253 @@
+{
+  "selected_id": 6,
+  "date": "2026-12-11",
+  "category": "🔭 Space & Cosmos",
+  "level": "US Grade 7–8 (Lexile 1050L｜CEFR B2)",
+  "title": "Building Beyond Earth: How Space Station Science Is Shaping Future Moon and Mars Bases",
+  "title_zh": "在地球之外築巢：太空站實驗如何奠定未來月球與火星基地基石",
+  "image_caption": "Astronauts aboard the International Space Station test advanced manufacturing and material fabrication techniques in microgravity to support future planetary habitats.（國際太空站上的太空人正在微重力環境下測試先進製造與材料加工技術，為未來的行星棲息地奠定基礎。）",
+  "paragraphs": [
+    {
+      "en": "Traveling millions of miles across the solar system is an astonishing technological achievement, but establishing permanent human outposts on the Moon and Mars presents an entirely unprecedented challenge. Astronauts cannot pack lumber, steel beams, or heavy construction cranes aboard their rockets due to severe payload constraints. Instead, future pioneers must master the art of extraterrestrial self-reliance. High above our planet, the International Space Station (ISS) has transformed into an orbiting laboratory where researchers are developing innovative methods to manufacture structural components, recycle scarce supplies, and assemble durable habitats in the vacuum of space.",
+      "zh": "橫越太陽系數百萬英里固然是一項令人讚嘆的技術成就，但在月球與火星上建立永久的人類前哨站，則帶來了前所未有的全新挑戰。由於嚴苛的有效酬載限制，太空人無法在火箭上裝載木材、鋼樑或重型起重機。因此，未來的先驅者必須掌握地外自給自足的技術。在高懸於地球之上的國際太空站（ISS）已轉變為一座軌道實驗室，研究人員正致力於開發創新方法，在太空真空中製造結構組件、回收稀缺物資並組裝堅固耐用的棲息地。"
+    },
+    {
+      "en": "At the core of this engineering revolution is the science of additive manufacturing, commonly known as 3D printing, adapted for microgravity. On Earth, gravity naturally settles molten materials and pulls trapped air bubbles upward during industrial fabrication. In orbit, fluid dynamics behave unpredictably, forcing engineers to calibrate novel extrusion nozzles that print intricate metallic gears and polymer tools without structural flaws. Simultaneously, scientists are formulating synthetic binders that could eventually blend with extraterrestrial regolith—the loose dust covering planetary surfaces—to create resilient cosmic concrete capable of shielding crews from lethal cosmic radiation.",
+      "zh": "這場工程革命的核心在於專為微重力環境調整的積層製造技術（即俗稱的3D列印）。在地球上，重力會在工業製造過程中自然沉降熔融材料並將滯留的氣泡向上拉出。然而在軌道上，流體力學的表現難以預測，迫使工程師校準新型擠出噴嘴，以列印出沒有結構瑕疵的複雜金屬齒輪與聚合物工具。與此同時，科學家正在配製合成黏著劑，未來可與地外風化層（覆蓋行星表面的鬆散塵土）混合，製造出能保護組員免受致命宇宙輻射侵害的韌性宇宙混凝土。"
+    },
+    {
+      "en": "Overcoming operational friction in deep space requires continuous improvisation and extreme resourcefulness. Materials sent beyond low Earth orbit endure relentless temperature swings, intense bombardment by micrometeorites, and corrosive atmospheric dust. To address these vulnerabilities, researchers utilize autonomous testing rigs on the station to evaluate whether recycled plastics maintain their tensile strength after repeated melt-and-print cycles. NASA engineers emphasize that an expedition to Mars cannot depend on emergency resupply vessels from Earth; every single discarded wrapper, discarded container, or worn-out bolt must be reclaimed to fabricate replacement hardware.",
+      "zh": "克服深空中的運作阻力需要持續的即興應變與極致的足智多謀。被送出近地軌道以外的材料必須承受劇烈的溫度震盪、微隕石的猛烈撞擊以及具腐蝕性的環境塵埃。為了解決這些脆弱點，研究人員利用太空站上的自主測試機台，評估回收塑膠在經過多次融化與列印循環後是否仍能維持其抗拉強度。NASA工程師強調，前往火星的探險絕不能依賴來自地球的緊急補給船；每一個廢棄包裝紙、報廢容器或磨損螺栓都必須回收，用以製造替換硬體。"
+    },
+    {
+      "en": "Ultimately, the lessons gleaned from off-world construction will facilitate profound transformations back on our home planet. The closed-loop architecture designed to withstand hostile planetary environments offers direct applications for sustainable green housing and disaster relief shelters in remote terrestrial regions. By learning to construct viable shelters with minimal waste and localized materials, humanity is not merely preparing to conquer distant horizons—we are also discovering smarter, more sustainable pathways to preserve the delicate ecosystems of Earth.",
+      "zh": "最終，從異星建造中獲得的經驗將促進我們母星上的深遠變革。為了抵禦嚴酷外星環境而設計的閉環建築架構，能直接應用於偏遠陸地區域的永續綠建築與防災避難所。透過學習以極低浪費和現地材料構建切實可行的庇護所，人類不僅僅是在為征服遙遠的地平線做準備，更在探索更具智慧且永續的途徑，以維護地球脆弱的生態系統。"
+    }
+  ],
+  "vocabulary": {
+    "unprecedented": {
+      "word": "unprecedented",
+      "syllables": "un·prec·e·dent·ed",
+      "pos": "adj. 形容詞",
+      "zh": "前所未有的；史無前例的",
+      "explanation": "指過去從未發生過或未曾見過的事物，形容建立外星基地的難度極高。",
+      "example": "Scientists faced unprecedented challenges when designing instruments to survive extreme Martian winters."
+    },
+    "constraints": {
+      "word": "constraint",
+      "syllables": "con·straint",
+      "pos": "n. 名詞",
+      "zh": "限制；約束條件",
+      "explanation": "指限制行動自由或資源上限的條件，文中指火箭能攜帶的重量限制。",
+      "example": "Budget constraints prevented the school robotics club from ordering specialized metal parts."
+    },
+    "innovative": {
+      "word": "innovative",
+      "syllables": "in·no·va·tive",
+      "pos": "adj. 形容詞",
+      "zh": "創新的；革新的",
+      "explanation": "描述採用新點子或開創性技術的方法，以解決前所未有的工程難題。",
+      "example": "The young engineers proposed an innovative water filtration system using solar power."
+    },
+    "microgravity": {
+      "word": "microgravity",
+      "syllables": "mi·cro·grav·i·ty",
+      "pos": "n. 名詞",
+      "zh": "微重力；失重狀態",
+      "explanation": "指重力極微弱的太空環境，在此條件下液體流動與材料冷卻方式與地面不同。",
+      "example": "Plant roots grow in unexpected spiral patterns when cultivated in microgravity."
+    },
+    "calibrate": {
+      "word": "calibrate",
+      "syllables": "cal·i·brate",
+      "pos": "v. 動詞",
+      "zh": "校準；精確調整",
+      "explanation": "指精確調整儀器或設備的參數，確保其在特殊環境下能精準運作。",
+      "example": "Technicians must carefully calibrate the telescope mirrors before capturing deep-sky images."
+    },
+    "synthetic": {
+      "word": "synthetic",
+      "syllables": "syn·thet·ic",
+      "pos": "adj. 形容詞",
+      "zh": "人造的；合成的",
+      "explanation": "指非天然存在、透過化學反應或人工程序製造的材料或物質。",
+      "example": "Durable synthetic fabrics are frequently used to construct high-altitude weather balloons."
+    },
+    "resilient": {
+      "word": "resilient",
+      "syllables": "re·sil·ient",
+      "pos": "adj. 形容詞",
+      "zh": "具韌性的；能迅速復原的",
+      "explanation": "指材料能承受嚴酷環境打擊而不破裂受損，具備高強度與耐受力。",
+      "example": "Mangrove trees possess resilient root systems that withstand violent coastal storms."
+    },
+    "vulnerabilities": {
+      "word": "vulnerability",
+      "syllables": "vul·ner·a·bil·i·ty",
+      "pos": "n. 名詞",
+      "zh": "弱點；易受傷害的脆弱處",
+      "explanation": "指系統或結構中容易受到外在破壞或缺陷威脅的薄弱環節。",
+      "example": "Engineers conducted rigorous stress tests to expose hidden vulnerabilities in the bridge design."
+    },
+    "utilize": {
+      "word": "utilize",
+      "syllables": "u·ti·lize",
+      "pos": "v. 動詞",
+      "zh": "利用；使用",
+      "explanation": "指有效率或實用地使用某項工具、技術或資源來達成特定目的。",
+      "example": "Modern electric vehicles utilize regenerative braking to recover lost kinetic energy."
+    },
+    "autonomous": {
+      "word": "autonomous",
+      "syllables": "au·ton·o·mous",
+      "pos": "adj. 形容詞",
+      "zh": "自主的；自動獨立運行的",
+      "explanation": "指機械或系統無需人類持續介入即可自行運作與決策的特性。",
+      "example": "The autonomous rover traversed rough planetary terrain by analyzing obstacles in real time."
+    },
+    "facilitate": {
+      "word": "facilitate",
+      "syllables": "fa·cil·i·tate",
+      "pos": "v. 動詞",
+      "zh": "促進；使順暢進行",
+      "explanation": "指使某個進程、研發或轉型變得更加容易或迅速推進。",
+      "example": "Interactive digital diagrams help facilitate a deeper understanding of complex physics concepts."
+    },
+    "viable": {
+      "word": "viable",
+      "syllables": "vi·a·ble",
+      "pos": "adj. 形容詞",
+      "zh": "可行的；能成功發展的",
+      "explanation": "指方案或建造物切實可行且能夠長期持續生存或運作。",
+      "example": "Geothermal energy represents a viable alternative power source for isolated communities."
+    },
+    "terrestrial": {
+      "word": "terrestrial",
+      "syllables": "ter·res·tri·al",
+      "pos": "adj. 形容詞",
+      "zh": "陸地的；地球上的",
+      "explanation": "與外太空相對，指屬於地球本土環境或陸地生態的事物。",
+      "example": "Studying desert geology aids our interpretation of distant terrestrial landscapes on Mars."
+    },
+    "withstand": {
+      "word": "withstand",
+      "syllables": "with·stand",
+      "pos": "v. 動詞",
+      "zh": "抵擋；經受住",
+      "explanation": "指承受住巨大的物理壓力、極端高低溫或惡劣環境而不瓦解。",
+      "example": "The specialized heat shield was engineered to withstand temperatures exceeding 3,000 degrees."
+    }
+  },
+  "quiz": [
+    {
+      "question": "What is the central idea of the article?",
+      "options": [
+        "Astronauts are abandoning traditional spacecraft designs to establish private commercial ports in orbit.",
+        "Space station experiments in 3D printing and recycling are paving the way for durable planetary bases and sustainable Earth tech.",
+        "Engineers have determined that sending metal beams from Earth remains the most affordable strategy for lunar colonization.",
+        "Autonomous planetary rovers have completely replaced human crews in building habitats across the solar system."
+      ],
+      "answer": 1,
+      "explanation": "本文主旨闡述太空人與科學家如何利用國際太空站進行3D列印、現地材料利用與循環回收技術實驗，為建立月球與火星基地奠定基礎，同時回饋地球永續科技。"
+    },
+    {
+      "question": "According to the passage, why cannot future astronauts transport conventional construction materials like steel beams to Mars?",
+      "options": [
+        "Severe rocket payload constraints make shipping heavy cargo impractical.",
+        "Martian gravity dissolves standard earthly building supplies instantly.",
+        "International space treaties strictly prohibit using metal on extraterrestrial bodies.",
+        "Cosmic radiation disintegrates ordinary steel before rockets leave Earth's orbit."
+      ],
+      "answer": 0,
+      "explanation": "第一段明確指出：「Astronauts cannot pack lumber, steel beams, or heavy construction cranes aboard their rockets due to severe payload constraints.」，說明火箭嚴苛的有效酬載限制是主要原因。"
+    },
+    {
+      "question": "As used in paragraph 2, what does the term 'regolith' refer to?",
+      "options": [
+        "A rare synthetic liquid created in orbiting chemistry laboratories.",
+        "The loose planetary dust and broken rock covering extraterrestrial surfaces.",
+        "A specialized rocket fuel used to power emergency resupply capsules.",
+        "A protective metallic coating applied to astronaut spacesuits."
+      ],
+      "answer": 1,
+      "explanation": "第二段將 regolith 定義為「the loose dust covering planetary surfaces」，即覆蓋於行星表面的鬆散風化層塵土。"
+    },
+    {
+      "question": "What can be inferred about future long-duration missions to Mars from paragraph 3?",
+      "options": [
+        "Astronauts will receive weekly supply packages delivered by high-speed drones.",
+        "Crews must achieve total self-sufficiency because resupply from Earth is impossible during emergencies.",
+        "Recycling plastic weakens tools so severely that crew members will avoid using it.",
+        "Engineers plan to abandon 3D printing in favor of digging deep underground tunnels."
+      ],
+      "answer": 1,
+      "explanation": "第三段指出火星探險「cannot depend on emergency resupply vessels from Earth」，每一件廢料都必須回收再製，可推論組員必須完全自給自足。"
+    },
+    {
+      "question": "How does the author organize the progression of ideas in the article?",
+      "options": [
+        "By presenting a historical timeline of space flight, followed by biographical portraits of famous astronauts.",
+        "By debating opposing political viewpoints regarding the budget cuts of modern space agencies.",
+        "By identifying a core logistical challenge, detailing technical microgravity solutions, and concluding with terrestrial benefits.",
+        "By comparing the atmospheric composition of Venus directly against the soil chemistry of Jupiter."
+      ],
+      "answer": 2,
+      "explanation": "文章結構循序漸進：第一段提出外星建造的物流重量挑戰；第二、三段詳述微重力3D列印與廢料回收等技術解方；第四段總結這些太空技術對地球永續綠建築的深遠助益。"
+    },
+    {
+      "question": "According to paragraph 2, what direct effect does microgravity have on industrial manufacturing processes?",
+      "options": [
+        "It speeds up chemical solidification without requiring heat.",
+        "It causes fluid dynamics to behave unpredictably because bubbles and molten materials do not settle naturally.",
+        "It automatically purifies toxic gases from industrial printing resins.",
+        "It prevents all metals from ever bonding with synthetic polymers."
+      ],
+      "answer": 1,
+      "explanation": "第二段說明在地球上重力會使熔融材料沉降並排出氣泡，但在軌道微重力下「fluid dynamics behave unpredictably」（流體力學行為難以預測），迫使工程師重新校準設備。"
+    }
+  ],
+  "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/iss-demo-tesserae-tiles-trimmed-1.mp4",
+  "source_url": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/",
+  "cloud_audio": {
+    "cloud_uk_male": {
+      "label": "🇬🇧 雲端真人級｜UK English Male (英式男主播)",
+      "title": "data/archive/audio/cloud_uk_male_title.mp3",
+      "paragraphs": [
+        "data/archive/audio/cloud_uk_male_p0.mp3",
+        "data/archive/audio/cloud_uk_male_p1.mp3",
+        "data/archive/audio/cloud_uk_male_p2.mp3",
+        "data/archive/audio/cloud_uk_male_p3.mp3"
+      ]
+    },
+    "cloud_us_male": {
+      "label": "🇺🇸 雲端真人級｜US English Male (美式男主播)",
+      "title": "data/archive/audio/cloud_us_male_title.mp3",
+      "paragraphs": [
+        "data/archive/audio/cloud_us_male_p0.mp3",
+        "data/archive/audio/cloud_us_male_p1.mp3",
+        "data/archive/audio/cloud_us_male_p2.mp3",
+        "data/archive/audio/cloud_us_male_p3.mp3"
+      ]
+    },
+    "cloud_uk_female": {
+      "label": "🇬🇧 雲端真人級｜UK English Female (英式女主播)",
+      "title": "data/archive/audio/cloud_uk_female_title.mp3",
+      "paragraphs": [
+        "data/archive/audio/cloud_uk_female_p0.mp3",
+        "data/archive/audio/cloud_uk_female_p1.mp3",
+        "data/archive/audio/cloud_uk_female_p2.mp3",
+        "data/archive/audio/cloud_uk_female_p3.mp3"
+      ]
+    },
+    "cloud_us_female": {
+      "label": "🇺🇸 雲端真人級｜US English Female (美式女主播)",
+      "title": "data/archive/audio/cloud_us_female_title.mp3",
+      "paragraphs": [
+        "data/archive/audio/cloud_us_female_p0.mp3",
+        "data/archive/audio/cloud_us_female_p1.mp3",
+        "data/archive/audio/cloud_us_female_p2.mp3",
+        "data/archive/audio/cloud_us_female_p3.mp3"
+      ]
+    }
+  }
+}

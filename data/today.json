@@ -1,213 +1,213 @@
 {
-  "selected_id": 9,
-  "date": "2026-12-10",
+  "selected_id": 6,
+  "date": "2026-12-11",
   "category": "🔭 Space & Cosmos",
   "level": "US Grade 7–8 (Lexile 1050L｜CEFR B2)",
-  "title": "Cosmic Dance: NASA’s Chandra Telescope Confirms Record-Breaking Black Hole Pair",
-  "title_zh": "宇宙級雙人舞：NASA 錢卓望遠鏡證實早期宇宙最緊密超大質量黑洞對",
-  "image_caption": "An artist's concept illustrates two supermassive black holes spiraling toward each other amidst radiant accretion disks.（藝術概念圖描繪兩顆超大質量黑洞在燦爛吸積盤的圍繞下，朝彼此旋繞盤旋。）",
+  "title": "Building Beyond Earth: How Space Station Science Is Shaping Future Moon and Mars Bases",
+  "title_zh": "在地球之外築巢：太空站實驗如何奠定未來月球與火星基地基石",
+  "image_caption": "Astronauts aboard the International Space Station test advanced manufacturing and material fabrication techniques in microgravity to support future planetary habitats.（國際太空站上的太空人正在微重力環境下測試先進製造與材料加工技術，為未來的行星棲息地奠定基礎。）",
   "paragraphs": [
     {
-      "en": "Deep within the cosmic expanse of the early universe, two colossal monsters are locked in a relentless gravitational dance. Utilizing NASA’s Chandra X-ray Observatory, an international team of astrophysicists has identified the tightest orbiting pair of supermassive black holes ever detected in the dawn of cosmic history. Separated by a mere 570 light-years—a surprisingly minuscule distance on an astronomical scale—these colossal entities inhabit the core of a distant merging galaxy. Because their light has traveled billions of years to reach our telescopes, this unprecedented observation offers researchers an extraordinary window into how early galaxies evolved through titanic collisions.",
-      "zh": "在早期宇宙深邃廣袤的太空中，兩個龐然巨物正深陷於一場永不停歇的重力之舞。國際天文物理學家團隊利用美國國家航空暨太空總署（NASA）的錢卓 X 射線天文台，辨識出宇宙歷史破曉之際所探測到軌道最緊密的一對超大質量黑洞。這兩個龐大天體相距僅 570 光年——在天文尺度上是令人驚訝的微小距離——盤踞在一座正在合併的遙遠星系核心。由於它們的光芒穿越了數十億年才抵達我們的望遠鏡，這項前所未有的觀測為研究人員提供了一個絕佳視窗，得以窺探早期星系如何透過劇烈碰撞演化而來。"
+      "en": "Traveling millions of miles across the solar system is an astonishing technological achievement, but establishing permanent human outposts on the Moon and Mars presents an entirely unprecedented challenge. Astronauts cannot pack lumber, steel beams, or heavy construction cranes aboard their rockets due to severe payload constraints. Instead, future pioneers must master the art of extraterrestrial self-reliance. High above our planet, the International Space Station (ISS) has transformed into an orbiting laboratory where researchers are developing innovative methods to manufacture structural components, recycle scarce supplies, and assemble durable habitats in the vacuum of space.",
+      "zh": "橫越太陽系數百萬英里固然是一項令人讚嘆的技術成就，但在月球與火星上建立永久的人類前哨站，則帶來了前所未有的全新挑戰。由於嚴苛的有效酬載限制，太空人無法在火箭上裝載木材、鋼樑或重型起重機。因此，未來的先驅者必須掌握地外自給自足的技術。在高懸於地球之上的國際太空站（ISS）已轉變為一座軌道實驗室，研究人員正致力於開發創新方法，在太空真空中製造結構組件、回收稀缺物資並組裝堅固耐用的棲息地。"
     },
     {
-      "en": "Supermassive black holes, which harbor millions to billions of times the mass of our Sun, typically dwell quietly at the centers of massive galaxies. However, when two galaxies inevitably merge, their central leviathans are drawn together by immense gravitational forces, initiating a chaotic spiral toward an eventual merger. As these cosmic behemoths accelerate, immense friction heats up surrounding gas and interstellar debris to millions of degrees, causing the accretion disks around both cores to emit brilliant bursts of high-energy X-rays. Because Chandra specializes in discerning high-energy radiation, it enabled scientists to pierce through dense veils of dust that would otherwise obstruct visible light telescopes.",
-      "zh": "超大質量黑洞蘊含著太陽數百萬至數十億倍的質量，通常靜靜蟄伏於大型星系的中心。然而，當兩座星系無可避免地合併時，它們核心的龐然巨獸便會被巨大的重力牽引到一起，展開朝向最終融合的混沌旋繞。隨著這些宇宙巨獸加速運行，巨大的摩擦力將周圍的氣體與星際碎片加熱至數百萬度，促使兩個核心周圍的吸積盤釋放出璀璨的高能 X 射線爆發。由於錢卓望遠鏡專精於辨識高能輻射，這讓科學家得以穿透濃密的塵埃帷幕，否則這些塵埃將徹底阻擋可見光望遠鏡的視野。"
+      "en": "At the core of this engineering revolution is the science of additive manufacturing, commonly known as 3D printing, adapted for microgravity. On Earth, gravity naturally settles molten materials and pulls trapped air bubbles upward during industrial fabrication. In orbit, fluid dynamics behave unpredictably, forcing engineers to calibrate novel extrusion nozzles that print intricate metallic gears and polymer tools without structural flaws. Simultaneously, scientists are formulating synthetic binders that could eventually blend with extraterrestrial regolith—the loose dust covering planetary surfaces—to create resilient cosmic concrete capable of shielding crews from lethal cosmic radiation.",
+      "zh": "這場工程革命的核心在於專為微重力環境調整的積層製造技術（即俗稱的3D列印）。在地球上，重力會在工業製造過程中自然沉降熔融材料並將滯留的氣泡向上拉出。然而在軌道上，流體力學的表現難以預測，迫使工程師校準新型擠出噴嘴，以列印出沒有結構瑕疵的複雜金屬齒輪與聚合物工具。與此同時，科學家正在配製合成黏著劑，未來可與地外風化層（覆蓋行星表面的鬆散塵土）混合，製造出能保護組員免受致命宇宙輻射侵害的韌性宇宙混凝土。"
     },
     {
-      "en": "Resolving such closely situated structures across immense cosmological distances presented a formidable challenge for astronomers. At first glance, standard optical surveys perceived only a single, indistinguishable blur of energetic luminescence. However, by carefully calibrating Chandra’s sharp spatial resolution and analyzing the distinct energetic signatures, the researchers successfully separated the dual X-ray sources. \"Distinguishing two distinct gravitational engines separated by so narrow a gulf requires exceptional precision,\" explained lead researchers, noting that earlier models predicted such tight pairs should be exceedingly rare in the young cosmos. This discovery demonstrates that dual supermassive systems formed far more rapidly than previously assumed.",
-      "zh": "要跨越如此遙遠的宇宙距離解析相距如此緊密的結構，對天文學家而言是一項極為艱鉅的挑戰。乍看之下，常規的光學巡天觀測只能看見一團模糊、無法分辨的高能發光體。然而，藉由仔細校準錢卓望遠鏡的高銳利度空間解析度並分析其獨特的能量特徵，研究團隊成功分離出兩個獨立的 X 射線源。主要研究人員解釋：「要分辨出僅相隔如此狹窄鴻溝的兩個獨立重力引擎，需要非凡的精確度。」他們也指出，先前的理論模型預測此類緊密黑洞對在年輕的宇宙中應當極為罕見。這項發現證實，雙超大質量系統的形成速度遠比過去假定的還要迅捷。"
+      "en": "Overcoming operational friction in deep space requires continuous improvisation and extreme resourcefulness. Materials sent beyond low Earth orbit endure relentless temperature swings, intense bombardment by micrometeorites, and corrosive atmospheric dust. To address these vulnerabilities, researchers utilize autonomous testing rigs on the station to evaluate whether recycled plastics maintain their tensile strength after repeated melt-and-print cycles. NASA engineers emphasize that an expedition to Mars cannot depend on emergency resupply vessels from Earth; every single discarded wrapper, discarded container, or worn-out bolt must be reclaimed to fabricate replacement hardware.",
+      "zh": "克服深空中的運作阻力需要持續的即興應變與極致的足智多謀。被送出近地軌道以外的材料必須承受劇烈的溫度震盪、微隕石的猛烈撞擊以及具腐蝕性的環境塵埃。為了解決這些脆弱點，研究人員利用太空站上的自主測試機台，評估回收塑膠在經過多次融化與列印循環後是否仍能維持其抗拉強度。NASA工程師強調，前往火星的探險絕不能依賴來自地球的緊急補給船；每一個廢棄包裝紙、報廢容器或磨損螺栓都必須回收，用以製造替換硬體。"
     },
     {
-      "en": "Ultimately, tracking this celestial duo provides critical empirical data regarding the violent life cycles of early galaxies. Over the next several hundred million years, the duo will continue to lose orbital energy, eventually coalescing into a single, monstrous black hole while unleashing ripples of gravitational waves across spacetime. By studying these extreme gravitational environments, scientists can refine theoretical simulations of how the universe grew from primordial clouds into intricate cosmic webs. This landmark breakthrough not only redefines our timeline of galactic growth but also provides an invaluable roadmap for next-generation observatories seeking out cosmic collisions.",
-      "zh": "歸根結底，追蹤這一對天體為早期星系的劇烈生命週期提供了關鍵的實證數據。在接下來的數億年裡，這對黑洞將持續失去軌道能量，最終聚合成一個單一且更加駭人的超級黑洞，同時在時空結構中釋放出層層的重力波漣漪。藉由研究這些極端的重力環境，科學家得以改善並完善理論模擬，了解宇宙如何從原始氣體雲逐步演變成錯綜複雜的宇宙網。這項里程碑式的突破不僅重新定義了我們對星系成長時程的認知，更為尋找宇宙碰撞的下一代天文台提供了無價的指引地圖。"
+      "en": "Ultimately, the lessons gleaned from off-world construction will facilitate profound transformations back on our home planet. The closed-loop architecture designed to withstand hostile planetary environments offers direct applications for sustainable green housing and disaster relief shelters in remote terrestrial regions. By learning to construct viable shelters with minimal waste and localized materials, humanity is not merely preparing to conquer distant horizons—we are also discovering smarter, more sustainable pathways to preserve the delicate ecosystems of Earth.",
+      "zh": "最終，從異星建造中獲得的經驗將促進我們母星上的深遠變革。為了抵禦嚴酷外星環境而設計的閉環建築架構，能直接應用於偏遠陸地區域的永續綠建築與防災避難所。透過學習以極低浪費和現地材料構建切實可行的庇護所，人類不僅僅是在為征服遙遠的地平線做準備，更在探索更具智慧且永續的途徑，以維護地球脆弱的生態系統。"
     }
   ],
   "vocabulary": {
-    "relentless": {
-      "word": "relentless",
-      "syllables": "re·lent·less",
-      "pos": "adj. 形容詞",
-      "zh": "持續不斷的；不屈不撓的",
-      "explanation": "形容重力牽引或自然力量極為強烈且不曾停歇地持續發生。",
-      "example": "The relentless pull of gravity caused the two cosmic bodies to draw closer."
-    },
-    "minuscule": {
-      "word": "minuscule",
-      "syllables": "min·us·cule",
-      "pos": "adj. 形容詞",
-      "zh": "極微小的；微不足道的",
-      "explanation": "文中用於對比天文尺度下的距離，突顯 570 光年在星系尺度中非常狹窄。",
-      "example": "Compared to the vastness of the galaxy, the distance between the stars was minuscule."
-    },
     "unprecedented": {
       "word": "unprecedented",
       "syllables": "un·prec·e·dent·ed",
       "pos": "adj. 形容詞",
-      "zh": "史無前例的；空前的",
-      "explanation": "指在此次觀測之前從未記錄過如此早期且緊密的黑洞系統。",
-      "example": "The deep-space probe captured images of unprecedented clarity."
+      "zh": "前所未有的；史無前例的",
+      "explanation": "指過去從未發生過或未曾見過的事物，形容建立外星基地的難度極高。",
+      "example": "Scientists faced unprecedented challenges when designing instruments to survive extreme Martian winters."
     },
-    "inevitably": {
-      "word": "inevitably",
-      "syllables": "in·ev·i·ta·bly",
-      "pos": "adv. 副詞",
-      "zh": "不可避免地；必然地",
-      "explanation": "表示在特定物理法則或重力作用下，結果必定會發生。",
-      "example": "When massive galaxies collide, their central cores inevitably interact."
-    },
-    "friction": {
-      "word": "friction",
-      "syllables": "fric·tion",
+    "constraints": {
+      "word": "constraint",
+      "syllables": "con·straint",
       "pos": "n. 名詞",
-      "zh": "摩擦力；摩擦",
-      "explanation": "指物質在高速盤旋運動時彼此摩擦碰撞，產生極高溫度的物理機制。",
-      "example": "The friction generated by atmospheric entry causes meteorites to glow brightly."
+      "zh": "限制；約束條件",
+      "explanation": "指限制行動自由或資源上限的條件，文中指火箭能攜帶的重量限制。",
+      "example": "Budget constraints prevented the school robotics club from ordering specialized metal parts."
     },
-    "discerning": {
-      "word": "discern",
-      "syllables": "dis·cern",
-      "pos": "v. 動詞",
-      "zh": "辨識；察覺",
-      "explanation": "文中以動名詞形式表示錢卓望遠鏡具備精確辨認、分離微弱訊號的能力。",
-      "example": "The sensor is capable of discerning faint radiation signals from background noise."
-    },
-    "obstruct": {
-      "word": "obstruct",
-      "syllables": "ob·struct",
-      "pos": "v. 動詞",
-      "zh": "阻礙；遮擋",
-      "explanation": "指厚重的星際塵埃遮蔽了光線，使得可見光無法穿透傳遞。",
-      "example": "Thick volcanic ash clouds obstructed the pilots' view of the horizon."
-    },
-    "formidable": {
-      "word": "formidable",
-      "syllables": "for·mi·da·ble",
+    "innovative": {
+      "word": "innovative",
+      "syllables": "in·no·va·tive",
       "pos": "adj. 形容詞",
-      "zh": "艱鉅的；令人敬畏的",
-      "explanation": "形容科學觀測任務極為困難，需要突破高難度技術限制。",
-      "example": "Calculating the precise trajectory of the asteroid was a formidable challenge."
+      "zh": "創新的；革新的",
+      "explanation": "描述採用新點子或開創性技術的方法，以解決前所未有的工程難題。",
+      "example": "The young engineers proposed an innovative water filtration system using solar power."
     },
-    "calibrating": {
+    "microgravity": {
+      "word": "microgravity",
+      "syllables": "mi·cro·grav·i·ty",
+      "pos": "n. 名詞",
+      "zh": "微重力；失重狀態",
+      "explanation": "指重力極微弱的太空環境，在此條件下液體流動與材料冷卻方式與地面不同。",
+      "example": "Plant roots grow in unexpected spiral patterns when cultivated in microgravity."
+    },
+    "calibrate": {
       "word": "calibrate",
       "syllables": "cal·i·brate",
       "pos": "v. 動詞",
-      "zh": "校準；精密調整",
-      "explanation": "指科學家細緻調整儀器參數以消除誤差，確保觀測數據的精準度。",
-      "example": "Technicians spent hours calibrating the telescope before beginning the night observation."
+      "zh": "校準；精確調整",
+      "explanation": "指精確調整儀器或設備的參數，確保其在特殊環境下能精準運作。",
+      "example": "Technicians must carefully calibrate the telescope mirrors before capturing deep-sky images."
     },
-    "assumed": {
-      "word": "assume",
-      "syllables": "as·sume",
-      "pos": "v. 動詞",
-      "zh": "預設；假定",
-      "explanation": "在取得實證數據前，科學界基於理論所做出的推測或預估。",
-      "example": "Researchers once assumed that liquid water could not exist on icy moons."
-    },
-    "empirical": {
-      "word": "empirical",
-      "syllables": "em·pir·i·cal",
+    "synthetic": {
+      "word": "synthetic",
+      "syllables": "syn·thet·ic",
       "pos": "adj. 形容詞",
-      "zh": "實證的；以經驗觀察為依據的",
-      "explanation": "指來自直接觀測或科學實驗而非單純理論推想的真實數據。",
-      "example": "Scientists require empirical evidence before accepting a revolutionary new theory."
+      "zh": "人造的；合成的",
+      "explanation": "指非天然存在、透過化學反應或人工程序製造的材料或物質。",
+      "example": "Durable synthetic fabrics are frequently used to construct high-altitude weather balloons."
     },
-    "coalescing": {
-      "word": "coalesce",
-      "syllables": "co·a·lesce",
-      "pos": "v. 動詞",
-      "zh": "聚合；合併",
-      "explanation": "描述兩個獨立天體在軌道衰減後，最終融合為單一實體的過程。",
-      "example": "The small droplets gradually combined, coalescing into a single large stream."
-    },
-    "refine": {
-      "word": "refine",
-      "syllables": "re·fine",
-      "pos": "v. 動詞",
-      "zh": "改善；使完善",
-      "explanation": "指科學家透過新發現的數據來修正並提升電腦模擬的準確度。",
-      "example": "Astronomers use new observational data to refine their planetary models."
-    },
-    "intricate": {
-      "word": "intricate",
-      "syllables": "in·tri·cate",
+    "resilient": {
+      "word": "resilient",
+      "syllables": "re·sil·ient",
       "pos": "adj. 形容詞",
-      "zh": "錯綜複雜的；精細的",
-      "explanation": "形容宇宙由無數星系與暗物質纖維交織而成的複雜結構網絡。",
-      "example": "The microscope revealed an intricate network of tiny veins within the leaf."
+      "zh": "具韌性的；能迅速復原的",
+      "explanation": "指材料能承受嚴酷環境打擊而不破裂受損，具備高強度與耐受力。",
+      "example": "Mangrove trees possess resilient root systems that withstand violent coastal storms."
+    },
+    "vulnerabilities": {
+      "word": "vulnerability",
+      "syllables": "vul·ner·a·bil·i·ty",
+      "pos": "n. 名詞",
+      "zh": "弱點；易受傷害的脆弱處",
+      "explanation": "指系統或結構中容易受到外在破壞或缺陷威脅的薄弱環節。",
+      "example": "Engineers conducted rigorous stress tests to expose hidden vulnerabilities in the bridge design."
+    },
+    "utilize": {
+      "word": "utilize",
+      "syllables": "u·ti·lize",
+      "pos": "v. 動詞",
+      "zh": "利用；使用",
+      "explanation": "指有效率或實用地使用某項工具、技術或資源來達成特定目的。",
+      "example": "Modern electric vehicles utilize regenerative braking to recover lost kinetic energy."
+    },
+    "autonomous": {
+      "word": "autonomous",
+      "syllables": "au·ton·o·mous",
+      "pos": "adj. 形容詞",
+      "zh": "自主的；自動獨立運行的",
+      "explanation": "指機械或系統無需人類持續介入即可自行運作與決策的特性。",
+      "example": "The autonomous rover traversed rough planetary terrain by analyzing obstacles in real time."
+    },
+    "facilitate": {
+      "word": "facilitate",
+      "syllables": "fa·cil·i·tate",
+      "pos": "v. 動詞",
+      "zh": "促進；使順暢進行",
+      "explanation": "指使某個進程、研發或轉型變得更加容易或迅速推進。",
+      "example": "Interactive digital diagrams help facilitate a deeper understanding of complex physics concepts."
+    },
+    "viable": {
+      "word": "viable",
+      "syllables": "vi·a·ble",
+      "pos": "adj. 形容詞",
+      "zh": "可行的；能成功發展的",
+      "explanation": "指方案或建造物切實可行且能夠長期持續生存或運作。",
+      "example": "Geothermal energy represents a viable alternative power source for isolated communities."
+    },
+    "terrestrial": {
+      "word": "terrestrial",
+      "syllables": "ter·res·tri·al",
+      "pos": "adj. 形容詞",
+      "zh": "陸地的；地球上的",
+      "explanation": "與外太空相對，指屬於地球本土環境或陸地生態的事物。",
+      "example": "Studying desert geology aids our interpretation of distant terrestrial landscapes on Mars."
+    },
+    "withstand": {
+      "word": "withstand",
+      "syllables": "with·stand",
+      "pos": "v. 動詞",
+      "zh": "抵擋；經受住",
+      "explanation": "指承受住巨大的物理壓力、極端高低溫或惡劣環境而不瓦解。",
+      "example": "The specialized heat shield was engineered to withstand temperatures exceeding 3,000 degrees."
     }
   },
   "quiz": [
     {
-      "question": "What is the central discovery reported in the article?",
+      "question": "What is the central idea of the article?",
       "options": [
-        "A. Astronomers discovered a new method to capture visible light through cosmic dust.",
-        "B. NASA’s Chandra telescope verified the tightest known orbiting supermassive black hole pair in the early universe.",
-        "C. Scientists proved that early galaxies never collided during cosmic history.",
-        "D. Researchers discovered a solitary black hole traveling across the cosmos without a host galaxy."
+        "Astronauts are abandoning traditional spacecraft designs to establish private commercial ports in orbit.",
+        "Space station experiments in 3D printing and recycling are paving the way for durable planetary bases and sustainable Earth tech.",
+        "Engineers have determined that sending metal beams from Earth remains the most affordable strategy for lunar colonization.",
+        "Autonomous planetary rovers have completely replaced human crews in building habitats across the solar system."
       ],
       "answer": 1,
-      "explanation": "第一段與全文重點皆在說明天文學家利用 NASA 錢卓望遠鏡，在早期宇宙中發現並證實了已知相距最近（僅 570 光年）的一對超大質量黑洞。"
+      "explanation": "本文主旨闡述太空人與科學家如何利用國際太空站進行3D列印、現地材料利用與循環回收技術實驗，為建立月球與火星基地奠定基礎，同時回饋地球永續科技。"
     },
     {
-      "question": "According to the article, why was Chandra's X-ray detection capability essential for identifying the black holes?",
+      "question": "According to the passage, why cannot future astronauts transport conventional construction materials like steel beams to Mars?",
       "options": [
-        "A. It cooled down the accretion disks so optical cameras could photograph them.",
-        "B. It emitted artificial light to illuminate the dark centers of the galaxies.",
-        "C. It penetrated thick veils of interstellar dust that block visible light telescopes.",
-        "D. It slowed down the orbital speed of the black holes to allow clearer pictures."
+        "Severe rocket payload constraints make shipping heavy cargo impractical.",
+        "Martian gravity dissolves standard earthly building supplies instantly.",
+        "International space treaties strictly prohibit using metal on extraterrestrial bodies.",
+        "Cosmic radiation disintegrates ordinary steel before rockets leave Earth's orbit."
+      ],
+      "answer": 0,
+      "explanation": "第一段明確指出：「Astronauts cannot pack lumber, steel beams, or heavy construction cranes aboard their rockets due to severe payload constraints.」，說明火箭嚴苛的有效酬載限制是主要原因。"
+    },
+    {
+      "question": "As used in paragraph 2, what does the term 'regolith' refer to?",
+      "options": [
+        "A rare synthetic liquid created in orbiting chemistry laboratories.",
+        "The loose planetary dust and broken rock covering extraterrestrial surfaces.",
+        "A specialized rocket fuel used to power emergency resupply capsules.",
+        "A protective metallic coating applied to astronaut spacesuits."
+      ],
+      "answer": 1,
+      "explanation": "第二段將 regolith 定義為「the loose dust covering planetary surfaces」，即覆蓋於行星表面的鬆散風化層塵土。"
+    },
+    {
+      "question": "What can be inferred about future long-duration missions to Mars from paragraph 3?",
+      "options": [
+        "Astronauts will receive weekly supply packages delivered by high-speed drones.",
+        "Crews must achieve total self-sufficiency because resupply from Earth is impossible during emergencies.",
+        "Recycling plastic weakens tools so severely that crew members will avoid using it.",
+        "Engineers plan to abandon 3D printing in favor of digging deep underground tunnels."
+      ],
+      "answer": 1,
+      "explanation": "第三段指出火星探險「cannot depend on emergency resupply vessels from Earth」，每一件廢料都必須回收再製，可推論組員必須完全自給自足。"
+    },
+    {
+      "question": "How does the author organize the progression of ideas in the article?",
+      "options": [
+        "By presenting a historical timeline of space flight, followed by biographical portraits of famous astronauts.",
+        "By debating opposing political viewpoints regarding the budget cuts of modern space agencies.",
+        "By identifying a core logistical challenge, detailing technical microgravity solutions, and concluding with terrestrial benefits.",
+        "By comparing the atmospheric composition of Venus directly against the soil chemistry of Jupiter."
       ],
       "answer": 2,
-      "explanation": "第二段最後指出，錢卓望遠鏡專精於辨識高能輻射，這使科學家得以穿透阻擋可見光望遠鏡的厚重星際塵埃帷幕（pierce through dense veils of dust that would otherwise obstruct visible light telescopes）。"
+      "explanation": "文章結構循序漸進：第一段提出外星建造的物流重量挑戰；第二、三段詳述微重力3D列印與廢料回收等技術解方；第四段總結這些太空技術對地球永續綠建築的深遠助益。"
     },
     {
-      "question": "As used in paragraph 3, what does the word \"formidable\" most nearly mean?",
+      "question": "According to paragraph 2, what direct effect does microgravity have on industrial manufacturing processes?",
       "options": [
-        "A. Demanding immense skill and effort",
-        "B. Dangerously radioactive",
-        "C. Easily accomplished with basic equipment",
-        "D. Unimportant to modern science"
-      ],
-      "answer": 0,
-      "explanation": "\"Formidable\" 在文中用來修飾跨越遙遠宇宙距離解析緊密結構的任務，意思是「極為艱鉅的、需要巨大付出與高超技術的」。"
-    },
-    {
-      "question": "What can be inferred about earlier scientific models based on paragraph 3?",
-      "options": [
-        "A. They accurately predicted the exact locations of all dual black hole systems.",
-        "B. They underestimated how quickly closely orbiting supermassive black hole pairs could develop.",
-        "C. They claimed that supermassive black holes could never emit X-ray radiation.",
-        "D. They suggested that early cosmic collisions occurred much faster than modern collisions."
+        "It speeds up chemical solidification without requiring heat.",
+        "It causes fluid dynamics to behave unpredictably because bubbles and molten materials do not settle naturally.",
+        "It automatically purifies toxic gases from industrial printing resins.",
+        "It prevents all metals from ever bonding with synthetic polymers."
       ],
       "answer": 1,
-      "explanation": "第三段提到先前的理論模型預測此類緊密黑洞對在年輕宇宙中應極為罕見，但這項發現證明雙黑洞系統的形成速度遠比過去假設的更快，因此可推論舊模型低估了它們發展的速度。"
-    },
-    {
-      "question": "What is the primary function of paragraph 4 in the overall structure of the article?",
-      "options": [
-        "A. To criticize previous observatories for failing to collect adequate data",
-        "B. To outline the future fate of the black hole pair and explain the broader importance of the discovery",
-        "C. To question the accuracy of the measurements provided by the Chandra telescope",
-        "D. To provide a biographical overview of the astrophysicists involved in the project"
-      ],
-      "answer": 1,
-      "explanation": "第四段作為結論段，概述了這對黑洞未來數億年將持續失去能量並最終聚合的宿命，同時闡述該發現對完善宇宙演化理論與引導下一代天文望遠鏡的宏觀科學價值。"
-    },
-    {
-      "question": "According to paragraph 2, what causes the accretion disks surrounding the black holes to emit intense X-rays?",
-      "options": [
-        "A. Extreme friction that superheats swirling gas and debris to millions of degrees",
-        "B. Sudden gravitational explosions caused by colliding asteroids",
-        "C. Chemical reactions between hydrogen molecules and cold dark matter",
-        "D. Light reflected from nearby newborn stars in the host galaxy"
-      ],
-      "answer": 0,
-      "explanation": "第二段明確指出，當黑洞加速運動時，巨大的摩擦力將周圍的氣體與星際碎片加熱到數百萬度（immense friction heats up surrounding gas and interstellar debris），進而使吸積盤爆發出強烈的 X 射線。"
+      "explanation": "第二段說明在地球上重力會使熔融材料沉降並排出氣泡，但在軌道微重力下「fluid dynamics behave unpredictably」（流體力學行為難以預測），迫使工程師重新校準設備。"
     }
   ],
-  "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/chandra/2026/doubleagn.jpg?w=2048&#038;h=2048&#038;fit=clip",
-  "source_url": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/",
+  "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/iss-demo-tesserae-tiles-trimmed-1.mp4",
+  "source_url": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/",
   "cloud_audio": {
     "cloud_uk_male": {
       "label": "🇬🇧 雲端真人級｜UK English Male (英式男主播)",
