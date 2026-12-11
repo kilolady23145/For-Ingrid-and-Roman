@@ -1,213 +1,213 @@
 {
-  "selected_id": 6,
-  "date": "2026-12-11",
-  "category": "🔭 Space & Cosmos",
+  "selected_id": 1,
+  "date": "2026-12-12",
+  "category": "🌍 Planet & Wildlife",
   "level": "US Grade 7–8 (Lexile 1050L｜CEFR B2)",
-  "title": "Building Beyond Earth: How Space Station Science Is Shaping Future Moon and Mars Bases",
-  "title_zh": "在地球之外築巢：太空站實驗如何奠定未來月球與火星基地基石",
-  "image_caption": "Astronauts aboard the International Space Station test advanced manufacturing and material fabrication techniques in microgravity to support future planetary habitats.（國際太空站上的太空人正在微重力環境下測試先進製造與材料加工技術，為未來的行星棲息地奠定基礎。）",
+  "title": "Historic Ruins Transformed into High-Tech Sanctuaries for Britain's Rarest Bats",
+  "title_zh": "歷史古蹟搖身一變！英國斥資改造老宅打造珍稀蝙蝠專屬庇護所",
+  "image_caption": "Restoration specialists modify historic stone outbuildings to craft precision-engineered thermal roosts for endangered horseshoe bats. / 修復專家對歷史悠久的石造附屬建築進行結構改造，為瀕危的馬鐵菊頭蝠打造精密控溫的棲息庇護所。",
   "paragraphs": [
     {
-      "en": "Traveling millions of miles across the solar system is an astonishing technological achievement, but establishing permanent human outposts on the Moon and Mars presents an entirely unprecedented challenge. Astronauts cannot pack lumber, steel beams, or heavy construction cranes aboard their rockets due to severe payload constraints. Instead, future pioneers must master the art of extraterrestrial self-reliance. High above our planet, the International Space Station (ISS) has transformed into an orbiting laboratory where researchers are developing innovative methods to manufacture structural components, recycle scarce supplies, and assemble durable habitats in the vacuum of space.",
-      "zh": "橫越太陽系數百萬英里固然是一項令人讚嘆的技術成就，但在月球與火星上建立永久的人類前哨站，則帶來了前所未有的全新挑戰。由於嚴苛的有效酬載限制，太空人無法在火箭上裝載木材、鋼樑或重型起重機。因此，未來的先驅者必須掌握地外自給自足的技術。在高懸於地球之上的國際太空站（ISS）已轉變為一座軌道實驗室，研究人員正致力於開發創新方法，在太空真空中製造結構組件、回收稀缺物資並組裝堅固耐用的棲息地。"
+      "en": "In a secluded corner of the British countryside, an abandoned stone cottage and a crumbling barn are receiving an unconventional architectural makeover. Instead of catering to human residents, this 260,000-pound initiative is meticulously customized for some of the nation's most vulnerable winged mammals. Conservation biologists have teamed up with historic preservationists to rehabilitate these derelict structures into state-of-the-art sanctuaries tailored specifically for rare horseshoe bats. By integrating specialized microclimatic engineering with classical masonry, the project showcases how neglected human architecture can be transformed into an indispensable refuge for threatened wildlife.",
+      "zh": "在英國鄉間一處僻靜的角落裡，一棟廢棄的石造小屋與一間傾頹的穀倉正經歷一場與眾不同的大翻修。這項耗資二十六萬英鎊的保育計畫並非為了人類住客而規劃，而是專為全英國最脆弱的翼手目哺乳動物量身打造。保育生物學家與歷史建築維護團隊攜手合作，將這些殘破不堪的舊建築改造成頂尖的庇護所，特別針對稀有的馬鐵菊頭蝠提供棲息環境。這項工程透過將精密的微氣候工程技術與傳統石造工法相結合，充分展示了遭廢棄的人類歷史建築如何華麗轉身，成為瀕危野生動物不可或缺的避難所。"
     },
     {
-      "en": "At the core of this engineering revolution is the science of additive manufacturing, commonly known as 3D printing, adapted for microgravity. On Earth, gravity naturally settles molten materials and pulls trapped air bubbles upward during industrial fabrication. In orbit, fluid dynamics behave unpredictably, forcing engineers to calibrate novel extrusion nozzles that print intricate metallic gears and polymer tools without structural flaws. Simultaneously, scientists are formulating synthetic binders that could eventually blend with extraterrestrial regolith—the loose dust covering planetary surfaces—to create resilient cosmic concrete capable of shielding crews from lethal cosmic radiation.",
-      "zh": "這場工程革命的核心在於專為微重力環境調整的積層製造技術（即俗稱的3D列印）。在地球上，重力會在工業製造過程中自然沉降熔融材料並將滯留的氣泡向上拉出。然而在軌道上，流體力學的表現難以預測，迫使工程師校準新型擠出噴嘴，以列印出沒有結構瑕疵的複雜金屬齒輪與聚合物工具。與此同時，科學家正在配製合成黏著劑，未來可與地外風化層（覆蓋行星表面的鬆散塵土）混合，製造出能保護組員免受致命宇宙輻射侵害的韌性宇宙混凝土。"
+      "en": "Understanding bat biology reveals why such extreme interventions are essential for survival. Horseshoe bats are notoriously sensitive to environmental fluctuations; their physiological needs shift dramatically throughout the seasons. During the freezing winter, they require undisturbed, damp chambers with stable temperatures slightly above freezing so they can enter torpor—a dormant state that conserves metabolic energy. Conversely, in the summer, breeding females establish communal maternity colonies that demand warm, draft-free attics where fragile pups can maintain body heat while their mothers forage for nocturnal insects. Modern agricultural development and urban expansion have decimated the natural caverns and ancient hollow trees that historically provided these distinct atmospheric conditions.",
+      "zh": "深入探究蝙蝠的生理機制，便能理解為何如此極端的干預手段對其生存而言不可或缺。馬鐵菊頭蝠對周遭環境的波動具有出名的敏銳度；牠們的生理需求會隨著季節更迭而產生急劇變化。在嚴寒的冬季，牠們需要未受人為干擾、濕度充足且溫度穩定維持在冰點之上的封閉空間，以便進入「蟄伏」——一種能保留代謝能量的深度休眠狀態。相反地，到了夏季，繁殖期的母蝠會建立群體育幼群落，這時牠們則亟需溫暖、無穿堂風的閣樓空間，好讓脆弱的幼蝠在母親外出捕食夜行性昆蟲時維持體溫。然而，現代農業開發與城市擴張，已摧毀了歷史上曾提供這類特殊氣候條件的天然洞穴與古老中空樹木。"
     },
     {
-      "en": "Overcoming operational friction in deep space requires continuous improvisation and extreme resourcefulness. Materials sent beyond low Earth orbit endure relentless temperature swings, intense bombardment by micrometeorites, and corrosive atmospheric dust. To address these vulnerabilities, researchers utilize autonomous testing rigs on the station to evaluate whether recycled plastics maintain their tensile strength after repeated melt-and-print cycles. NASA engineers emphasize that an expedition to Mars cannot depend on emergency resupply vessels from Earth; every single discarded wrapper, discarded container, or worn-out bolt must be reclaimed to fabricate replacement hardware.",
-      "zh": "克服深空中的運作阻力需要持續的即興應變與極致的足智多謀。被送出近地軌道以外的材料必須承受劇烈的溫度震盪、微隕石的猛烈撞擊以及具腐蝕性的環境塵埃。為了解決這些脆弱點，研究人員利用太空站上的自主測試機台，評估回收塑膠在經過多次融化與列印循環後是否仍能維持其抗拉強度。NASA工程師強調，前往火星的探險絕不能依賴來自地球的緊急補給船；每一個廢棄包裝紙、報廢容器或磨損螺栓都必須回收，用以製造替換硬體。"
+      "en": "To replicate these delicate habitats, engineers faced substantial logistical hurdles. They installed insulated ceiling baffles and thermal wooden linings that naturally trap rising warmth within the upper chambers, while simultaneously carving lower crawl spaces designed to accumulate cold, heavy air. Custom \"bat flaps\" and narrow roof crevices were carefully calibrated to permit effortless aerial access for nocturnal inhabitants while repelling predatory domestic cats and aggressive birds of prey. Environmental sensors will continuously monitor internal humidity and temperature gradients, enabling researchers to document precisely how the colony acclimates to each modified zone over successive generations.",
+      "zh": "為了模擬這些微妙精緻的棲地，工程師面臨了相當嚴峻的後勤挑戰。他們在建築上層安裝了隔熱天花板導流板與保溫木質內襯，能自然留住上升的暖空氣；同時，他們在底層開鑿出狹窄的爬行通道，藉此沉降並匯聚寒冷沉重的空氣。特製的「蝙蝠活門」與狹窄的屋頂縫隙經過精密校準，既能讓這些夜行性動物毫無阻礙地自由飛進飛出，又能成功阻絕掠食性的家貓以及兇猛猛禽的侵擾。環境感測器將全天候監控內部的濕度與溫度梯度，使研究人員能夠精準記錄蝙蝠群落如何在歷經世代繁衍的過程中適應每個改造區域。"
     },
     {
-      "en": "Ultimately, the lessons gleaned from off-world construction will facilitate profound transformations back on our home planet. The closed-loop architecture designed to withstand hostile planetary environments offers direct applications for sustainable green housing and disaster relief shelters in remote terrestrial regions. By learning to construct viable shelters with minimal waste and localized materials, humanity is not merely preparing to conquer distant horizons—we are also discovering smarter, more sustainable pathways to preserve the delicate ecosystems of Earth.",
-      "zh": "最終，從異星建造中獲得的經驗將促進我們母星上的深遠變革。為了抵禦嚴酷外星環境而設計的閉環建築架構，能直接應用於偏遠陸地區域的永續綠建築與防災避難所。透過學習以極低浪費和現地材料構建切實可行的庇護所，人類不僅僅是在為征服遙遠的地平線做準備，更在探索更具智慧且永續的途徑，以維護地球脆弱的生態系統。"
+      "en": "Beyond rescuing a singular species, this ambitious restoration illustrates the profound ecological value that bats provide to surrounding landscapes. As voracious predators of agricultural pests, healthy bat populations naturally suppress crop-damaging moths and beetles, saving farming communities substantial pesticide expenses. Wildlife experts emphasize that safeguarding these mammals requires innovative perspectives that bridge cultural heritage and biodiversity preservation. By demonstrating that crumbling historic landmarks can double as high-yield ecological reserves, scientists hope to inspire communities worldwide to reimagine human spaces as sustainable corridors where wildlife can flourish indefinitely.",
+      "zh": "這項雄心勃勃的修復工程不僅僅是拯救單一物種，更彰顯了蝙蝠為周邊生態景觀所帶來的深遠價值。作為農業害蟲的大胃王掠食者，健康的蝙蝠族群能自然抑制破壞農作物的蛾類與甲蟲，為農業社區省下龐大的農藥開銷。野生動物專家強調，要守護這些哺乳動物，必須具備能將文化遺產保存與生物多樣性維護相互連結的創新思維。透過證明傾頹的歷史地標能夠兼作高效能的生態保護區，科學家期望啟發全球更多社區重新想像人造空間的潛力，將其打造成能讓野生動物長久繁衍共存的永續生態廊道。"
     }
   ],
   "vocabulary": {
-    "unprecedented": {
-      "word": "unprecedented",
-      "syllables": "un·prec·e·dent·ed",
+    "unconventional": {
+      "word": "unconventional",
+      "syllables": "un·con·ven·tion·al",
       "pos": "adj. 形容詞",
-      "zh": "前所未有的；史無前例的",
-      "explanation": "指過去從未發生過或未曾見過的事物，形容建立外星基地的難度極高。",
-      "example": "Scientists faced unprecedented challenges when designing instruments to survive extreme Martian winters."
+      "zh": "打破常規的；非傳統的",
+      "explanation": "指突破傳統做法或不同於平常慣例的新穎構想，文中指專門為蝙蝠翻修房屋的罕見舉措。",
+      "example": "The marine biologist used an unconventional technique to track whale migration patterns across the Pacific."
     },
-    "constraints": {
-      "word": "constraint",
-      "syllables": "con·straint",
-      "pos": "n. 名詞",
-      "zh": "限制；約束條件",
-      "explanation": "指限制行動自由或資源上限的條件，文中指火箭能攜帶的重量限制。",
-      "example": "Budget constraints prevented the school robotics club from ordering specialized metal parts."
+    "rehabilitate": {
+      "word": "rehabilitate",
+      "syllables": "re·ha·bil·i·tate",
+      "pos": "v. 動詞",
+      "zh": "修復；改造；使復原",
+      "explanation": "指將受損、荒廢的建築物或環境修復至能發揮良好功能之狀態。",
+      "example": "The community raised funds to rehabilitate the neglected wetland and attract migrating waterfowl."
     },
-    "innovative": {
-      "word": "innovative",
-      "syllables": "in·no·va·tive",
+    "derelict": {
+      "word": "derelict",
+      "syllables": "der·e·lict",
       "pos": "adj. 形容詞",
-      "zh": "創新的；革新的",
-      "explanation": "描述採用新點子或開創性技術的方法，以解決前所未有的工程難題。",
-      "example": "The young engineers proposed an innovative water filtration system using solar power."
+      "zh": "荒廢的；被遺棄的",
+      "explanation": "形容建築物或設施長期無人使用且缺乏維護，處於殘破荒廢的外觀狀態。",
+      "example": "Owls frequently establish nesting sites inside derelict barns abandoned by early settlers."
     },
-    "microgravity": {
-      "word": "microgravity",
-      "syllables": "mi·cro·grav·i·ty",
+    "indispensable": {
+      "word": "indispensable",
+      "syllables": "in·dis·pen·sa·ble",
+      "pos": "adj. 形容詞",
+      "zh": "不可或缺的；必需的",
+      "explanation": "表示極度重要、絕對不能缺少的人事物，文中強調這些避難所對蝙蝠存續的關鍵性。",
+      "example": "Microscopic phytoplankton are indispensable to ocean ecosystems because they produce immense amounts of oxygen."
+    },
+    "interventions": {
+      "word": "intervention",
+      "syllables": "in·ter·ven·tion",
       "pos": "n. 名詞",
-      "zh": "微重力；失重狀態",
-      "explanation": "指重力極微弱的太空環境，在此條件下液體流動與材料冷卻方式與地面不同。",
-      "example": "Plant roots grow in unexpected spiral patterns when cultivated in microgravity."
+      "zh": "介入措施；人為干預",
+      "explanation": "指為了改變不良局面或防止物種滅絕而採取的主動干預行動與科學策略。",
+      "example": "Early conservation interventions prevented the rare island foxes from disappearing completely."
     },
-    "calibrate": {
+    "fluctuations": {
+      "word": "fluctuation",
+      "syllables": "fluc·tu·a·tion",
+      "pos": "n. 名詞",
+      "zh": "波動；上下起伏",
+      "explanation": "指氣溫、濕度或數值持續不規則地變動，文中指蝙蝠對周遭環境溫度變化的敏銳感受。",
+      "example": "Sudden temperature fluctuations in the river caused distress among the native trout population."
+    },
+    "physiological": {
+      "word": "physiological",
+      "syllables": "phys·i·o·log·i·cal",
+      "pos": "adj. 形容詞",
+      "zh": "生理上的；生理機能的",
+      "explanation": "與生物體內部器官運作、新陳代謝及生命維持機能直接相關的科學特性。",
+      "example": "Hibernation triggers major physiological adjustments, including a drastically reduced heart rate."
+    },
+    "decimated": {
+      "word": "decimate",
+      "syllables": "dec·i·mate",
+      "pos": "v. 動詞",
+      "zh": "重創；大量摧毀",
+      "explanation": "指某族群、棲地或資源因外在破壞或疾病而遭受毀滅性的大規模損害。",
+      "example": "Invasive tree borers decimated the ash forests across several northeastern states."
+    },
+    "replicate": {
+      "word": "replicate",
+      "syllables": "rep·li·cate",
+      "pos": "v. 動詞",
+      "zh": "模擬；複製；重現",
+      "explanation": "指透過人工設計或實驗方式，精確重現自然界存在的特徵、條件或結果。",
+      "example": "Engineers constructed an artificial chamber to replicate the harsh conditions found on Mars."
+    },
+    "substantial": {
+      "word": "substantial",
+      "syllables": "sub·stan·tial",
+      "pos": "adj. 形容詞",
+      "zh": "巨大的；相當重大的",
+      "explanation": "形容規模、程度、挑戰或重要性相當龐大，不可輕忽。",
+      "example": "The research team received a substantial grant to develop drought-tolerant crop varieties."
+    },
+    "calibrated": {
       "word": "calibrate",
       "syllables": "cal·i·brate",
       "pos": "v. 動詞",
-      "zh": "校準；精確調整",
-      "explanation": "指精確調整儀器或設備的參數，確保其在特殊環境下能精準運作。",
-      "example": "Technicians must carefully calibrate the telescope mirrors before capturing deep-sky images."
+      "zh": "精準校準；精心調整",
+      "explanation": "指為了符合極為精確的標準或尺寸，對儀器或結構進行細微而精準的調校。",
+      "example": "Scientists carefully calibrated the satellite sensors to detect subtle changes in sea-surface temperature."
     },
-    "synthetic": {
-      "word": "synthetic",
-      "syllables": "syn·thet·ic",
-      "pos": "adj. 形容詞",
-      "zh": "人造的；合成的",
-      "explanation": "指非天然存在、透過化學反應或人工程序製造的材料或物質。",
-      "example": "Durable synthetic fabrics are frequently used to construct high-altitude weather balloons."
-    },
-    "resilient": {
-      "word": "resilient",
-      "syllables": "re·sil·ient",
-      "pos": "adj. 形容詞",
-      "zh": "具韌性的；能迅速復原的",
-      "explanation": "指材料能承受嚴酷環境打擊而不破裂受損，具備高強度與耐受力。",
-      "example": "Mangrove trees possess resilient root systems that withstand violent coastal storms."
-    },
-    "vulnerabilities": {
-      "word": "vulnerability",
-      "syllables": "vul·ner·a·bil·i·ty",
-      "pos": "n. 名詞",
-      "zh": "弱點；易受傷害的脆弱處",
-      "explanation": "指系統或結構中容易受到外在破壞或缺陷威脅的薄弱環節。",
-      "example": "Engineers conducted rigorous stress tests to expose hidden vulnerabilities in the bridge design."
-    },
-    "utilize": {
-      "word": "utilize",
-      "syllables": "u·ti·lize",
+    "acclimates": {
+      "word": "acclimate",
+      "syllables": "ac·cli·mate",
       "pos": "v. 動詞",
-      "zh": "利用；使用",
-      "explanation": "指有效率或實用地使用某項工具、技術或資源來達成特定目的。",
-      "example": "Modern electric vehicles utilize regenerative braking to recover lost kinetic energy."
+      "zh": "適應（新環境）",
+      "explanation": "指生物體逐漸習慣並適應新的氣候條件、海拔或周遭環境的過程。",
+      "example": "The alpine plant gradually acclimates to lower altitudes by altering the thickness of its foliage."
     },
-    "autonomous": {
-      "word": "autonomous",
-      "syllables": "au·ton·o·mous",
+    "voracious": {
+      "word": "voracious",
+      "syllables": "vo·ra·cious",
       "pos": "adj. 形容詞",
-      "zh": "自主的；自動獨立運行的",
-      "explanation": "指機械或系統無需人類持續介入即可自行運作與決策的特性。",
-      "example": "The autonomous rover traversed rough planetary terrain by analyzing obstacles in real time."
+      "zh": "貪婪的；食量極大的",
+      "explanation": "形容動物食量驚人或攝食極為活躍，文中用來強調蝙蝠消滅害蟲的強大能力。",
+      "example": "Ladybug larvae are voracious predators of garden aphids, consuming hundreds each week."
     },
-    "facilitate": {
-      "word": "facilitate",
-      "syllables": "fa·cil·i·tate",
-      "pos": "v. 動詞",
-      "zh": "促進；使順暢進行",
-      "explanation": "指使某個進程、研發或轉型變得更加容易或迅速推進。",
-      "example": "Interactive digital diagrams help facilitate a deeper understanding of complex physics concepts."
-    },
-    "viable": {
-      "word": "viable",
-      "syllables": "vi·a·ble",
+    "sustainable": {
+      "word": "sustainable",
+      "syllables": "sus·tain·a·ble",
       "pos": "adj. 形容詞",
-      "zh": "可行的；能成功發展的",
-      "explanation": "指方案或建造物切實可行且能夠長期持續生存或運作。",
-      "example": "Geothermal energy represents a viable alternative power source for isolated communities."
-    },
-    "terrestrial": {
-      "word": "terrestrial",
-      "syllables": "ter·res·tri·al",
-      "pos": "adj. 形容詞",
-      "zh": "陸地的；地球上的",
-      "explanation": "與外太空相對，指屬於地球本土環境或陸地生態的事物。",
-      "example": "Studying desert geology aids our interpretation of distant terrestrial landscapes on Mars."
-    },
-    "withstand": {
-      "word": "withstand",
-      "syllables": "with·stand",
-      "pos": "v. 動詞",
-      "zh": "抵擋；經受住",
-      "explanation": "指承受住巨大的物理壓力、極端高低溫或惡劣環境而不瓦解。",
-      "example": "The specialized heat shield was engineered to withstand temperatures exceeding 3,000 degrees."
+      "zh": "永續的；可持續發展的",
+      "explanation": "指某種生態系統或生活方式能在不破壞自然資源的前提下長期維持並持續發展。",
+      "example": "Solar power offers a sustainable energy alternative that significantly curbs carbon emissions."
     }
   },
   "quiz": [
     {
-      "question": "What is the central idea of the article?",
+      "question": "Which statement best summarizes the central idea of the article?",
       "options": [
-        "Astronauts are abandoning traditional spacecraft designs to establish private commercial ports in orbit.",
-        "Space station experiments in 3D printing and recycling are paving the way for durable planetary bases and sustainable Earth tech.",
-        "Engineers have determined that sending metal beams from Earth remains the most affordable strategy for lunar colonization.",
-        "Autonomous planetary rovers have completely replaced human crews in building habitats across the solar system."
-      ],
-      "answer": 1,
-      "explanation": "本文主旨闡述太空人與科學家如何利用國際太空站進行3D列印、現地材料利用與循環回收技術實驗，為建立月球與火星基地奠定基礎，同時回饋地球永續科技。"
-    },
-    {
-      "question": "According to the passage, why cannot future astronauts transport conventional construction materials like steel beams to Mars?",
-      "options": [
-        "Severe rocket payload constraints make shipping heavy cargo impractical.",
-        "Martian gravity dissolves standard earthly building supplies instantly.",
-        "International space treaties strictly prohibit using metal on extraterrestrial bodies.",
-        "Cosmic radiation disintegrates ordinary steel before rockets leave Earth's orbit."
+        "A historic restoration initiative is successfully balancing architectural heritage and wildlife biology by turning abandoned buildings into vital bat sanctuaries.",
+        "Engineers have invented computerized heating mechanisms to prevent bats from experiencing winter hibernation in the United Kingdom.",
+        "Farmers in the British countryside are urging scientists to remove wild bats because they damage old wooden structures.",
+        "Conservationists are clearing out ancient stone cottages across Europe to construct commercial agricultural facilities."
       ],
       "answer": 0,
-      "explanation": "第一段明確指出：「Astronauts cannot pack lumber, steel beams, or heavy construction cranes aboard their rockets due to severe payload constraints.」，說明火箭嚴苛的有效酬載限制是主要原因。"
+      "explanation": "全文主旨闡述歷史保護工作者與生物學家合作，利用二十六萬英鎊將荒廢的古老農舍與石造建築改造成具備微氣候調節功能的蝙蝠保護區，結合了文化遺產維護與生態多樣性保育。"
     },
     {
-      "question": "As used in paragraph 2, what does the term 'regolith' refer to?",
+      "question": "According to the article, why do breeding female horseshoe bats seek out warm attics during the summer months?",
       "options": [
-        "A rare synthetic liquid created in orbiting chemistry laboratories.",
-        "The loose planetary dust and broken rock covering extraterrestrial surfaces.",
-        "A specialized rocket fuel used to power emergency resupply capsules.",
-        "A protective metallic coating applied to astronaut spacesuits."
+        "To easily hunt for hibernating insects hiding inside chimney crevices.",
+        "To allow their offspring to maintain proper body heat while adults leave to hunt.",
+        "To escape cold airflow coming up from damp underground chambers.",
+        "To avoid competing with other predatory bird species for roosting territory."
       ],
       "answer": 1,
-      "explanation": "第二段將 regolith 定義為「the loose dust covering planetary surfaces」，即覆蓋於行星表面的鬆散風化層塵土。"
+      "explanation": "根據第二段內容，夏季繁殖期的母蝠需要溫暖無風的閣樓空間（communal maternity colonies that demand warm, draft-free attics），好讓脆弱的幼蝠在母親外出夜間覓食時能維持自身體溫。"
     },
     {
-      "question": "What can be inferred about future long-duration missions to Mars from paragraph 3?",
+      "question": "As used in paragraph 2, what is the meaning of the word \"torpor\"?",
       "options": [
-        "Astronauts will receive weekly supply packages delivered by high-speed drones.",
-        "Crews must achieve total self-sufficiency because resupply from Earth is impossible during emergencies.",
-        "Recycling plastic weakens tools so severely that crew members will avoid using it.",
-        "Engineers plan to abandon 3D printing in favor of digging deep underground tunnels."
-      ],
-      "answer": 1,
-      "explanation": "第三段指出火星探險「cannot depend on emergency resupply vessels from Earth」，每一件廢料都必須回收再製，可推論組員必須完全自給自足。"
-    },
-    {
-      "question": "How does the author organize the progression of ideas in the article?",
-      "options": [
-        "By presenting a historical timeline of space flight, followed by biographical portraits of famous astronauts.",
-        "By debating opposing political viewpoints regarding the budget cuts of modern space agencies.",
-        "By identifying a core logistical challenge, detailing technical microgravity solutions, and concluding with terrestrial benefits.",
-        "By comparing the atmospheric composition of Venus directly against the soil chemistry of Jupiter."
+        "A hyperactive nocturnal foraging ritual.",
+        "A migratory journey toward warmer climates.",
+        "A dormant state that conserves metabolic energy.",
+        "A defensive display used to ward off potential predators."
       ],
       "answer": 2,
-      "explanation": "文章結構循序漸進：第一段提出外星建造的物流重量挑戰；第二、三段詳述微重力3D列印與廢料回收等技術解方；第四段總結這些太空技術對地球永續綠建築的深遠助益。"
+      "explanation": "第二段明確指出：\"so they can enter torpor—a dormant state that conserves metabolic energy\"，說明 torpor 指的是動物在冬季保存能量的休眠或蟄伏狀態。"
     },
     {
-      "question": "According to paragraph 2, what direct effect does microgravity have on industrial manufacturing processes?",
+      "question": "What can be inferred about the \"bat flaps\" and narrow roof crevices mentioned in paragraph 3?",
       "options": [
-        "It speeds up chemical solidification without requiring heat.",
-        "It causes fluid dynamics to behave unpredictably because bubbles and molten materials do not settle naturally.",
-        "It automatically purifies toxic gases from industrial printing resins.",
-        "It prevents all metals from ever bonding with synthetic polymers."
+        "They are designed to completely seal the buildings from external weather systems permanently.",
+        "Their dimensions are intentionally restricted so that only bats can enter while dangerous predators are locked out.",
+        "They allow researchers to enter the building silently without disturbing the roosting bats.",
+        "They were built to let sunlight illuminate the lower crawl spaces during winter months."
       ],
       "answer": 1,
-      "explanation": "第二段說明在地球上重力會使熔融材料沉降並排出氣泡，但在軌道微重力下「fluid dynamics behave unpredictably」（流體力學行為難以預測），迫使工程師重新校準設備。"
+      "explanation": "由第三段可知，特製的蝙蝠活門與屋頂縫隙經過精細尺寸校準（carefully calibrated），目的是讓體型小巧的夜行蝙蝠輕鬆飛入，同時阻擋家貓與猛禽等掠食者（repelling predatory domestic cats and aggressive birds of prey）。"
+    },
+    {
+      "question": "What is the primary rhetorical purpose of paragraph 4?",
+      "options": [
+        "To calculate the total monetary expenditures needed to repair ancient barns throughout Europe.",
+        "To criticize modern farmers for using chemical pest controls on their agricultural crops.",
+        "To broaden the scope from a single conservation project to the broader ecological and community benefits of bats.",
+        "To propose replacing all modern residential architecture with wildlife-friendly stone structures."
+      ],
+      "answer": 2,
+      "explanation": "第四段從單一保護計畫推廣至整體生態層面，討論蝙蝠捕食害蟲、為農業省下農藥成本的生態系價值，並呼籲全球社區重新構想人與野生動物共存的永續廊道。"
+    },
+    {
+      "question": "According to the text, what environmental cause has led to the steep decline of natural bat roosts?",
+      "options": [
+        "Severe chemical pollution inside underground natural caves.",
+        "Unprecedented drops in nighttime insect populations during the winter.",
+        "Modern agricultural expansion and urbanization destroying caves and hollow trees.",
+        "Rapid population surges among rival cave-dwelling bird colonies."
+      ],
+      "answer": 2,
+      "explanation": "第二段末尾明確提到，現代農業發展與城市擴張（Modern agricultural development and urban expansion have decimated the natural caverns and ancient hollow trees...）摧毀了歷史上提供蝙蝠生存環境的天然洞穴與空心老樹。"
     }
   ],
-  "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/iss-demo-tesserae-tiles-trimmed-1.mp4",
-  "source_url": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/",
+  "image_url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6955/live/b624a880-f49b-11f1-8195-9b194497d3ab.png",
+  "source_url": "https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo?at_medium=RSS&at_campaign=rss",
   "cloud_audio": {
     "cloud_uk_male": {
       "label": "🇬🇧 雲端真人級｜UK English Male (英式男主播)",
