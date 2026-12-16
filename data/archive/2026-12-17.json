@@ -1,0 +1,245 @@
+{
+  "selected_id": 9,
+  "date": "2024-12-19",
+  "category": "🔭 Space & Cosmos",
+  "level": "US Grade 7–8 (Lexile 1080L｜CEFR B2)",
+  "title": "Catching the Glint: How Earth's Oceans Guide the Hunt for Alien Worlds",
+  "title_zh": "捕捉海洋微光：地球反光如何指引天文學家尋找外星宜居世界",
+  "image_caption": "NASA's OSIRIS-APEX spacecraft captured sunlight glistening off Earth's oceans to test methods for discovering extraterrestrial waters. / 美國太空總署 OSIRIS-APEX 太空船捕捉到太陽在地球海洋上映照出的璀璨反光，以此測試探測外星液態水的新技術。",
+  "paragraphs": [
+    {
+      "en": "As NASA's OSIRIS-APEX spacecraft journeyed toward its rendezvous with the near-Earth asteroid Apophis, engineers commanded its sensitive cameras to execute an unusual maneuver: turn around and gaze back at our own planet. From an orbital vantage point thousands of miles away, the robotic probe captured mesmerizing images of sunlight bouncing off Earth's surface. Rather than merely snapping a nostalgic portrait of home, scientists utilized this exercise to calibrate sensitive instruments and investigate whether ocean glint—the brilliant specular reflection produced when sunlight strikes open water—could serve as a reliable beacon for discovering liquid oceans on distant worlds.",
+      "zh": "正當美國太空總署（NASA）的 OSIRIS-APEX 太空船啟程前往與近地小行星「阿波菲斯」會合時，工程師向其靈敏的相機發送了一道不尋常的指令：轉過身來，回望我們的家園。從數千英里之外的軌道視角，這艘無人探測器捕捉到了陽光在地球表面反射的迷人影像。科學家並非只是為了拍攝一張懷舊的地球肖像，而是藉由此測試校準靈敏的儀器，並探究「海洋反光（ocean glint）」——即陽光直射開闊水面所產生的鏡面反射——能否成為在遙遠星系中尋找液態海洋的可靠指標。"
+    },
+    {
+      "en": "Liquid water is widely regarded as the cornerstone of planetary habitability, yet confirming its presence across light-years of void presents immense technical hurdles. Directly resolving coastlines or continents on an exoplanet is impossible with current technology because these celestial bodies appear only as faint, solitary pixels. However, liquid surfaces reflect light in a distinct manner that sets them apart from soil, vegetation, or ice. When a planetary body rotates, the specular reflection causes measurable spikes in brightness and alters the polarization of reflected light. By analyzing these optical signatures during the spacecraft's flyby, researchers confirmed that this shimmering effect can clearly differentiate liquid reservoirs from surrounding landmasses.",
+      "zh": "液態水被公認為行星具備宜居性的核心要素，但要橫跨數光年的虛空證實其存在，技術難度極高。以現今的科技而言，直接解析系外行星上的海岸線或陸地是絕無可能的，因為這些天體在望遠鏡中僅呈現為微弱孤立的像素點。然而，液體表面反射光線的方式截然不同，能使其與土壤、植被或冰層區隔開來。當行星自轉時，鏡面反射會引發可測量的亮度峰值，並改變反射光的偏振特性。透過分析太空船飛越期間取得的光學特徵，研究人員證實了這種閃爍效應能清晰地將液態水體與周圍陸地鑑別開來。"
+    },
+    {
+      "en": "Interpreting these cosmic signals is far from straightforward, as planetary atmospheres introduce substantial complexity. Thick cloud decks frequently veil oceanic expanses, scattering photons and dulling the distinctive glint before it escapes into the void. To overcome this obstacle, the science team gathered data across diverse wavelengths, observing how Earth's dynamic atmospheric veil obscured or amplified the signal over time. Their findings revealed that even when storms partially conceal the surface, recurring brightenings still puncture through fluctuating cloud cover, providing a dependable clue that scientists can discern from extreme distances.",
+      "zh": "解讀這些宇宙訊號絕非易事，因為行星的大氣層會帶來巨大的複雜變數。厚重的雲層經常遮蔽寬廣的海洋，在光子逸入太空前將其散射，從而削弱了標誌性的反光。為了克服這項障礙，科學團隊跨越多種波長收集數據，觀察地球動態的大氣面紗如何隨時間遮蔽或放大該訊號。他們的發現顯示，即使暴風雨局部遮擋了地表，週期性的增亮現象依然能穿透變幻莫測的雲層，提供科學家能從極遠距離加以辨別的可靠線索。"
+    },
+    {
+      "en": "This breakthrough will illuminate the design of next-generation observatories, such as NASA's prospective Habitable Worlds Observatory, which aims to scour deep space for potentially hospitable worlds. Instead of guessing whether an alien globe possesses surface water capable of nurturing biology, astronomers can now refine algorithms to spot planetary glints amid the darkness. Looking back at Earth has fundamentally altered how humanity surveys the cosmos, demonstrating that unlocking the mysteries of profound alien environments often begins by scrutinizing the familiar blue reservoir beneath our own feet.",
+      "zh": "這項突破將為下一代天文觀測設備的設計提供指引，例如 NASA 預定建造的「宜居世界天文台」（Habitable Worlds Observatory），該計畫旨在深空中搜尋可能適合生命生存的星球。天文學家現在可以改良演算法，在黑暗中捕捉行星的反光，而不必憑空猜測外星天體是否蘊藏能孕育生命的表面水。回望地球從根本上改變了人類探索宇宙的方式，也證明了想要解開深奧外星環境的謎團，往往始於仔細審視我們腳下這片熟悉的蔚藍水庫。"
+    }
+  ],
+  "vocabulary": {
+    "vantage": {
+      "word": "vantage",
+      "syllables": "van·tage",
+      "pos": "n. 名詞",
+      "zh": "有利位置；優越視角",
+      "explanation": "指能夠提供全面視野或良好觀察條件的有利地點或角度。",
+      "example": "From our vantage atop the hill, we could observe the entire valley stretching beneath us."
+    },
+    "calibrate": {
+      "word": "calibrate",
+      "syllables": "cal·i·brate",
+      "pos": "v. 動詞",
+      "zh": "校準；精密測量",
+      "explanation": "指調整或檢驗科學儀器，使其量測結果達到精準標準。",
+      "example": "Technicians must calibrate the telescope's lenses before recording any astronomical data."
+    },
+    "specular": {
+      "word": "specular",
+      "syllables": "spec·u·lar",
+      "pos": "adj. 形容詞",
+      "zh": "鏡面反射的；如鏡般的",
+      "explanation": "物理學詞彙，指光線如同在鏡子上一樣平滑且集中地反射。",
+      "example": "Smooth ice creates a specular reflection that can dazzle oncoming drivers."
+    },
+    "habitability": {
+      "word": "habitability",
+      "syllables": "hab·it·a·bil·i·ty",
+      "pos": "n. 名詞",
+      "zh": "適居性；宜居條件",
+      "explanation": "天文與生態學用語，指環境具備維持生命存活與繁衍的能力。",
+      "example": "A stable temperature and liquid water are crucial factors determining planetary habitability."
+    },
+    "celestial": {
+      "word": "celestial",
+      "syllables": "ce·les·tial",
+      "pos": "adj. 形容詞",
+      "zh": "天體的；星空的",
+      "explanation": "形容與天空、宇宙或外太空星體有關的事物。",
+      "example": "Comets and asteroids are fascinating celestial bodies that orbit our Sun."
+    },
+    "differentiate": {
+      "word": "differentiate",
+      "syllables": "dif·fer·en·ti·ate",
+      "pos": "v. 動詞",
+      "zh": "區分；鑑別",
+      "explanation": "指出或辨認出兩種或多種事物之間的差異。",
+      "example": "Biologists use DNA analysis to differentiate closely related insect species."
+    },
+    "substantial": {
+      "word": "substantial",
+      "syllables": "sub·stan·tial",
+      "pos": "adj. 形容詞",
+      "zh": "大量的；實質重大的",
+      "explanation": "形容規模、程度或數量龐大且具有實質影響力的。",
+      "example": "The scientific expedition required a substantial amount of funding to purchase equipment."
+    },
+    "atmospheric": {
+      "word": "atmospheric",
+      "syllables": "at·mos·pher·ic",
+      "pos": "adj. 形容詞",
+      "zh": "大氣層的",
+      "explanation": "指與圍繞在行星周圍的氣體層相關的現象或條件。",
+      "example": "High atmospheric pressure usually brings clear skies and calm weather."
+    },
+    "obscured": {
+      "word": "obscure",
+      "syllables": "ob·scure",
+      "pos": "v. 動詞",
+      "zh": "遮蔽；使模糊",
+      "explanation": "指阻擋視線或使某事物變得難以看清或理解。",
+      "example": "Dense morning fog obscured the harbor towers from the incoming cargo ships."
+    },
+    "discern": {
+      "word": "discern",
+      "syllables": "dis·cern",
+      "pos": "v. 動詞",
+      "zh": "辨別；覺察出",
+      "explanation": "指經過仔細觀察或思考後，看清並理解不易察覺的事物。",
+      "example": "Astronomers struggled to discern the faint signal from the background cosmic noise."
+    },
+    "illuminate": {
+      "word": "illuminate",
+      "syllables": "il·lu·mi·nate",
+      "pos": "v. 動詞",
+      "zh": "啟發；照亮；闡明",
+      "explanation": "在文義上引申為提供清晰指引或深刻洞見，使問題迎刃而解。",
+      "example": "The researcher's groundbreaking study helped illuminate the genetic causes of the disease."
+    },
+    "prospective": {
+      "word": "prospective",
+      "syllables": "pro·spec·tive",
+      "pos": "adj. 形容詞",
+      "zh": "預期的；未來的",
+      "explanation": "指有潛力在未來發生、成立或被建造的計畫或對象。",
+      "example": "The university welcomed prospective students who were touring the science labs."
+    },
+    "profound": {
+      "word": "profound",
+      "syllables": "pro·found",
+      "pos": "adj. 形容詞",
+      "zh": "深遠的；深奧的",
+      "explanation": "指影響極其重大、意義深刻或智識上非常艱深的。",
+      "example": "The invention of the microscope had a profound impact on medical science."
+    }
+  },
+  "quiz": [
+    {
+      "question": "1. What is the central idea of the article?",
+      "options": [
+        "A. NASA has cancelled future rover missions to focus solely on photographing Earth.",
+        "B. Examining reflections from Earth's oceans helps scientists create methods to find oceans on alien planets.",
+        "C. The OSIRIS-APEX spacecraft discovered that Earth's oceans are rapidly evaporating into space.",
+        "D. Cloud cover makes it impossible for space telescopes to detect liquid surfaces anywhere in the universe."
+      ],
+      "answer": 1,
+      "explanation": "文章主旨說明 NASA 利用 OSIRIS-APEX 太空船拍攝地球海洋的鏡面反光，藉此驗證並改良未來在系外行星上探測液態海洋的技術。"
+    },
+    {
+      "question": "2. Which detail from the text best demonstrates why exoplanet oceans cannot be seen directly with photographs?",
+      "options": [
+        "A. Exoplanets appear only as faint, solitary pixels through existing telescopes.",
+        "B. Ocean glint alters the polarization of sunlight as planets rotate.",
+        "C. Spacecraft cameras are unable to function properly at high orbital speeds.",
+        "D. Distant oceans reflect light in the exact same manner as soil and vegetation."
+      ],
+      "answer": 0,
+      "explanation": "第二段明確提到：「Directly resolving coastlines or continents on an exoplanet is impossible with current technology because these celestial bodies appear only as faint, solitary pixels.」（現今科技無法直接解析系外行星海岸線，因為它們僅呈現為微弱孤立的像素點）。"
+    },
+    {
+      "question": "3. As used in paragraph 3, what does the word \"obscured\" most nearly mean?",
+      "options": [
+        "A. Cleansed completely",
+        "B. Blocked from view",
+        "C. Measured accurately",
+        "D. Heated significantly"
+      ],
+      "answer": 1,
+      "explanation": "在第三段中，「how Earth's dynamic atmospheric veil obscured or amplified the signal」中的 obscured 意指雲層和大氣「遮蔽、阻擋了視線」，使訊號難以被看見，故選 B。"
+    },
+    {
+      "question": "4. What can be inferred about the prospective Habitable Worlds Observatory mentioned in paragraph 4?",
+      "options": [
+        "A. It will be built entirely on the surface of the asteroid Apophis.",
+        "B. Its primary mission will be monitoring global weather patterns across Earth.",
+        "C. It will rely on improved glint-detection techniques to identify watery worlds.",
+        "D. It will replace all ground-based astronomical observatories by next year."
+      ],
+      "answer": 2,
+      "explanation": "第四段指出該突破將啟發「宜居世界天文台」的設計，使天文學家能改良演算法在宇宙中捕捉行星反光，可合理推論該天文台將運用反光探測技術來辨認擁有海洋的行星。"
+    },
+    {
+      "question": "5. How does the author structure paragraph 3 in relation to the rest of the text?",
+      "options": [
+        "A. By presenting a major obstacle—cloud interference—and explaining how researchers learned to navigate it.",
+        "B. By listing the financial budget required to launch future interstellar robotic probes.",
+        "C. By debating opposing philosophical opinions on whether extraterrestrial life exists.",
+        "D. By recounting the chronological history of telescope inventions from the seventeenth century."
+      ],
+      "answer": 0,
+      "explanation": "第三段開頭指出解讀訊號面臨「大氣層與厚重雲層遮蔽」這項重大挑戰（obstacle），接著說明科學團隊如何跨波長分析來克服困難並找到規律，屬於「提出問題/挑戰並說明因應之道」的結構。"
+    },
+    {
+      "question": "6. According to the article, what causes measurable brightness spikes and changes in polarization when observing an ocean-bearing planet?",
+      "options": [
+        "A. The continuous eruptive activity of deep underwater volcanoes.",
+        "B. The sudden dissipation of an exoplanet's entire upper atmosphere.",
+        "C. The specular reflection of sunlight bouncing off water as the planet rotates.",
+        "D. Artificial illumination produced by intelligent organisms on the surface."
+      ],
+      "answer": 2,
+      "explanation": "第二段指出：「When a planetary body rotates, the specular reflection causes measurable spikes in brightness and alters the polarization of reflected light.」（當行星自轉時，鏡面反光會引發可測量的亮度峰值並改變偏振），故選 C。"
+    }
+  ],
+  "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/planetary-science-division/2025/StowCam_EarthMoon_DoubleExposure_2.png?w=2048&#038;h=1944&#038;fit=clip",
+  "source_url": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/",
+  "cloud_audio": {
+    "cloud_uk_male": {
+      "label": "🇬🇧 雲端真人級｜UK English Male (英式男主播)",
+      "title": "data/archive/audio/cloud_uk_male_title.mp3",
+      "paragraphs": [
+        "data/archive/audio/cloud_uk_male_p0.mp3",
+        "data/archive/audio/cloud_uk_male_p1.mp3",
+        "data/archive/audio/cloud_uk_male_p2.mp3",
+        "data/archive/audio/cloud_uk_male_p3.mp3"
+      ]
+    },
+    "cloud_us_male": {
+      "label": "🇺🇸 雲端真人級｜US English Male (美式男主播)",
+      "title": "data/archive/audio/cloud_us_male_title.mp3",
+      "paragraphs": [
+        "data/archive/audio/cloud_us_male_p0.mp3",
+        "data/archive/audio/cloud_us_male_p1.mp3",
+        "data/archive/audio/cloud_us_male_p2.mp3",
+        "data/archive/audio/cloud_us_male_p3.mp3"
+      ]
+    },
+    "cloud_uk_female": {
+      "label": "🇬🇧 雲端真人級｜UK English Female (英式女主播)",
+      "title": "data/archive/audio/cloud_uk_female_title.mp3",
+      "paragraphs": [
+        "data/archive/audio/cloud_uk_female_p0.mp3",
+        "data/archive/audio/cloud_uk_female_p1.mp3",
+        "data/archive/audio/cloud_uk_female_p2.mp3",
+        "data/archive/audio/cloud_uk_female_p3.mp3"
+      ]
+    },
+    "cloud_us_female": {
+      "label": "🇺🇸 雲端真人級｜US English Female (美式女主播)",
+      "title": "data/archive/audio/cloud_us_female_title.mp3",
+      "paragraphs": [
+        "data/archive/audio/cloud_us_female_p0.mp3",
+        "data/archive/audio/cloud_us_female_p1.mp3",
+        "data/archive/audio/cloud_us_female_p2.mp3",
+        "data/archive/audio/cloud_us_female_p3.mp3"
+      ]
+    }
+  }
+}
