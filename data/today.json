@@ -1,205 +1,205 @@
 {
   "selected_id": 9,
-  "date": "2024-12-19",
-  "category": "🔭 Space & Cosmos",
-  "level": "US Grade 7–8 (Lexile 1080L｜CEFR B2)",
-  "title": "Catching the Glint: How Earth's Oceans Guide the Hunt for Alien Worlds",
-  "title_zh": "捕捉海洋微光：地球反光如何指引天文學家尋找外星宜居世界",
-  "image_caption": "NASA's OSIRIS-APEX spacecraft captured sunlight glistening off Earth's oceans to test methods for discovering extraterrestrial waters. / 美國太空總署 OSIRIS-APEX 太空船捕捉到太陽在地球海洋上映照出的璀璨反光，以此測試探測外星液態水的新技術。",
+  "date": "2026-12-18",
+  "category": "🛰️ Earth & Space",
+  "level": "US Grade 7–8 (Lexile 1050L｜CEFR B2)",
+  "title": "Terra's Final Masterpiece: NASA's Flagship Satellite Bids Farewell After 27 Years of Earth Observation",
+  "title_zh": "守護地球近廿七載！NASA 泰拉衛星傳回密西西比河三角洲最終告別影像",
+  "image_caption": "Terra captures its final view of the Mississippi River Delta, ending nearly three decades of global environmental monitoring. (泰拉衛星拍攝下密西西比河三角洲的最後身影，為長達近三十年的全球環境監測畫下完美句點。)",
   "paragraphs": [
     {
-      "en": "As NASA's OSIRIS-APEX spacecraft journeyed toward its rendezvous with the near-Earth asteroid Apophis, engineers commanded its sensitive cameras to execute an unusual maneuver: turn around and gaze back at our own planet. From an orbital vantage point thousands of miles away, the robotic probe captured mesmerizing images of sunlight bouncing off Earth's surface. Rather than merely snapping a nostalgic portrait of home, scientists utilized this exercise to calibrate sensitive instruments and investigate whether ocean glint—the brilliant specular reflection produced when sunlight strikes open water—could serve as a reliable beacon for discovering liquid oceans on distant worlds.",
-      "zh": "正當美國太空總署（NASA）的 OSIRIS-APEX 太空船啟程前往與近地小行星「阿波菲斯」會合時，工程師向其靈敏的相機發送了一道不尋常的指令：轉過身來，回望我們的家園。從數千英里之外的軌道視角，這艘無人探測器捕捉到了陽光在地球表面反射的迷人影像。科學家並非只是為了拍攝一張懷舊的地球肖像，而是藉由此測試校準靈敏的儀器，並探究「海洋反光（ocean glint）」——即陽光直射開闊水面所產生的鏡面反射——能否成為在遙遠星系中尋找液態海洋的可靠指標。"
+      "en": "As NASA's venerable Terra satellite completed its final scheduled orbit, its sophisticated imaging instruments captured one breathtaking farewell glimpse: the intricate, sediment-rich ribbons of the Mississippi River Delta emptying into the Gulf of Mexico. This poignant photograph marked the triumphant conclusion of an extraordinary mission that spanned nearly twenty-seven years. When engineers initially deployed Terra in December 1999 as the flagship of the Earth Observing System, they anticipated that the orbital observatory would function for merely five years. Defying expectations, the robust spacecraft dutifully circumnavigated the globe tens of thousands of times, meticulously chronicling unprecedented environmental transformations across continents, oceans, and the atmosphere.",
+      "zh": "當美國太空總署（NASA）資歷深厚的「泰拉」（Terra）衛星完成最後一次既定軌道運行時，其精密的成像儀器捕捉到了一幅令人屏息的告別景象：密西西比河三角洲富含沉積物的錯綜水網蜿蜒注入墨西哥灣。這張動人的影像為這場跨越近二十七年的非凡任務畫上了榮耀的句點。當工程師於 1999 年 12 月將泰拉衛星作為「地球觀測系統」的旗艦發射升空時，原先預期這座軌道觀測站僅能運作五年。出乎眾人意料的是，這艘堅韌的太空船忠實地環繞地球數萬次，一絲不苟地記錄下陸地、海洋與大氣層中前所未見的環境變遷。"
     },
     {
-      "en": "Liquid water is widely regarded as the cornerstone of planetary habitability, yet confirming its presence across light-years of void presents immense technical hurdles. Directly resolving coastlines or continents on an exoplanet is impossible with current technology because these celestial bodies appear only as faint, solitary pixels. However, liquid surfaces reflect light in a distinct manner that sets them apart from soil, vegetation, or ice. When a planetary body rotates, the specular reflection causes measurable spikes in brightness and alters the polarization of reflected light. By analyzing these optical signatures during the spacecraft's flyby, researchers confirmed that this shimmering effect can clearly differentiate liquid reservoirs from surrounding landmasses.",
-      "zh": "液態水被公認為行星具備宜居性的核心要素，但要橫跨數光年的虛空證實其存在，技術難度極高。以現今的科技而言，直接解析系外行星上的海岸線或陸地是絕無可能的，因為這些天體在望遠鏡中僅呈現為微弱孤立的像素點。然而，液體表面反射光線的方式截然不同，能使其與土壤、植被或冰層區隔開來。當行星自轉時，鏡面反射會引發可測量的亮度峰值，並改變反射光的偏振特性。透過分析太空船飛越期間取得的光學特徵，研究人員證實了這種閃爍效應能清晰地將液態水體與周圍陸地鑑別開來。"
+      "en": "Terra’s scientific prowess stemmed from its unique suite of five complementary sensors, most notably the Moderate Resolution Imaging Spectroradiometer, or MODIS. By measuring diverse wavelengths of electromagnetic radiation reflected and emitted from Earth’s surface, these instruments deciphered ecological patterns that were invisible to the naked eye. Terra tracked raging wildfires, mapped the retreat of polar glaciers, measured catastrophic atmospheric aerosol concentrations, and quantified global photosynthetic productivity. The parting image of the Mississippi Delta beautifully encapsulated this capability, highlighting coastal erosion and sediment transport with remarkable clarity. Scientists synthesized these multispectral measurements to evaluate planetary energy balance, deciphering how human activity and natural phenomena alter the global climate.",
+      "zh": "泰拉衛星卓越的科學威力源於其搭載的五組互補感測器，其中最著名的是「中解析度成像分光輻射計」（MODIS）。透過測量地球表面反射與發射出的各種電磁輻射波長，這些儀器解讀出肉眼無法察覺的生態模式。泰拉衛星追蹤了肆虐的森林野火、記錄了極地冰川的消退、測量了嚴重的空氣氣膠濃度，並量化了全球的光合作用生產力。密西西比河三角洲的告別之作完美凝聚了這種能力，以驚人的清晰度呈現出海岸侵蝕與沉積物輸送的過程。科學家綜合這些多光譜觀測數據來評估地球能量平衡，進一步解析人類活動與自然現象如何改變全球氣候。"
     },
     {
-      "en": "Interpreting these cosmic signals is far from straightforward, as planetary atmospheres introduce substantial complexity. Thick cloud decks frequently veil oceanic expanses, scattering photons and dulling the distinctive glint before it escapes into the void. To overcome this obstacle, the science team gathered data across diverse wavelengths, observing how Earth's dynamic atmospheric veil obscured or amplified the signal over time. Their findings revealed that even when storms partially conceal the surface, recurring brightenings still puncture through fluctuating cloud cover, providing a dependable clue that scientists can discern from extreme distances.",
-      "zh": "解讀這些宇宙訊號絕非易事，因為行星的大氣層會帶來巨大的複雜變數。厚重的雲層經常遮蔽寬廣的海洋，在光子逸入太空前將其散射，從而削弱了標誌性的反光。為了克服這項障礙，科學團隊跨越多種波長收集數據，觀察地球動態的大氣面紗如何隨時間遮蔽或放大該訊號。他們的發現顯示，即使暴風雨局部遮擋了地表，週期性的增亮現象依然能穿透變幻莫測的雲層，提供科學家能從極遠距離加以辨別的可靠線索。"
+      "en": "Operating an aging satellite in low Earth orbit presented profound technological dilemmas for flight controllers. Over nearly three decades, Terra endured intense solar radiation, microscopic space debris, and the inevitable exhaustion of onboard maneuvering fuel. As its orbit gradually drifted and altered the precise angle of solar illumination across the terrain below, researchers implemented sophisticated computational algorithms to compensate for changing shadows and surface temperatures. Dr. Kurtis Thome, a project scientist for Terra, noted that the team continually recalibrated the sensors against pristine terrestrial targets like desert salt flats. This unwavering dedication ensured that decades of continuous planetary observations remained scientifically rigorous and strictly comparable across generations of environmental research.",
+      "zh": "在近地軌道上操作一顆老化的衛星，為地面飛行管制員帶來了嚴峻的技術挑戰。在將近三十年的歲月裡，泰拉衛星承受了強烈的太陽輻射、微型太空碎片的衝擊，以及機載姿態調整燃料無可避免的耗盡。隨著衛星軌道逐漸漂移，改變了太陽照射下方地表的精確光照角度，研究人員遂運用高階電腦演算法來校正變動的光影與地表溫度。泰拉任務專案科學家柯蒂斯·索姆博士指出，團隊持續以沙漠鹽灘等未受污染的地表目標重新校準感測器。這份堅定不移的投入，確保了長達數十年的連續行星觀測資料始終維持高度的科學嚴謹性，並能在不同世代的環境研究中具備嚴格的可比性。"
     },
     {
-      "en": "This breakthrough will illuminate the design of next-generation observatories, such as NASA's prospective Habitable Worlds Observatory, which aims to scour deep space for potentially hospitable worlds. Instead of guessing whether an alien globe possesses surface water capable of nurturing biology, astronomers can now refine algorithms to spot planetary glints amid the darkness. Looking back at Earth has fundamentally altered how humanity surveys the cosmos, demonstrating that unlocking the mysteries of profound alien environments often begins by scrutinizing the familiar blue reservoir beneath our own feet.",
-      "zh": "這項突破將為下一代天文觀測設備的設計提供指引，例如 NASA 預定建造的「宜居世界天文台」（Habitable Worlds Observatory），該計畫旨在深空中搜尋可能適合生命生存的星球。天文學家現在可以改良演算法，在黑暗中捕捉行星的反光，而不必憑空猜測外星天體是否蘊藏能孕育生命的表面水。回望地球從根本上改變了人類探索宇宙的方式，也證明了想要解開深奧外星環境的謎團，往往始於仔細審視我們腳下這片熟悉的蔚藍水庫。"
+      "en": "Although Terra has concluded its operational lifetime, its enduring legacy will illuminate Earth science for decades to come. By making billions of gigabytes of satellite telemetry freely accessible to researchers, educators, and disaster response teams worldwide, the mission revolutionized atmospheric modeling and environmental stewardship. The definitive archive established by Terra now serves as a baseline against which future climate trends and extreme weather events will be evaluated. As newer, specialized satellites assume monitoring responsibilities, Terra's final portrait of the Mississippi River Delta remains an evocative testament to human ingenuity and an indispensable reminder of our collective responsibility to understand and protect our changing planet.",
+      "zh": "儘管泰拉衛星已結束其運作壽命，但它留下的長遠資產將在未來數十年間持續啟發地球科學界。透過將數十億吉位元組（GB）的衛星遙測數據免費開放給全球研究人員、教育工作者與災害應變團隊，該任務徹底變革了大氣建模與環境管理工作。泰拉衛星所建立的權威性資料庫，如今成為評估未來氣候趨勢與極端天氣事件的基準線。隨著更新穎、專門的衛星接下監測重任，泰拉衛星為密西西比河三角洲留下的最後影像，依舊是人類智慧的動人見證，也是一記不可或缺的提醒：理解並守護我們這顆不斷變化的星球，是全人類共同的責任。"
     }
   ],
   "vocabulary": {
-    "vantage": {
-      "word": "vantage",
-      "syllables": "van·tage",
+    "poignant": {
+      "word": "poignant",
+      "syllables": "poi·gnant",
+      "pos": "adj. 形容詞",
+      "zh": "令人動容的；感人的",
+      "explanation": "形容某事物帶有強烈情感或感慨，文中指告別影像所引發的深厚紀念情懷。",
+      "example": "The astronaut shared a poignant photograph of Earth floating silently in the vast darkness of space."
+    },
+    "meticulously": {
+      "word": "meticulously",
+      "syllables": "me·tic·u·lous·ly",
+      "pos": "adv. 副詞",
+      "zh": "一絲不苟地；極其細緻地",
+      "explanation": "指以極高精確度與對細節的專注來完成動作，文中描繪衛星精細記錄地球變遷。",
+      "example": "Scientists meticulously cataloged every fossil fragment recovered from the ancient riverbed."
+    },
+    "complementary": {
+      "word": "complementary",
+      "syllables": "com·ple·men·ta·ry",
+      "pos": "adj. 形容詞",
+      "zh": "互補的；相輔相成的",
+      "explanation": "指不同元件或觀點結合在一起時能互相補足優點，文中指衛星上的多種感測器。",
+      "example": "The two laboratory sensors provided complementary data that gave researchers a complete picture of the storm."
+    },
+    "deciphered": {
+      "word": "decipher",
+      "syllables": "de·ci·pher",
+      "pos": "v. 動詞",
+      "zh": "破解；解讀出",
+      "explanation": "指將複雜、隱晦或編碼的資訊轉化為易懂的意義，文中指儀器解碼地表輻射資料。",
+      "example": "Using advanced software, the climatologists deciphered hidden temperature patterns from ancient ice cores."
+    },
+    "quantified": {
+      "word": "quantify",
+      "syllables": "quan·ti·fy",
+      "pos": "v. 動詞",
+      "zh": "量化；精確測量",
+      "explanation": "指以具體數值或單位計算出某物的數量或程度，常用於描述科學測量與數據分析。",
+      "example": "The research team successfully quantified the amount of microplastics polluting the marine sanctuary."
+    },
+    "synthesized": {
+      "word": "synthesize",
+      "syllables": "syn·the·size",
+      "pos": "v. 動詞",
+      "zh": "綜合；統整",
+      "explanation": "指將來自不同來源的多種概念或數據結合為一個完整的系統或整體結論。",
+      "example": "The students synthesized findings from three separate experiments to write their final laboratory report."
+    },
+    "inevitable": {
+      "word": "inevitable",
+      "syllables": "in·ev·i·ta·ble",
+      "pos": "adj. 形容詞",
+      "zh": "不可避免的；必然發生的",
+      "explanation": "指依客觀條件必定會發生的情況，文中指長期運作的衛星耗盡推進燃料是無法避免的。",
+      "example": "Without regular maintenance, the eventual breakdown of the aging weather station was inevitable."
+    },
+    "compensate": {
+      "word": "compensate",
+      "syllables": "com·pen·sate",
+      "pos": "v. 動詞",
+      "zh": "彌補；校正抵消",
+      "explanation": "指採取某種措施來抵消不利因素或偏差，文中指演算法修正光照與陰影變化。",
+      "example": "The drone's navigation system automatically adjusted its propellers to compensate for strong crosswinds."
+    },
+    "rigorous": {
+      "word": "rigorous",
+      "syllables": "rig·or·ous",
+      "pos": "adj. 形容詞",
+      "zh": "嚴謹的；縝密的",
+      "explanation": "指在程序、邏輯或標準上極度嚴格且精確，文中形容數據資料符合高標準科學要求。",
+      "example": "Peer-reviewed scientific journals demand rigorous testing before any hypothesis can be accepted."
+    },
+    "stewardship": {
+      "word": "stewardship",
+      "syllables": "stew·ard·ship",
       "pos": "n. 名詞",
-      "zh": "有利位置；優越視角",
-      "explanation": "指能夠提供全面視野或良好觀察條件的有利地點或角度。",
-      "example": "From our vantage atop the hill, we could observe the entire valley stretching beneath us."
+      "zh": "守護管理；永續維護",
+      "explanation": "指負責任地照料、保護自然資源或環境的職責與作為，是現代生態科學重要概念。",
+      "example": "Responsible environmental stewardship ensures that forests and waterways remain healthy for future generations."
     },
-    "calibrate": {
-      "word": "calibrate",
-      "syllables": "cal·i·brate",
-      "pos": "v. 動詞",
-      "zh": "校準；精密測量",
-      "explanation": "指調整或檢驗科學儀器，使其量測結果達到精準標準。",
-      "example": "Technicians must calibrate the telescope's lenses before recording any astronomical data."
-    },
-    "specular": {
-      "word": "specular",
-      "syllables": "spec·u·lar",
+    "definitive": {
+      "word": "definitive",
+      "syllables": "de·fin·i·tive",
       "pos": "adj. 形容詞",
-      "zh": "鏡面反射的；如鏡般的",
-      "explanation": "物理學詞彙，指光線如同在鏡子上一樣平滑且集中地反射。",
-      "example": "Smooth ice creates a specular reflection that can dazzle oncoming drivers."
+      "zh": "權威性的；最具代表性的",
+      "explanation": "指具有最完整、最可信賴地位的事物，文中形容泰拉建立的全球觀測檔案不可動搖。",
+      "example": "The encyclopedia serves as the definitive reference guide for species living in the Amazon basin."
     },
-    "habitability": {
-      "word": "habitability",
-      "syllables": "hab·it·a·bil·i·ty",
-      "pos": "n. 名詞",
-      "zh": "適居性；宜居條件",
-      "explanation": "天文與生態學用語，指環境具備維持生命存活與繁衍的能力。",
-      "example": "A stable temperature and liquid water are crucial factors determining planetary habitability."
-    },
-    "celestial": {
-      "word": "celestial",
-      "syllables": "ce·les·tial",
+    "evocative": {
+      "word": "evocative",
+      "syllables": "e·voc·a·tive",
       "pos": "adj. 形容詞",
-      "zh": "天體的；星空的",
-      "explanation": "形容與天空、宇宙或外太空星體有關的事物。",
-      "example": "Comets and asteroids are fascinating celestial bodies that orbit our Sun."
+      "zh": "喚起情感的；發人深省的",
+      "explanation": "指能夠引發深刻記憶、聯想或強烈心靈共鳴的特質，文中指三角洲圖像引發對地球的敬畏。",
+      "example": "The artist created an evocative painting that captured both the beauty and fragility of melting glaciers."
     },
-    "differentiate": {
-      "word": "differentiate",
-      "syllables": "dif·fer·en·ti·ate",
-      "pos": "v. 動詞",
-      "zh": "區分；鑑別",
-      "explanation": "指出或辨認出兩種或多種事物之間的差異。",
-      "example": "Biologists use DNA analysis to differentiate closely related insect species."
-    },
-    "substantial": {
-      "word": "substantial",
-      "syllables": "sub·stan·tial",
+    "indispensable": {
+      "word": "indispensable",
+      "syllables": "in·dis·pen·sa·ble",
       "pos": "adj. 形容詞",
-      "zh": "大量的；實質重大的",
-      "explanation": "形容規模、程度或數量龐大且具有實質影響力的。",
-      "example": "The scientific expedition required a substantial amount of funding to purchase equipment."
-    },
-    "atmospheric": {
-      "word": "atmospheric",
-      "syllables": "at·mos·pher·ic",
-      "pos": "adj. 形容詞",
-      "zh": "大氣層的",
-      "explanation": "指與圍繞在行星周圍的氣體層相關的現象或條件。",
-      "example": "High atmospheric pressure usually brings clear skies and calm weather."
-    },
-    "obscured": {
-      "word": "obscure",
-      "syllables": "ob·scure",
-      "pos": "v. 動詞",
-      "zh": "遮蔽；使模糊",
-      "explanation": "指阻擋視線或使某事物變得難以看清或理解。",
-      "example": "Dense morning fog obscured the harbor towers from the incoming cargo ships."
-    },
-    "discern": {
-      "word": "discern",
-      "syllables": "dis·cern",
-      "pos": "v. 動詞",
-      "zh": "辨別；覺察出",
-      "explanation": "指經過仔細觀察或思考後，看清並理解不易察覺的事物。",
-      "example": "Astronomers struggled to discern the faint signal from the background cosmic noise."
-    },
-    "illuminate": {
-      "word": "illuminate",
-      "syllables": "il·lu·mi·nate",
-      "pos": "v. 動詞",
-      "zh": "啟發；照亮；闡明",
-      "explanation": "在文義上引申為提供清晰指引或深刻洞見，使問題迎刃而解。",
-      "example": "The researcher's groundbreaking study helped illuminate the genetic causes of the disease."
-    },
-    "prospective": {
-      "word": "prospective",
-      "syllables": "pro·spec·tive",
-      "pos": "adj. 形容詞",
-      "zh": "預期的；未來的",
-      "explanation": "指有潛力在未來發生、成立或被建造的計畫或對象。",
-      "example": "The university welcomed prospective students who were touring the science labs."
-    },
-    "profound": {
-      "word": "profound",
-      "syllables": "pro·found",
-      "pos": "adj. 形容詞",
-      "zh": "深遠的；深奧的",
-      "explanation": "指影響極其重大、意義深刻或智識上非常艱深的。",
-      "example": "The invention of the microscope had a profound impact on medical science."
+      "zh": "不可或缺的；極其必要的",
+      "explanation": "形容某事物重要到絕對不能缺少，文中強調衛星遺產在環境保護上具有關鍵地位。",
+      "example": "Satellite imagery has become an indispensable tool for meteorologists tracking tropical hurricanes."
     }
   },
   "quiz": [
     {
-      "question": "1. What is the central idea of the article?",
+      "question": "What is the central idea of the article?",
       "options": [
-        "A. NASA has cancelled future rover missions to focus solely on photographing Earth.",
-        "B. Examining reflections from Earth's oceans helps scientists create methods to find oceans on alien planets.",
-        "C. The OSIRIS-APEX spacecraft discovered that Earth's oceans are rapidly evaporating into space.",
-        "D. Cloud cover makes it impossible for space telescopes to detect liquid surfaces anywhere in the universe."
-      ],
-      "answer": 1,
-      "explanation": "文章主旨說明 NASA 利用 OSIRIS-APEX 太空船拍攝地球海洋的鏡面反光，藉此驗證並改良未來在系外行星上探測液態海洋的技術。"
-    },
-    {
-      "question": "2. Which detail from the text best demonstrates why exoplanet oceans cannot be seen directly with photographs?",
-      "options": [
-        "A. Exoplanets appear only as faint, solitary pixels through existing telescopes.",
-        "B. Ocean glint alters the polarization of sunlight as planets rotate.",
-        "C. Spacecraft cameras are unable to function properly at high orbital speeds.",
-        "D. Distant oceans reflect light in the exact same manner as soil and vegetation."
+        "A. NASA's Terra satellite concluded a historic 27-year mission, leaving behind a vital observational legacy for global Earth science.",
+        "B. Engineers are redesigning fuel systems because older satellites cannot maintain their orbits beyond five years.",
+        "C. The Mississippi River Delta is rapidly disappearing due to severe sediment loss and industrial pollution.",
+        "D. Modern satellites rely exclusively on artificial intelligence to predict weather without human intervention."
       ],
       "answer": 0,
-      "explanation": "第二段明確提到：「Directly resolving coastlines or continents on an exoplanet is impossible with current technology because these celestial bodies appear only as faint, solitary pixels.」（現今科技無法直接解析系外行星海岸線，因為它們僅呈現為微弱孤立的像素點）。"
+      "explanation": "本文的核心主旨是回顧 NASA 泰拉（Terra）衛星在服役近 27 年後圓滿退役，並闡述其所建立的龐大地球觀測資料庫對全球科學界產生的深遠影響。"
     },
     {
-      "question": "3. As used in paragraph 3, what does the word \"obscured\" most nearly mean?",
+      "question": "According to the passage, how long was Terra originally designed to operate when it launched in 1999?",
       "options": [
-        "A. Cleansed completely",
-        "B. Blocked from view",
-        "C. Measured accurately",
-        "D. Heated significantly"
+        "A. Approximately twenty-seven years",
+        "B. Merely five years",
+        "C. Exactly ten thousand orbits",
+        "D. Just under two years"
       ],
       "answer": 1,
-      "explanation": "在第三段中，「how Earth's dynamic atmospheric veil obscured or amplified the signal」中的 obscured 意指雲層和大氣「遮蔽、阻擋了視線」，使訊號難以被看見，故選 B。"
+      "explanation": "第一段明確指出，工程師於 1999 年 12 月發射泰拉衛星時，原先預期這座軌道觀測站僅能運作五年（merely five years）。"
     },
     {
-      "question": "4. What can be inferred about the prospective Habitable Worlds Observatory mentioned in paragraph 4?",
+      "question": "As used in paragraph 2, what does the word \"synthesized\" most nearly mean?",
       "options": [
-        "A. It will be built entirely on the surface of the asteroid Apophis.",
-        "B. Its primary mission will be monitoring global weather patterns across Earth.",
-        "C. It will rely on improved glint-detection techniques to identify watery worlds.",
-        "D. It will replace all ground-based astronomical observatories by next year."
-      ],
-      "answer": 2,
-      "explanation": "第四段指出該突破將啟發「宜居世界天文台」的設計，使天文學家能改良演算法在宇宙中捕捉行星反光，可合理推論該天文台將運用反光探測技術來辨認擁有海洋的行星。"
-    },
-    {
-      "question": "5. How does the author structure paragraph 3 in relation to the rest of the text?",
-      "options": [
-        "A. By presenting a major obstacle—cloud interference—and explaining how researchers learned to navigate it.",
-        "B. By listing the financial budget required to launch future interstellar robotic probes.",
-        "C. By debating opposing philosophical opinions on whether extraterrestrial life exists.",
-        "D. By recounting the chronological history of telescope inventions from the seventeenth century."
+        "A. Combined diverse data into a cohesive whole",
+        "B. Artificially manufactured in a chemistry laboratory",
+        "C. Deleted contradictory measurements to save storage space",
+        "D. Broadcast live video streams across television networks"
       ],
       "answer": 0,
-      "explanation": "第三段開頭指出解讀訊號面臨「大氣層與厚重雲層遮蔽」這項重大挑戰（obstacle），接著說明科學團隊如何跨波長分析來克服困難並找到規律，屬於「提出問題/挑戰並說明因應之道」的結構。"
+      "explanation": "文中第二段提到科學家將多光譜的觀測數據「synthesized」（綜合／統整），以評估整體行星的能量平衡，因此最接近「將多元數據組合成完整整體」之意。"
     },
     {
-      "question": "6. According to the article, what causes measurable brightness spikes and changes in polarization when observing an ocean-bearing planet?",
+      "question": "Based on paragraph 3, what can be inferred about the scientists' recalibration efforts using desert salt flats?",
       "options": [
-        "A. The continuous eruptive activity of deep underwater volcanoes.",
-        "B. The sudden dissipation of an exoplanet's entire upper atmosphere.",
-        "C. The specular reflection of sunlight bouncing off water as the planet rotates.",
-        "D. Artificial illumination produced by intelligent organisms on the surface."
+        "A. They abandoned space observation to build ground-based observatories in remote desert areas.",
+        "B. Stable and uniform natural landforms provided a reliable benchmark to maintain data accuracy over decades.",
+        "C. Desert salt flats reflected all solar radiation away, causing sensor overloads in orbit.",
+        "D. Flight controllers stored satellite backup fuel tanks in desert locations to prevent degradation."
+      ],
+      "answer": 1,
+      "explanation": "從第三段可推論出，研究團隊利用未受破壞的沙漠鹽灘作為穩定、均勻的地表參考標的，藉此校正感測器因時間與光照漂移造成的誤差，確保跨世代數據具備一致性與精準度。"
+    },
+    {
+      "question": "What is the primary structure and purpose of paragraph 4?",
+      "options": [
+        "A. It describes a chronological list of failures encountered during the satellite's deorbiting process.",
+        "B. It contrasts the financial cost of Terra with the expenses of newer commercial satellite constellations.",
+        "C. It reflects on the long-term significance of Terra's open-access data and concludes with an inspiring call to action.",
+        "D. It provides step-by-step technical instructions for downloading raw telemetry from NASA archives."
       ],
       "answer": 2,
-      "explanation": "第二段指出：「When a planetary body rotates, the specular reflection causes measurable spikes in brightness and alters the polarization of reflected light.」（當行星自轉時，鏡面反光會引發可測量的亮度峰值並改變偏振），故選 C。"
+      "explanation": "第四段作為全文的總結段落，主要探討泰拉衛星開放數據對大氣建模與環境維護的長遠貢獻，並以充滿啟發性的文筆呼籲全人類共同承擔守護地球的責任。"
+    },
+    {
+      "question": "According to the text, why did flight controllers have to apply computational algorithms as the satellite aged?",
+      "options": [
+        "A. To generate synthetic photographs after all onboard cameras completely malfunctioned",
+        "B. To hide orbital deviations from international regulatory space agencies",
+        "C. To accelerate the spacecraft's velocity and escape Earth's gravitational pull",
+        "D. To adjust for changes in ground shadows and surface temperatures caused by orbital drift"
+      ],
+      "answer": 3,
+      "explanation": "第三段提及，隨著衛星軌道逐漸漂移並改變了太陽照射地表的光照角度，研究人員導入精密的電腦演算法來補償／校正變動的光影與地表溫度（compensate for changing shadows and surface temperatures）。"
     }
   ],
-  "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/planetary-science-division/2025/StowCam_EarthMoon_DoubleExposure_2.png?w=2048&#038;h=1944&#038;fit=clip",
-  "source_url": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/",
+  "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/terra’s-parting-shot/terrafirstlast_tmo_20000224.jpg",
+  "source_url": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
   "cloud_audio": {
     "cloud_uk_male": {
       "label": "🇬🇧 雲端真人級｜UK English Male (英式男主播)",
