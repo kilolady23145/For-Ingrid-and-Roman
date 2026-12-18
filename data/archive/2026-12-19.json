@@ -1,0 +1,253 @@
+{
+  "selected_id": 9,
+  "date": "2026-12-19",
+  "category": "🔭 Space & Cosmos",
+  "level": "US Grade 7–8 (Lexile 1050L｜CEFR B2)",
+  "title": "NASA's Dragonfly Rotorcraft Prepares to Hunt for the Origins of Life on Titan",
+  "title_zh": "直擊土衛六泰坦！NASA 巨型飛行探測器「蜻蜓號」整裝探索生命起源",
+  "image_caption": "An artist concept illustrates NASA's car-sized Dragonfly rotorcraft exploring the organic sand dunes and dense atmosphere of Saturn's moon Titan. / 藝術概念圖展現 NASA 如汽車般大小的「蜻蜓號」旋翼探測器，探索土星衛星「泰坦」的有機沙丘與濃密大氣。",
+  "paragraphs": [
+    {
+      "en": "Deep inside the assembly cleanrooms of the Johns Hopkins Applied Physics Laboratory in Maryland, a groundbreaking cosmic explorer is taking shape. Engineers have recently integrated the Dragonfly Gamma-ray and Neutron Spectrometer, known colloquially as DraGNS, into the massive robotic rotorcraft. Destined for Titan, Saturn’s enigmatic and haze-shrouded moon, this nuclear-powered drone will embark on an extraordinary interplanetary expedition. Unlike conventional rovers that crawl laboriously over rocky terrain, Dragonfly is engineered to leap across alien dunes, measuring elemental compositions at dozens of promising geological sites to investigate the chemical ingredients essential for life.",
+      "zh": "在美國馬里蘭州約翰霍普金斯大學應用物理實驗室的組裝無塵室深處，一艘開創性的宇宙探測器正逐漸成形。工程師近期將名為「DraGNS」的蜻蜓號伽馬射線與中子光譜儀，正式整合進這架巨大的機器人旋翼飛行器中。這架核動力無人機的目的地是土星神秘且被厚重迷霧籠罩的衛星——泰坦（土衛六），即將展開一場非凡的星際遠征。與在岩石地形上艱辛爬行的傳統探測車截然不同，蜻蜓號被設計成能夠在異星沙丘間飛躍跳點，於數十處極具潛力的地質構造中量測元素組成，以調查生命孕育所不可或缺的化學成分。"
+    },
+    {
+      "en": "Titan presents one of the most intriguing natural laboratories in our solar system because its complex organic chemistry closely mirrors conditions on prebiotic Earth. Although surface temperatures hover at a chilling minus 290 degrees Fahrenheit, the moon boasts an atmosphere four times denser than Earth's, paired with gravity merely one-seventh as strong. This extraordinary combination allows a car-sized quadcopter to achieve aerial mobility with remarkable efficiency. Utilizing its newly installed spectrometer, Dragonfly will bombard the alien regolith with pulsed neutrons, exciting atomic nuclei and measuring the resulting gamma-ray signatures to decipher the precise concentration of carbon, nitrogen, and oxygen locked within the icy crust.",
+      "zh": "泰坦是太陽系中最引人入勝的天然實驗室之一，因為其複雜的有機化學環境與生命誕生前的早期地球高度相似。雖然泰坦表面溫度徘徊在令人不寒而慄的華氏零下 290 度（約攝氏零下 179 度），但這顆衛星擁有比地球稠密四倍的大氣層，且重力僅為地球的七分之一。這種非同尋常的環境條件，讓這架如轎車般巨大的八旋翼飛行器能以極高效率實現空中巡航。藉由新安裝的光譜儀，蜻蜓號將以脈衝中子轟擊異星地表風化層，激發原子核並測量釋放出的伽馬射線訊號，從而解讀鎖在冰凍外殼中碳、氮、氧等元素的精準濃度。"
+    },
+    {
+      "en": "Constructing a sophisticated aerial vehicle capable of enduring Titan's hostile environment presents formidable engineering obstacles. Because radio signals take over an hour to travel between Saturn and Earth, Dragonfly cannot rely on direct real-time human piloting; instead, it requires sophisticated autonomous navigation systems to identify hazards and execute perilous landings safely. Furthermore, cryogenic temperatures threaten to make metal components brittle and drain electronic vitality, compelling engineers to house sensitive computing hardware inside a heavily insulated thermal chassis. Integrating delicate scientific payloads like DraGNS demands rigorous environmental testing to ensure these sensors survive the violent acoustic vibrations of launch and atmospheric entry.",
+      "zh": "打造一架能夠在泰坦嚴酷環境中存活的精密飛行器，面臨著艱鉅的工程挑戰。由於無線電訊號在土星與地球之間往返需要一個多小時，蜻蜓號無法依賴人類進行即時遠端操控；相反地，它必須仰賴先進的自主導航系統來識別危險，並安全執行高風險的著陸任務。此外，極低溫環境容易使金屬零件脆化並削弱電子設備的運作效能，促使工程師將敏感的運算硬體安置在高度絕熱的保溫機身內。整合諸如 DraGNS 等精密科學酬載，更需要經歷嚴苛的環境測試，以確保這些感測器能挺過火箭發射時劇烈的聲學震動與重返大氣層的衝擊。"
+    },
+    {
+      "en": "Ultimately, the Dragonfly mission represents a revolutionary paradigm shift in planetary exploration, expanding humanity's reach beyond traditional terrestrial rovers. By soaring above Titan’s organic dunes and methane riverbeds, scientists aspire to decipher how prebiotic chemical reactions evolved toward biological systems billions of years ago. The discoveries garnered from this ambitious journey could fundamentally transform our comprehension of habitability across the cosmos, demonstrating that life’s primordial blueprints might arise in the most unexpected celestial environments. As final preparations proceed toward its impending launch, Dragonfly stands poised to illuminate secrets long obscured beneath Titan's golden atmospheric veil.",
+      "zh": "最終，蜻蜓號任務代表了行星探索領域的革命性典範轉移，將人類的觸角拓展至傳統地面探測車之外。藉由翱翔於泰坦的有機沙丘與甲烷河流沉積物之上，科學家渴望破解數十億年前生命誕生前的化學反應是如何演化成生物系統的。從這場宏偉旅程中所收穫的發現，將從根本上改寫我們對全宇宙宜居條件的理解，證明生命的原始藍圖亦可能在最意想不到的天體環境中誕生。隨著升空前的最終準備工作持續推進，蜻蜓號已整裝待發，準備揭開長期隱藏在泰坦金色大氣面紗之下的奧秘。"
+    }
+  ],
+  "vocabulary": {
+    "enigmatic": {
+      "word": "enigmatic",
+      "syllables": "en·ig·mat·ic",
+      "pos": "adj. 形容詞",
+      "zh": "神秘莫測的；難以捉摸的",
+      "explanation": "形容某事物神秘、充滿未知謎團，文中用來指土星衛星泰坦長久以來的神秘面紗。",
+      "example": "Scientists are eager to solve the enigmatic signals detected from deep outer space."
+    },
+    "conventional": {
+      "word": "conventional",
+      "syllables": "con·ven·tion·al",
+      "pos": "adj. 形容詞",
+      "zh": "傳統的；常規的",
+      "explanation": "指依循傳統習俗或既有標準的，文中對比傳統輪式探測車與創新的飛行探測器。",
+      "example": "Electric vehicles offer a cleaner alternative to conventional gasoline-powered cars."
+    },
+    "compositions": {
+      "word": "composition",
+      "syllables": "com·po·si·tion",
+      "pos": "n. 名詞",
+      "zh": "構成；化學成分",
+      "explanation": "指物質由哪些元素或部分所組合而成，文中指泰坦表面岩石與冰層的元素組成。",
+      "example": "Geologists analyzed the rock samples to determine their precise chemical compositions."
+    },
+    "intriguing": {
+      "word": "intriguing",
+      "syllables": "in·tri·gu·ing",
+      "pos": "adj. 形容詞",
+      "zh": "引人入勝的；極有吸引力的",
+      "explanation": "形容事物因為獨特或富有深意而強烈引發好奇心與探索慾望。",
+      "example": "The fossil provided intriguing evidence that birds evolved directly from theropod dinosaurs."
+    },
+    "efficiency": {
+      "word": "efficiency",
+      "syllables": "ef·fi·cien·cy",
+      "pos": "n. 名詞",
+      "zh": "效率；效能",
+      "explanation": "指以最少的能量、時間或成本達到最大成果的能力，文中指飛行器在厚大氣中的飛行效能。",
+      "example": "Engineers redesigned the turbine blades to significantly improve the engine's energy efficiency."
+    },
+    "decipher": {
+      "word": "decipher",
+      "syllables": "de·ci·pher",
+      "pos": "v. 動詞",
+      "zh": "解讀；破譯",
+      "explanation": "指透過科學分析或推理弄懂難以辨認的密碼、數據或複雜現象。",
+      "example": "Archeologists worked for decades to decipher the ancient inscriptions carved on the monument."
+    },
+    "formidable": {
+      "word": "formidable",
+      "syllables": "for·mi·da·ble",
+      "pos": "adj. 形容詞",
+      "zh": "艱鉅的；令人生畏的",
+      "example": "Reaching the summit of Mount Everest remains a formidable challenge for any mountaineer.",
+      "explanation": "指挑戰或對手極具難度、力量強大，需要付出巨大努力方能克服。"
+    },
+    "autonomous": {
+      "word": "autonomous",
+      "syllables": "au·ton·o·mous",
+      "pos": "adj. 形容詞",
+      "zh": "自主的；自動獨立運作的",
+      "explanation": "指機器或系統無需人類即時手動操控，具備自我判斷與獨立運作能力。",
+      "example": "The self-driving delivery rover uses autonomous navigation to avoid pedestrians on city sidewalks."
+    },
+    "perilous": {
+      "word": "perilous",
+      "syllables": "per·il·ous",
+      "pos": "adj. 形容詞",
+      "zh": "危險的；充滿險境的",
+      "explanation": "用以形容某種行動或環境充滿致命風險，文中指登陸外星地表的危險過程。",
+      "example": "The polar explorers undertook a perilous journey across the shifting Arctic pack ice."
+    },
+    "insulated": {
+      "word": "insulate",
+      "syllables": "in·su·late",
+      "pos": "v. 動詞 (文中作過去分詞 adj.)",
+      "zh": "隔熱的；隔絕保護的",
+      "explanation": "用隔熱或防護材料包裹以防止熱量散失或外界損害，文中指保護電子零件的保溫艙。",
+      "example": "The arctic research station was heavily insulated against sub-zero winter blizzards."
+    },
+    "rigorous": {
+      "word": "rigorous",
+      "syllables": "rig·or·ous",
+      "pos": "adj. 形容詞",
+      "zh": "嚴格的；精密嚴謹的",
+      "explanation": "指審查、測試或標準極為嚴格且一絲不苟，確保沒有任何紕漏。",
+      "example": "New aerospace instruments must pass rigorous testing before being certified for spaceflight."
+    },
+    "paradigm": {
+      "word": "paradigm",
+      "syllables": "par·a·digm",
+      "pos": "n. 名詞",
+      "zh": "典範；思維模式",
+      "explanation": "指在科學或技術領域中被廣泛認可的理論框架或核心運作模式。",
+      "example": "The introduction of quantum mechanics created a new paradigm in modern physics."
+    },
+    "garnered": {
+      "word": "garner",
+      "syllables": "gar·ner",
+      "pos": "v. 動詞 (過去式)",
+      "zh": "獲得；搜集到",
+      "explanation": "指透過持續努力而逐步獲取寶貴的知識、榮譽、資訊或成果。",
+      "example": "The team garnered vital scientific data during their six-month stay aboard the space station."
+    },
+    "comprehension": {
+      "word": "comprehension",
+      "syllables": "com·pre·hen·sion",
+      "pos": "n. 名詞",
+      "zh": "理解；認知力",
+      "explanation": "指對複雜概念、知識體系或整體情境的深入認識與全面理解能力。",
+      "example": "Deep-sea submersible dives have expanded our comprehension of life in extreme ocean depths."
+    }
+  },
+  "quiz": [
+    {
+      "question": "1. What is the central idea of the article?",
+      "options": [
+        "A. NASA has decided to replace all wheeled rovers on Mars with nuclear-powered drones.",
+        "B. Engineers are assembling Dragonfly, an autonomous rotorcraft designed to study Titan's prebiotic chemistry.",
+        "C. Titan's sub-zero temperatures and thin atmosphere make it nearly impossible for spacecraft to navigate safely.",
+        "D. Johns Hopkins researchers have invented a new spectrometer exclusively for testing Earth's cleanrooms."
+      ],
+      "answer": 1,
+      "explanation": "全文核心圍繞在 NASA 即將發射的「蜻蜓號」旋翼飛行器，說明其工程組裝進展、利用厚大氣低重力飛行探測泰坦有機化學，以及探索生命起源的重大科學目標。"
+    },
+    {
+      "question": "2. Which evidence from the text explains why aerial flight is exceptionally practical on Titan?",
+      "options": [
+        "A. Titan has warm surface temperatures that generate powerful thermal updrafts.",
+        "B. Radio signals reach Earth instantaneously, allowing pilots to steer the drone manually.",
+        "C. The moon features an atmosphere four times denser than Earth's and only one-seventh of its gravity.",
+        "D. Titan's landscape consists entirely of smooth ice sheets without any rocky obstacles."
+      ],
+      "answer": 2,
+      "explanation": "第二段明確指出，泰坦的大氣密度是地球的四倍，而重力僅為地球的七分之一，這種物理條件的結合使得一架汽車大小的旋翼機得以極具效率地飛行巡航。"
+    },
+    {
+      "question": "3. As used in paragraph 2, what does the word \"decipher\" most closely mean?",
+      "options": [
+        "A. Destroy or dissolve into smaller particles",
+        "B. Interpret or determine the meaning of complex data",
+        "C. Freeze instantly into a solid crystalline structure",
+        "D. Accelerate beyond normal operational speed"
+      ],
+      "answer": 1,
+      "explanation": "在第二段中，「decipher the precise concentration...」表示透過測量原子核激發出的伽馬射線訊號，來解讀、破譯出碳、氮、氧等化學元素的精確含量，因此最接近 interpret（解讀）。"
+    },
+    {
+      "question": "4. Based on the passage, why can Dragonfly NOT be controlled by human pilots using joysticks on Earth?",
+      "options": [
+        "A. Earth's space agencies lack the high-resolution monitors required for remote piloting.",
+        "B. Titan's intense magnetic field completely disables every wireless communication channel.",
+        "C. Immense cosmic distances cause radio signals to take more than an hour to travel between Earth and Saturn.",
+        "D. The spacecraft flies at speeds faster than the speed of light, outrunning radio communications."
+      ],
+      "answer": 2,
+      "explanation": "第三段指出：「Because radio signals take over an hour to travel between Saturn and Earth...」，無線電訊號單程就需要超過一小時，巨大的通訊延遲使得即時人工遙控完全不可能，必須倚賴高度自主系統。"
+    },
+    {
+      "question": "5. What is the primary purpose of paragraph 3?",
+      "options": [
+        "A. To detail the severe environmental and logistical challenges engineers must overcome for the mission",
+        "B. To argue that space exploration is too dangerous and financially costly for NASA to pursue",
+        "C. To explain how rocket propulsion was first discovered in ancient human history",
+        "D. To demonstrate why planetary rovers are superior to aerial flying drones"
+      ],
+      "answer": 0,
+      "explanation": "第三段主要聚焦於工程上的艱鉅挑戰，包括通訊延遲需自主飛行、低溫會使金屬脆弱需隔熱保護，以及發射衝擊需進行嚴格的耐震測試。"
+    },
+    {
+      "question": "6. According to the passage, what effect will firing pulsed neutrons at the alien regolith have?",
+      "options": [
+        "A. It will vaporize the icy crust to create liquid drinking water for astronauts.",
+        "B. It will melt the soil completely, allowing the drone to dig miles below the surface.",
+        "C. It will excite atomic nuclei and release characteristic gamma rays that reveal elemental concentrations.",
+        "D. It will ignite an electrical storm in Titan's upper atmosphere to power the solar panels."
+      ],
+      "answer": 2,
+      "explanation": "第二段敘述：「bombard the alien regolith with pulsed neutrons, exciting atomic nuclei and measuring the resulting gamma-ray signatures...」，脈衝中子會激發風化層中的原子核，釋放伽馬射線訊號以判斷元素濃度。"
+    }
+  ],
+  "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/dragonfly/DraGNS_Install.jpg?w=2048&#038;h=2048&#038;fit=clip",
+  "source_url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
+  "cloud_audio": {
+    "cloud_uk_male": {
+      "label": "🇬🇧 雲端真人級｜UK English Male (英式男主播)",
+      "title": "data/archive/audio/cloud_uk_male_title.mp3",
+      "paragraphs": [
+        "data/archive/audio/cloud_uk_male_p0.mp3",
+        "data/archive/audio/cloud_uk_male_p1.mp3",
+        "data/archive/audio/cloud_uk_male_p2.mp3",
+        "data/archive/audio/cloud_uk_male_p3.mp3"
+      ]
+    },
+    "cloud_us_male": {
+      "label": "🇺🇸 雲端真人級｜US English Male (美式男主播)",
+      "title": "data/archive/audio/cloud_us_male_title.mp3",
+      "paragraphs": [
+        "data/archive/audio/cloud_us_male_p0.mp3",
+        "data/archive/audio/cloud_us_male_p1.mp3",
+        "data/archive/audio/cloud_us_male_p2.mp3",
+        "data/archive/audio/cloud_us_male_p3.mp3"
+      ]
+    },
+    "cloud_uk_female": {
+      "label": "🇬🇧 雲端真人級｜UK English Female (英式女主播)",
+      "title": "data/archive/audio/cloud_uk_female_title.mp3",
+      "paragraphs": [
+        "data/archive/audio/cloud_uk_female_p0.mp3",
+        "data/archive/audio/cloud_uk_female_p1.mp3",
+        "data/archive/audio/cloud_uk_female_p2.mp3",
+        "data/archive/audio/cloud_uk_female_p3.mp3"
+      ]
+    },
+    "cloud_us_female": {
+      "label": "🇺🇸 雲端真人級｜US English Female (美式女主播)",
+      "title": "data/archive/audio/cloud_us_female_title.mp3",
+      "paragraphs": [
+        "data/archive/audio/cloud_us_female_p0.mp3",
+        "data/archive/audio/cloud_us_female_p1.mp3",
+        "data/archive/audio/cloud_us_female_p2.mp3",
+        "data/archive/audio/cloud_us_female_p3.mp3"
+      ]
+    }
+  }
+}
