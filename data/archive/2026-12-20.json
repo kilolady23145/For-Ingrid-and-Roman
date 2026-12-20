@@ -1,0 +1,253 @@
+{
+  "selected_id": 10,
+  "date": "2026-12-20",
+  "category": "💡 Future Tech",
+  "level": "US Grade 7–8 (Lexile 1100L｜CEFR B2)",
+  "title": "Quantum in the Clouds: NASA Transmits Unhackable Data Signals to Flying Aircraft",
+  "title_zh": "雲端量子躍進：NASA 成功向飛行中的飛機傳送「無法破解」的加密數據信號",
+  "image_caption": "NASA researchers successfully tested airborne quantum communications by firing single light particles between a moving airplane and a ground station.／NASA 研究人員成功在移動中的飛機與地面站之間發射單一光子，完成空中量子通訊測試。",
+  "paragraphs": [
+    {
+      "en": "In a groundbreaking demonstration that brings futuristic cybersecurity one step closer to reality, NASA researchers have successfully transmitted quantum information between an airborne aircraft and a terrestrial ground station. Operating out of NASA’s Glenn Research Center in Cleveland, Ohio, scientists harnessed individual particles of light, known as photons, to convey encrypted data across the open sky. While quantum communication has previously been achieved across stationary optical fibers and fixed ground locations, executing this delicate process with a rapidly moving vehicle marks a monumental leap forward. This successful test proves that airborne platforms can be seamlessly integrated into an emerging nationwide network, potentially revolutionizing how sensitive data is transmitted across vast distances without risk of interception.",
+      "zh": "在一項將未來資安技術推向現實的突破性演示中，NASA 研究人員成功在空中飛機與地面接收站之間傳輸了量子資訊。位於俄亥俄州克里夫蘭的 NASA 格倫研究中心科學家，利用被稱為「光子」的單一光粒子，穿透天空傳送加密數據。雖然量子通訊先前已在固定光纖與地面定點之間實現，但要在高速移動的飛行載具上執行這項精密程序，標誌著一次巨大的飛躍。這次成功的測試證明，航空平台能夠無縫整合至新興的全國性網路中，有望徹底改變敏感數據長距離傳輸的方式，且毫無被截獲的風險。"
+    },
+    {
+      "en": "At the core of this technological breakthrough lies the remarkable domain of quantum mechanics, which governs the subatomic world. Unlike traditional digital communications that rely on streams of electrical pulses representing binary bits of ones and zeros, quantum communication utilizes the unique properties of photons to encode information into quantum bits, or qubits. Because quantum states are extraordinarily fragile, any unauthorized attempt by an eavesdropper to measure or intercept these light particles instantly alters their physical properties, thereby alerting operators to the security breach. Consequently, this method provides an impenetrable defense against cyber threats, establishing an unhackable architecture that safeguards critical infrastructure, financial institutions, and global communications against sophisticated digital espionage.",
+      "zh": "這項技術突破的核心在於主宰次原子世界的奇妙量子力學領域。與依賴代表 0 與 1 二元位元的電脈衝流之傳統數位通訊不同，量子通訊利用光子的獨特物理特性將資訊編碼為「量子位元」（qubits）。由於量子狀態極其脆弱，竊聽者任何試圖測量或截獲這些光粒子的未授權行為，都會立刻改變光子的物理特性，從而向系統操作員發出資安入侵警訊。因此，這種方法為抵禦網路威脅提供了堅不可摧的防線，建立了能保護關鍵基礎設施、金融機構與全球通訊免受複雜數位間諜活動侵害的不可破解架構。"
+    },
+    {
+      "en": "Achieving this historic feat presented immense engineering hurdles that required meticulous calibration and innovative optical systems. Transmitting delicate photons through the chaotic atmosphere to a fast-moving aircraft is akin to hitting a microscopic target miles away while braving unpredictable weather. Atmospheric turbulence, temperature fluctuations, and ambient sunlight can easily scatter photons or introduce optical noise, effectively degrading the fidelity of the quantum signal. To overcome these obstacles, NASA engineers devised specialized tracking systems and high-precision lasers capable of continuously aligning the aircraft's transmitter with the ground station receiver. Their success demonstrates that these fragile quantum signals can endure real-world atmospheric disturbances without losing their essential coherence.",
+      "zh": "實現這一歷史性壯舉面臨著巨大的工程障礙，需要進行精密細緻的校準並應用創新的光學系統。將脆弱的光子穿過混濁的大氣層傳送至高速飛行中的飛機，就如同在冒著不可預測的天氣時，擊中數英里外的微觀目標。大氣湍流、溫度波動和環境陽光極易散射光子或引入光學雜訊，從而降低量子訊號的逼真度與精確性。為克服這些障礙，NASA 工程師設計了特殊的追蹤系統與高精度雷射，能夠使飛機發射器與地面站接收器保持持續對準。他們的成功證明了這些脆弱的量子訊號能夠承受現實世界的大氣干擾，而不失去其關鍵的相干性。"
+    },
+    {
+      "en": "The implications of this airborne achievement extend far beyond aviation, laying the foundation for a global quantum internet. As satellite networks and high-altitude aircraft prepare to bridge the gaps between ground-based fiber networks, mobile nodes will be essential for connecting remote regions worldwide. Furthermore, integrating quantum encryption into aviation could protect critical flight navigation data from cyberattacks, ensuring safer skies for international travel. As researchers continue refining this sophisticated technology, they are paving the way toward an interconnected world where information moves at the speed of light, guarded by the fundamental laws of physics itself.",
+      "zh": "這項空中成就的深遠影響遠超航空領域本身，為建構全球量子網際網路奠定了基石。隨著衛星網路與高空飛機準備填補地面光纖網路之間的空白，移動節點對於連接全球偏遠地區將不可或缺。此外，將量子加密技術整合至航空領域，可以保護關鍵的飛行導航數據免受網路攻擊，確保國際航行的天空更加安全。隨著研究人員持續改進這項先進技術，他們正在鋪平道路，邁向一個資訊以光速傳輸、並由物理學基本定律親自守護的互聯世界。"
+    }
+  ],
+  "vocabulary": {
+    "groundbreaking": {
+      "word": "groundbreaking",
+      "syllables": "ground·break·ing",
+      "pos": "adj. 形容詞",
+      "zh": "開創性的；突破性的",
+      "explanation": "指引領新發現、開創新局面或帶來重大變革的創新事物。",
+      "example": "The scientists made a groundbreaking discovery that could change modern energy storage."
+    },
+    "transmitted": {
+      "word": "transmit",
+      "syllables": "trans·mit",
+      "pos": "v. 動詞",
+      "zh": "傳送；傳輸",
+      "explanation": "指將訊號、數據、資訊或能量從一個地方發送或傳遞到另一個地方。",
+      "example": "Radio towers transmit broadcast signals across hundreds of miles every second."
+    },
+    "integrated": {
+      "word": "integrate",
+      "syllables": "in·te·grate",
+      "pos": "v. 動詞",
+      "zh": "整合；融入",
+      "explanation": "指將不同的部分結合起來，形成一個完整且協調運作的系統。",
+      "example": "The software is designed to integrate seamlessly with existing smart home devices."
+    },
+    "binary": {
+      "word": "binary",
+      "syllables": "bi·na·ry",
+      "pos": "adj. 形容詞",
+      "zh": "二元的；二進制的",
+      "explanation": "涉及或基於兩個可能狀態（如傳統電腦中的 0 與 1）的系統。",
+      "example": "Computers process data using a binary code consisting exclusively of ones and zeros."
+    },
+    "fragile": {
+      "word": "fragile",
+      "syllables": "frag·ile",
+      "pos": "adj. 形容詞",
+      "zh": "脆弱的；易受干擾的",
+      "explanation": "形容極易受損、破壞或發生細微改變的狀態或事物。",
+      "example": "Quantum signals are remarkably fragile and can be disrupted by tiny environmental changes."
+    },
+    "intercept": {
+      "word": "intercept",
+      "syllables": "in·ter·cept",
+      "pos": "v. 動詞",
+      "zh": "攔截；中途截獲",
+      "explanation": "指在訊息、物體或訊號到達預定目的地之前進行攔截或截取。",
+      "example": "Security algorithms block unauthorized users who attempt to intercept sensitive transmissions."
+    },
+    "architecture": {
+      "word": "architecture",
+      "syllables": "ar·chi·tec·ture",
+      "pos": "n. 名詞",
+      "zh": "架構；結構體系",
+      "explanation": "在此指電腦系統、網路或安全機制的整體設計與組織結構。",
+      "example": "Engineers built a robust cybersecurity architecture to stop unauthorized access."
+    },
+    "meticulous": {
+      "word": "meticulous",
+      "syllables": "me·tic·u·lous",
+      "pos": "adj. 形容詞",
+      "zh": "嚴謹的；縝密的",
+      "explanation": "對細節展現出極高度關注，非常小心且精確的態度。",
+      "example": "The research team conducted a meticulous review of the experimental data before publishing."
+    },
+    "calibration": {
+      "word": "calibration",
+      "syllables": "cal·i·bra·tion",
+      "pos": "n. 名詞",
+      "zh": "精確校準",
+      "explanation": "為確保測量儀器或系統達到精確標準而進行的調整與標定。",
+      "example": "Precise calibration of the optical telescope was required to capture clear cosmic images."
+    },
+    "turbulence": {
+      "word": "turbulence",
+      "syllables": "tur·bu·lence",
+      "pos": "n. 名詞",
+      "zh": "氣流湍動；氣流干擾",
+      "explanation": "流體（如空氣或水）出現的不規則、混亂且劇烈的運動。",
+      "example": "The airplane experienced severe atmospheric turbulence while flying over the high mountains."
+    },
+    "fidelity": {
+      "word": "fidelity",
+      "syllables": "fi·del·i·ty",
+      "pos": "n. 名詞",
+      "zh": "逼真度；精準度",
+      "explanation": "指數據或訊號在傳輸過程中保持原始狀態無失真的程度。",
+      "example": "High signal fidelity is essential for streaming high-definition audio without corruption."
+    },
+    "coherence": {
+      "word": "coherence",
+      "syllables": "co·her·ence",
+      "pos": "n. 名詞",
+      "zh": "相干性；連貫性",
+      "explanation": "物理學中波形（如光波）維持恆定相位關係的特性，對量子通訊至關重要。",
+      "example": "Maintaining phase coherence in light waves allows quantum processors to calculate correctly."
+    },
+    "implications": {
+      "word": "implication",
+      "syllables": "im·pli·ca·tion",
+      "pos": "n. 名詞",
+      "zh": "潛在影響；深遠意義",
+      "explanation": "某一事件、發現或決定在未來可能帶來的可能後果或深遠影響。",
+      "example": "The environmental implications of switching to renewable energy are overwhelmingly positive."
+    },
+    "interconnected": {
+      "word": "interconnected",
+      "syllables": "in·ter·con·nect·ed",
+      "pos": "adj. 形容詞",
+      "zh": "互相連結的；互聯的",
+      "explanation": "形容多個系統、節點或個體彼此緊密相連、相互協調的狀態。",
+      "example": "Modern smart cities rely on an interconnected network of sensors and data centers."
+    }
+  },
+  "quiz": [
+    {
+      "question": "1. What is the central idea of the article?",
+      "options": [
+        "A. NASA has upgraded all commercial airplanes with high-speed digital internet.",
+        "B. NASA researchers successfully achieved airborne quantum communication between a flying plane and a ground station.",
+        "C. Binary systems are replacing light particles in modern military aviation.",
+        "D. Atmospheric turbulence makes quantum communication impossible outside laboratory settings."
+      ],
+      "answer": 1,
+      "explanation": "第一段與全文核心主要說明 NASA 格倫研究中心成功在飛行中的飛機與地面站之間完成量子資訊傳輸，標誌著空中量子通訊的重大突破。"
+    },
+    {
+      "question": "2. According to paragraph 2, why is quantum communication considered virtually unhackable?",
+      "options": [
+        "A. Quantum photons travel at speeds much faster than electricity.",
+        "B. Qubits are encoded using complex mathematical passwords that take centuries to solve.",
+        "C. Any attempt to intercept or measure fragile photons instantly changes their physical properties, alerting operators.",
+        "D. Airborne transmitters physically destroy any unauthorized receiving devices nearby."
+      ],
+      "answer": 2,
+      "explanation": "第二段明確指出「因為量子狀態極其脆弱，竊聽者任何試圖測量或截獲光粒子的行為都會立刻改變其物理特性，從而發出資安警訊」，因此能防止竊聽。"
+    },
+    {
+      "question": "3. In paragraph 3, what does the word \"fidelity\" most nearly mean when discussing the quantum signal?",
+      "options": [
+        "A. Physical weight and size",
+        "B. Accuracy and exactness of original quality",
+        "C. Commercial cost and profitability",
+        "D. Speed of electrical current"
+      ],
+      "answer": 1,
+      "explanation": "在第 3 段中，\"fidelity\" 指的是訊號在傳輸過程中保持原始精確度與不失真的品質（Accuracy and exactness）。"
+    },
+    {
+      "question": "4. What can be inferred about the future of global communications based on paragraph 4?",
+      "options": [
+        "A. Mobile airborne nodes will play a vital role in connecting remote regions to a global quantum network.",
+        "B. Ground-based optical fibers will completely disappear within the next decade.",
+        "C. Quantum communication will only be used for international air travel navigation.",
+        "D. Satellite networks will eliminate the need for quantum encryption."
+      ],
+      "answer": 0,
+      "explanation": "第四段提到高空飛機與衛星將填補地面光纖的空白，可推論「移動空中節點」對於將偏遠地區納入全球量子網際網路扮演關鍵角色。"
+    },
+    {
+      "question": "5. What is the primary purpose of paragraph 3?",
+      "options": [
+        "A. To compare the financial costs of NASA's project with commercial space missions.",
+        "B. To explain the engineering challenges posed by the atmosphere and how researchers overcame them.",
+        "C. To argue that traditional binary communications are superior to optical lasers.",
+        "D. To describe the history of aircraft development at NASA's Glenn Research Center."
+      ],
+      "answer": 1,
+      "explanation": "第三段詳細描述了穿透混濁大氣層傳送光子所面臨的氣流干擾、溫差與雜訊等工程困難，以及 NASA 如何透過精密追蹤系統克服這些挑戰。"
+    },
+    {
+      "question": "6. Cause and Effect: What environmental factor causes light particles (photons) to scatter during transmission?",
+      "options": [
+        "A. Subatomic binary pulses inside the transmitter",
+        "B. Atmospheric turbulence, ambient sunlight, and temperature changes",
+        "C. Radio frequencies emitted by commercial navigation systems",
+        "D. The high density of optical fiber lines on the ground"
+      ],
+      "answer": 1,
+      "explanation": "第三段列出「Atmospheric turbulence, temperature fluctuations, and ambient sunlight can easily scatter photons...」（大氣湍流、溫度波動與環境陽光會使光子散射）。"
+    }
+  ],
+  "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/grc-2026-c-06732.jpg?w=2048",
+  "source_url": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
+  "cloud_audio": {
+    "cloud_uk_male": {
+      "label": "🇬🇧 雲端真人級｜UK English Male (英式男主播)",
+      "title": "data/archive/audio/cloud_uk_male_title.mp3",
+      "paragraphs": [
+        "data/archive/audio/cloud_uk_male_p0.mp3",
+        "data/archive/audio/cloud_uk_male_p1.mp3",
+        "data/archive/audio/cloud_uk_male_p2.mp3",
+        "data/archive/audio/cloud_uk_male_p3.mp3"
+      ]
+    },
+    "cloud_us_male": {
+      "label": "🇺🇸 雲端真人級｜US English Male (美式男主播)",
+      "title": "data/archive/audio/cloud_us_male_title.mp3",
+      "paragraphs": [
+        "data/archive/audio/cloud_us_male_p0.mp3",
+        "data/archive/audio/cloud_us_male_p1.mp3",
+        "data/archive/audio/cloud_us_male_p2.mp3",
+        "data/archive/audio/cloud_us_male_p3.mp3"
+      ]
+    },
+    "cloud_uk_female": {
+      "label": "🇬🇧 雲端真人級｜UK English Female (英式女主播)",
+      "title": "data/archive/audio/cloud_uk_female_title.mp3",
+      "paragraphs": [
+        "data/archive/audio/cloud_uk_female_p0.mp3",
+        "data/archive/audio/cloud_uk_female_p1.mp3",
+        "data/archive/audio/cloud_uk_female_p2.mp3",
+        "data/archive/audio/cloud_uk_female_p3.mp3"
+      ]
+    },
+    "cloud_us_female": {
+      "label": "🇺🇸 雲端真人級｜US English Female (美式女主播)",
+      "title": "data/archive/audio/cloud_us_female_title.mp3",
+      "paragraphs": [
+        "data/archive/audio/cloud_us_female_p0.mp3",
+        "data/archive/audio/cloud_us_female_p1.mp3",
+        "data/archive/audio/cloud_us_female_p2.mp3",
+        "data/archive/audio/cloud_us_female_p3.mp3"
+      ]
+    }
+  }
+}
