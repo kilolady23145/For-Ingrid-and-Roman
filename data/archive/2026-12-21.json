@@ -1,0 +1,237 @@
+{
+  "selected_id": 10,
+  "date": "2026-12-21",
+  "category": "🔭 Space & Cosmos",
+  "level": "US Grade 7–8 (Lexile 1080L｜CEFR B2)",
+  "title": "Chilling in Orbit: NASA Tests Deep-Space Fuel Depots with LOXSAT",
+  "title_zh": "前進深空的「軌道急凍站」：NASA 攜手民間測試超低溫推進技術",
+  "image_caption": "Engineers inspect a cryogenic test satellite designed to prevent super-chilled liquid propellants from boiling away in the vacuum of space.（工程師正在檢查超低溫推進測試衛星，該技術旨在防止極度低溫的液態燃料在太空真空中沸騰蒸發。）",
+  "paragraphs": [
+    {
+      "en": "Venturing beyond low Earth orbit requires colossal amounts of energy, yet humanity's most powerful rockets face a frustrating physical dilemma once they reach space. Liquid propellants like liquid oxygen and liquid hydrogen provide the potent thrust needed to escape Earth's gravitational pull, but they must remain extraordinarily cold to stay liquid. In the harsh sunlight of outer space, uninsulated fuel tanks quickly absorb radiant heat, causing the liquid to boil away into gas that must be vented to avoid catastrophic ruptures. To solve this critical bottleneck, NASA has partnered with aerospace company Eta Space to launch the Liquid Oxygen Flight Demonstration, an innovative satellite mission known as LOXSAT.",
+      "zh": "航向近地軌道以外的深空需要龐大的能量，然而人類最強大的火箭一旦進入太空，便面臨令人頭痛的物理難題。液態氧與液態氫等液體推進劑能提供掙脫地球重力所需的強大推力，但它們必須維持在極度低溫下才能保持液態。在太空中強烈陽光的曝曬下，缺乏隔熱的燃料槽會迅速吸收輻射熱，導致液態燃料沸騰成氣體；為了防止儲槽破裂，這些氣體必須被排放掉。為了解決這項關鍵瓶頸，美國太空總署（NASA）與航太公司 Eta Space 合作，推出了名為「液態氧飛行驗證」（LOXSAT）的創新衛星任務。"
+    },
+    {
+      "en": "Launching aboard an Electron rocket from New Zealand, the compact spacecraft will spend nine months in low Earth orbit conducting complex thermodynamic trials. Liquid oxygen boils at an astonishing minus 297 degrees Fahrenheit, making prolonged storage in orbit an intricate engineering hurdle. LOXSAT features cutting-edge multilayer thermal insulation, advanced micro-valves, and active mechanical cryocoolers that chill the propellant back down before evaporation can occur. Furthermore, managing liquids in microgravity introduces bizarre challenges; without Earth's gravity to settle fluid at the bottom of a container, surface tension makes liquid cling unpredictable to the tank walls, complicating sensor readings and fluid transfer.",
+      "zh": "這枚小型衛星將搭乘「電子號」（Electron）火箭從紐西蘭升空，在近地軌道停留九個月，進行複雜的熱力學試驗。液態氧在驚人的華氏零下 297 度（約攝氏零下 183 度）就會沸騰，使得在軌道上長期儲存成為一項複雜的工程挑戰。LOXSAT 配備了尖端的多層隔熱罩、先進的微型閥門，以及能在蒸發發生前將推進劑重新冷卻的主動式機械低溫冷卻器。此外，在微重力環境下管理液體會引發奇特的難題：沒有地球重力將流體沉降在容器底部，表面張力會使液體不可預測地貼附在儲槽內壁，使感測器讀數和流體輸送變得更加複雜。"
+    },
+    {
+      "en": "Throughout the orbital demonstration, autonomous software and ground controllers will monitor internal pressure, temperature gradient shifts, and fluid motion during orbital maneuvers. Previous missions merely relied on computer simulation and brief suborbital hops to approximate how super-cold liquids behave, leaving substantial gaps in operational certainty. Engineers at Eta Space emphasize that capturing real-world telemetry under continuous cosmic conditions will validate whether active zero-boil-off systems are genuinely reliable. Overcoming these heat transfer hurdles represents an indispensable milestone, transforming theoretical fluid physics into practical celestial mechanics.",
+      "zh": "在整個軌道示範期間，自主軟體與地面控制人員將監控軌道機動過程中的內部壓力、溫度梯度變化以及流體流動。以往的任務僅依賴電腦模擬和短暫的次軌道飛行來推估超低溫液體的行為，這在操作確定性上留下了巨大的空白。Eta Space 的工程師強調，在持續的宇宙環境下獲取真實的遙測數據，將驗證主動式「零蒸發」系統是否真正可靠。克服這些熱傳遞障礙代表了一項不可或缺的里程碑，能將理論流體物理學轉化為實用的天體力學技術。"
+    },
+    {
+      "en": "If successful, the operational data harvested from LOXSAT will lay the foundation for futuristic orbital \"gas stations.\" Instead of launching massive rockets encumbered by all the propellant required for an entire round trip, future deep-space spacecraft could ascend into orbit lightly loaded and refuel at floating depots before heading toward the Moon or Mars. By perfecting cryogenic fluid storage, aerospace engineers are constructing the vital infrastructure that will make sustainable long-term human exploration economically feasible, turning distant interplanetary expedition concepts into achievable reality.",
+      "zh": "如果獲得成功，從 LOXSAT 收集到的運作數據將為未來的軌道「太空港加油站」奠定基礎。未來的深空太空船不必再發射攜帶整趟往返所需全部燃料的沉重火箭，而是可以輕裝升空進入軌道，在前往月球或火星之前於漂浮油庫補充燃料。透過完善超低溫流體儲存技術，航太工程師正在建構至關重要的基礎設施，使永續的長期人類探索在經濟上切實可行，進而將遙遠的星際探險構想轉化為觸手可及的現實。"
+    }
+  ],
+  "vocabulary": {
+    "propellants": {
+      "word": "propellant",
+      "syllables": "pro·pel·lant",
+      "pos": "n. 名詞",
+      "zh": "推進劑；燃料",
+      "explanation": "指驅動火箭或太空船產生推力的化學物質（如液態氧、液態氫）。",
+      "example": "Modern rockets rely on high-energy chemical propellants to overcome Earth's gravitational pull."
+    },
+    "critical": {
+      "word": "critical",
+      "syllables": "crit·i·cal",
+      "pos": "adj. 形容詞",
+      "zh": "關鍵的；至關重要的",
+      "explanation": "形容某事物對整體成敗具有決定性的影響力，不可或缺。",
+      "example": "Maintaining the correct cabin pressure is critical to astronaut survival."
+    },
+    "innovative": {
+      "word": "innovative",
+      "syllables": "in·no·va·tive",
+      "pos": "adj. 形容詞",
+      "zh": "創新的；革新的",
+      "explanation": "指採用新穎的原創方法、技術或思維來解決棘手問題。",
+      "example": "The team designed an innovative solar panel that unfurls like an origami flower."
+    },
+    "evaporation": {
+      "word": "evaporation",
+      "syllables": "e·vap·o·ra·tion",
+      "pos": "n. 名詞",
+      "zh": "蒸發；揮發",
+      "explanation": "物理學名詞，指液體吸收熱能後轉化為氣態分子的過程。",
+      "example": "Rapid evaporation of volatile fuel can create dangerous pressure spikes in closed tanks."
+    },
+    "microgravity": {
+      "word": "microgravity",
+      "syllables": "mi·cro·grav·i·ty",
+      "pos": "n. 名詞",
+      "zh": "微重力；失重狀態",
+      "explanation": "指物體在軌道自由落體運動時所經歷的幾近無重力的環境條件。",
+      "example": "In microgravity, water does not flow downward but instead forms floating spheres."
+    },
+    "demonstration": {
+      "word": "demonstration",
+      "syllables": "dem·on·stra·tion",
+      "pos": "n. 名詞",
+      "zh": "驗證；示範測試",
+      "explanation": "指在真實環境中展示新科技可行性與效能的實驗性行動。",
+      "example": "NASA scheduled a technology demonstration to verify the durability of the heat shield."
+    },
+    "simulation": {
+      "word": "simulation",
+      "syllables": "sim·u·la·tion",
+      "pos": "n. 名詞",
+      "zh": "模擬；模擬實驗",
+      "explanation": "指透過電腦模型或受控環境重現真實世界物理條件的研究方法。",
+      "example": "Before the actual rocket launch, scientists performed a computer simulation of the flight path."
+    },
+    "milestone": {
+      "word": "milestone",
+      "syllables": "mile·stone",
+      "pos": "n. 名詞",
+      "zh": "里程碑；重大進展",
+      "explanation": "象徵專案或科學探索歷程中具有標誌性意義的關鍵階段。",
+      "example": "Successfully docking with the space station marked a tremendous milestone for the crew."
+    },
+    "foundation": {
+      "word": "foundation",
+      "syllables": "foun·da·tion",
+      "pos": "n. 名詞",
+      "zh": "基礎；基石",
+      "explanation": "指支撐後續理論、技術或工程架構發展的根本核心。",
+      "example": "Rigorous mathematics serves as the foundation of all orbital flight calculations."
+    },
+    "infrastructure": {
+      "word": "infrastructure",
+      "syllables": "in·fra·struc·ture",
+      "pos": "n. 名詞",
+      "zh": "基礎設施；基礎架構",
+      "explanation": "支援龐大體系或長期任務運作所需的基本硬體網絡與設施。",
+      "example": "Building an orbital infrastructure of refueling depots will revolutionize interplanetary transit."
+    },
+    "sustainable": {
+      "word": "sustainable",
+      "syllables": "sus·tain·a·ble",
+      "pos": "adj. 形容詞",
+      "zh": "可持續的；永續的",
+      "explanation": "指某種模式能長期維持且資源消耗合理、不致迅速耗竭的特質。",
+      "example": "Engineers strive to create a sustainable water recycling system on the lunar outpost."
+    },
+    "expedition": {
+      "word": "expedition",
+      "syllables": "ex·pe·di·tion",
+      "pos": "n. 名詞",
+      "zh": "遠征；探險考察",
+      "explanation": "指為了科學探索或特定目標而組織的長途、艱鉅的旅程。",
+      "example": "A crewed expedition to the red planet will demand years of meticulous preparation."
+    }
+  },
+  "quiz": [
+    {
+      "question": "1. What is the central idea of the article?",
+      "options": [
+        "A. NASA is developing orbital technology to store super-chilled rocket fuel and enable long-distance space missions.",
+        "B. Private rocket companies are competing fiercely to build commercial communication satellites in low Earth orbit.",
+        "C. Scientists have determined that liquid hydrogen is too perilous and volatile to be used in modern spacecraft.",
+        "D. Rocket Lab plans to establish an independent deep-space exploration colony on the surface of Mars."
+      ],
+      "answer": 0,
+      "explanation": "文章主要介紹 NASA 與民間企業合作推進 LOXSAT 任務，旨在測試軌道超低溫液體推進劑儲存技術，以建立未來的太空加油站與支援深空探索。"
+    },
+    {
+      "question": "2. According to paragraph 1, why is keeping liquid oxygen in space particularly difficult?",
+      "options": [
+        "A. Earth's magnetic field alters the molecular composition of the liquid fuel.",
+        "B. High-intensity cosmic radiation turns liquid propellants into solid ice crystals.",
+        "C. Intense sunlight heats the storage tanks, threatening to boil the liquid into gas.",
+        "D. Micro-meteoroids constantly puncture fuel tanks, draining the supply into the vacuum."
+      ],
+      "answer": 2,
+      "explanation": "第一段明確指出，在太空中無遮蔽的陽光直射下，燃料槽會迅速吸收輻射熱，導致極度低溫的液態氧沸騰成氣體，儲槽必須排氣以防破裂。"
+    },
+    {
+      "question": "3. Which word from paragraph 1 is closest in meaning to 'bottleneck' as used in the phrase 'To solve this critical bottleneck'?",
+      "options": [
+        "A. obstacle",
+        "B. pathway",
+        "C. liquid container",
+        "D. propulsion system"
+      ],
+      "answer": 0,
+      "explanation": "在文境中，「bottleneck」指的是阻礙深空探索發展的「瓶頸」或「障礙」，因此與 obstacle（障礙）意思最相近。"
+    },
+    {
+      "question": "4. What can be inferred about liquid behavior in microgravity based on paragraph 2?",
+      "options": [
+        "A. Liquids evaporate instantly the moment they enter a zero-gravity environment.",
+        "B. Without gravity to hold liquid down, measuring and transferring propellants becomes far more complex.",
+        "C. Liquids naturally freeze solid inside the storage tank due to zero atmospheric friction.",
+        "D. Surface tension completely prevents fuel from boiling even when exposed to intense heat."
+      ],
+      "answer": 1,
+      "explanation": "第二段提到在微重力環境下，沒有重力將流體固定在底部，表面張力會讓液體附著在槽壁上，使感測器讀數與流體輸送複雜化，可合理推論在微重力中測量與轉移液體更加困難。"
+    },
+    {
+      "question": "5. What is the primary organizational purpose of paragraph 4?",
+      "options": [
+        "A. To contrast the mechanical specifications of modern rockets with historical Apollo spacecraft.",
+        "B. To outline the specific schedule of Rocket Lab launches scheduled for the upcoming decade.",
+        "C. To connect the experimental satellite test to broader future applications in deep-space exploration.",
+        "D. To warn the scientific community about the dangerous financial costs of prolonged orbital missions."
+      ],
+      "answer": 2,
+      "explanation": "第四段作為結論段，著重說明 LOXSAT 測試成功後能為未來的軌道加油站奠定基礎，並串聯至探訪月球與火星等遠大深空探索藍圖。"
+    },
+    {
+      "question": "6. According to paragraph 4, what direct benefit would orbital refueling depots offer to future Mars expeditions?",
+      "options": [
+        "A. Spacecraft could launch with less fuel weight and top up in orbit rather than carrying round-trip fuel from Earth.",
+        "B. Astronauts would no longer require life-support oxygen tanks during interplanetary transit.",
+        "C. Spacecraft could travel faster than light by converting liquid oxygen into dark matter.",
+        "D. Fuel depots would eliminate the need for thermal insulation around cryogenic storage tanks."
+      ],
+      "answer": 0,
+      "explanation": "第四段指出，太空船不需在地面起飛時就攜帶整趟往返所需的所有沉重燃料，而是可以輕裝進入軌道後，在軌道燃料庫補給，大幅提升任務的可行性與經濟效益。"
+    }
+  ],
+  "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/f-c6767.jpg?w=2048",
+  "source_url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
+  "cloud_audio": {
+    "cloud_uk_male": {
+      "label": "🇬🇧 雲端真人級｜UK English Male (英式男主播)",
+      "title": "data/archive/audio/cloud_uk_male_title.mp3",
+      "paragraphs": [
+        "data/archive/audio/cloud_uk_male_p0.mp3",
+        "data/archive/audio/cloud_uk_male_p1.mp3",
+        "data/archive/audio/cloud_uk_male_p2.mp3",
+        "data/archive/audio/cloud_uk_male_p3.mp3"
+      ]
+    },
+    "cloud_us_male": {
+      "label": "🇺🇸 雲端真人級｜US English Male (美式男主播)",
+      "title": "data/archive/audio/cloud_us_male_title.mp3",
+      "paragraphs": [
+        "data/archive/audio/cloud_us_male_p0.mp3",
+        "data/archive/audio/cloud_us_male_p1.mp3",
+        "data/archive/audio/cloud_us_male_p2.mp3",
+        "data/archive/audio/cloud_us_male_p3.mp3"
+      ]
+    },
+    "cloud_uk_female": {
+      "label": "🇬🇧 雲端真人級｜UK English Female (英式女主播)",
+      "title": "data/archive/audio/cloud_uk_female_title.mp3",
+      "paragraphs": [
+        "data/archive/audio/cloud_uk_female_p0.mp3",
+        "data/archive/audio/cloud_uk_female_p1.mp3",
+        "data/archive/audio/cloud_uk_female_p2.mp3",
+        "data/archive/audio/cloud_uk_female_p3.mp3"
+      ]
+    },
+    "cloud_us_female": {
+      "label": "🇺🇸 雲端真人級｜US English Female (美式女主播)",
+      "title": "data/archive/audio/cloud_us_female_title.mp3",
+      "paragraphs": [
+        "data/archive/audio/cloud_us_female_p0.mp3",
+        "data/archive/audio/cloud_us_female_p1.mp3",
+        "data/archive/audio/cloud_us_female_p2.mp3",
+        "data/archive/audio/cloud_us_female_p3.mp3"
+      ]
+    }
+  }
+}
