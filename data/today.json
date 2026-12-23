@@ -1,205 +1,205 @@
 {
-  "selected_id": 10,
-  "date": "2026-12-22",
-  "category": "🔭 Space & Cosmos",
-  "level": "US Grade 7–8 (Lexile 1080L｜CEFR B2)",
-  "title": "Cosmic Conservation: How NASA Taught an Aging Moon Probe to Fly for Decades",
-  "title_zh": "太空節能奇蹟：NASA 如何讓老舊月球探測器憑單次油料翱翔數十年",
-  "image_caption": "NASA's Lunar Reconnaissance Orbiter continues mapping the Moon's cratered surface using innovative flight maneuvers that preserve precious fuel.（NASA 月球勘測軌道飛行器運用創新的飛行姿態控制技術節省珍貴燃料，持續繪製月球坑洞表面的精準地圖。）",
+  "selected_id": 4,
+  "date": "2026-12-23",
+  "category": "🚀 Space & Cosmos",
+  "level": "US Grade 7–8 (Lexile 1050L｜CEFR B2)",
+  "title": "Engineering Marvel: SpaceX Achieves Historic Double Catch of Starship Rocket",
+  "title_zh": "工程奇蹟！SpaceX 成功完成星艦火箭歷史性「雙重半空捕獲」",
+  "image_caption": "SpaceX's massive launch tower mechanical arms catch the Starship rocket mid-air during its test flight. SpaceX 龐大的發射塔機械臂於測試飛行中在半空中接住星艦火箭。",
   "paragraphs": [
     {
-      "en": "When NASA launched the Lunar Reconnaissance Orbiter (LRO) toward the Moon in 2009, engineers calculated that the robotic explorer would exhaust its fuel within just a few years. Orbiting a celestial body without an atmosphere requires delicate orbital adjustments to maintain stability against chaotic gravitational forces. Historically, executing these mandatory flight corrections demanded frequent bursts from onboard chemical thrusters, which steadily drained the spacecraft's finite supply of hydrazine propellant. However, through an ingenious operational breakthrough, NASA flight controllers have virtually eliminated the need to fire those thrusters for routine repositioning, transforming a mission once expected to be brief into a perpetual scientific sentinel.",
-      "zh": "當美國國家航空暨太空總署（NASA）於 2009 年將月球勘測軌道飛行器（LRO）送往月球時，工程師原先推算這艘機器人探測器在短短數年內就會耗盡燃料。在沒有大氣層的天體周圍運行，需要進行細微的軌道校正，以對抗混亂不均的重力干擾維持穩定。從歷史經驗來看，執行這些必要的飛行修正必須頻繁啟動機載化學推進器，從而持續消耗探測器內部有限的聯氨推進劑。然而，透過一項巧妙的航控突破，NASA 飛行工程師實際上消除了例行姿態調整對噴射推進器的依賴，將這項原先預期短暫的任務轉變為永恆的科學哨兵。"
+      "en": "In a monumental leap toward fully reusable space travel, aerospace engineers achieved a groundbreaking milestone when SpaceX successfully recovered both stages of its massive Starship rocket during Flight 16. As the enormous vehicle pierced through Earth's atmosphere, giant mechanical arms attached to the launch tower—affectionately nicknamed \"chopsticks\"—swiftly maneuvered to catch the returning upper stage mid-air. Having already secured the colossal Super Heavy booster minutes after liftoff, ground crews witnessed an unprecedented double recovery that shattered long-standing technological boundaries. This extraordinary demonstration proves that humanity is rapidly approaching an era where rockets can operate much like commercial airliners, landing safely to be refurbished and flown again within days.",
+      "zh": "在邁向全可重複使用太空旅行的重大飛躍中，當 SpaceX 於第 16 次飛行測試中成功回收巨型星艦（Starship）火箭的兩個分級時，航太工程師實現了突破性的里程碑。當巨大的載具穿透地球大氣層時，附著在發射塔上、被親切稱為「筷子」的巨型機械臂迅速移動，在半空中接住了返回的上層載具。在發射數分鐘後就已成功捕獲龐大的超重型助推器（Super Heavy booster）的情況下，地面團隊見證了前所未有的雙回收，打破了長期存在的技術障礙。這項非凡的演示證明，人類正迅速接近火箭能像民航機一樣運作的時代，能在降落後獲得整備並於數天內再次飛行。"
     },
     {
-      "en": "The innovative method revolves around exploiting alternative physics rather than relying on brute force propulsion. Spacecraft typically rely on rapidly spinning internal cylinders called reaction wheels, which generate rotational momentum to pivot scientific cameras toward intriguing lunar targets. Previously, as these electrical wheels absorbed dynamic forces over several orbits, they inevitably accumulated excess rotational velocity and reached their mechanical limits. Traditionally, operators had to ignite rocket engines to stabilize the probe while the spinning wheels decelerated, a costly procedure known as a momentum dump. By meticulously choreographing how the satellite interacts with subtle external forces, flight dynamics specialists discovered they could shed this built-in energy naturally without expending a single drop of precious propellant.",
-      "zh": "這項創新方法的核心在於利用替代的物理原理，而非依賴蠻力的推進引擎。太空船通常仰賴內部名為反作用輪的高速旋轉圓柱體，藉由產生角動量來旋轉機載科學相機，精準對準引人注目的月球目標。然而以往當這些電動輪在數個軌道週期中吸收動態力量時，往往會累積過多的旋轉速度並達到其機械極限。在傳統程序中，操作員必須點燃火箭引擎來穩定探測器，同時讓高速旋轉的反作用輪減速，這種耗費燃料的過程被稱為動量卸載。透過精心策劃人造衛星與微弱外力之間的交互作用，飛行力學專家發現探測器可以自然釋放這種多餘能量，完全無需消耗任何一滴珍貴的推進劑。"
+      "en": "Achieving this miraculous feat required sophisticated control systems capable of calculating complex aerodynamic adjustments in real time. As Starship descended from low Earth orbit, it endured scorching thermal energy that generated temperatures exceeding thousands of degrees. Engineers equipped the craft with durable heat shield tiles and autonomous steering flaps, allowing the vehicle to navigate precisely through turbulent atmospheric drag. Meanwhile, the rocket's advanced Raptor engines executed a critical belly-flop maneuver, transitioning the spacecraft from a horizontal glide into a vertical orientation just moments before touchdown. This intricate mechanical dance demanded absolute precision, as even a minor mathematical discrepancy could result in a catastrophic collision with the recovery superstructure.",
+      "zh": "要實現這項奇蹟般的壯舉，需要能即時計算複雜空氣動力學調整的精密控制系統。當星艦從低地球軌道下降時，它承受了高達數千度的灼熱熱能。工程師為這艘飛行器配備了耐用的隔熱瓦與自主轉向翼面，使其能在洶湧的大氣阻力中精準導航。同時，火箭先進的猛禽引擎（Raptor engines）執行了一項關鍵的腹企鵝式平飛翻轉（belly-flop maneuver），在著陸前幾刻將太空船從水平滑翔轉換為垂直方向。這種複雜的機械舞蹈需要絕對的精準度，因為即使是微小的數學偏差也可能導致與回收結構發生災難性碰撞。"
     },
     {
-      "en": "Developing this sustainable navigation strategy presented daunting mathematical challenges for the mission team at Goddard Space Flight Center. Flight controllers had to precisely predict how solar radiation pressure—the gentle physical push exerted by continuous streams of sunlight—would influence the spacecraft's massive solar arrays. If an orbital alignment miscalculated by even a fraction of a degree occurred, the delicate scientific sensors could suffer catastrophic exposure to blinding sunlight or drift irrecoverably off course. After executing rigorous computer simulations, engineers successfully verified that deliberate angling could harness external environmental conditions as a natural celestial brake, thereby safeguarding both sensitive optical instruments and remaining fuel reserves.",
-      "zh": "為戈達德太空飛行中心的任務團隊而言，制定這種永續的導航策略面臨著艱鉅的數學挑戰。飛行控制員必須精確預測太陽輻射壓——即源源不絕的太陽光粒子所施加的微弱物理推力——會如何影響探測器龐大的太陽能板矩陣。如果軌道排列出現即使僅有幾分之一度的微小誤差，脆弱的科學感測器就可能遭受強烈陽光的毀滅性直射，或是無可挽回地偏離預定航線。在執行嚴謹的電腦模擬驗證後，工程師成功證實刻意調整傾斜角度能將外在環境轉化為天然的天體煞車，從而保護了敏感的光學儀器與剩餘的燃料儲備。"
+      "en": "Despite the overwhelming success, perfecting this dual-capture technique presented immense engineering obstacles that took years of rigorous testing to overcome. Spacecraft designers had to formulate heat-resistant materials that could withstand multiple atmospheric re-entries without degrading structural integrity. Furthermore, controlling a two-hundred-foot tall vehicle as it plummets toward a stationary tower required cutting-edge algorithms capable of processing rapid atmospheric fluctuations. Aerospace researchers emphasized that while computer simulations provided essential preliminary data, physical flight tests were indispensable for understanding the unpredictable dynamics of hypersonic reentry. Each experimental iteration yielded vital telemetry data, enabling engineers to refine propulsion systems and optimize mechanical capture mechanisms.",
+      "zh": "儘管取得了巨大的成功，但要完善這種雙重捕獲技術仍面臨著龐大的工程障礙，需要多年的嚴格測試才能克服。太空船設計師必須調配出耐熱材料，使其能夠承受多次重返大氣層而不降低結構完整性。此外，要在兩百英尺高的載具急速墜向固定塔架時對其進行控制，需要能夠處理快速大氣波動的前沿演算機制。航太研究人員強調，雖然電腦模擬提供了不可或缺的初步數據，但實體飛行測試對於理解超音速重返時不可預測的動態至關重要。每一次實驗迭代都產生了關鍵的遙測數據，使工程師能夠改進推進系統並最佳化機械捕獲機制。"
     },
     {
-      "en": "This technical triumph carries monumental implications for the burgeoning era of deep-space exploration. By dramatically extending LRO's functional lifespan into the 2030s, scientists can continue gathering invaluable topographic data critical for selecting safe landing zones for upcoming crewed Artemis missions. Furthermore, the pioneering conservation technique establishes an invaluable template for future deep-space probes venturing toward destinations where refueling remains impossible. Rather than designing larger, heavier fuel tanks that inflate launch expenses, mission architects can now rely on sophisticated computational maneuvering, proving that human ingenuity can conquer profound logistical limitations across the cosmos.",
-      "zh": "這項技術上的勝利為蓬勃發展的深空探索時代帶來了深遠影響。藉由大幅將 LRO 的運作壽命延長至 2030 年代，科學家能夠持續蒐集寶貴的地形數據，這對於即將展開的阿提米絲載人登月任務挑選安全著陸點至關重要。此外，這種開創性的節能技術為未來前往無法補給燃料的目的地之深空探測器，樹立了極具價值的工程典範。任務設計師不再需要打造更大、更重且會推高發射成本的燃料箱，而是能夠仰賴精密先進的電腦力學調控，證明了人類的智慧足以克服橫跨浩瀚宇宙的嚴峻後勤限制。"
+      "en": "The successful recovery of both rocket stages represents a pivotal shift in modern space exploration, drastically lowering the financial barrier for extraterrestrial missions. Traditionally, multi-stage rockets were discarded after a single flight, casting millions of dollars worth of precision machinery into the ocean. By mastering complete reusability, scientists can now allocate resources toward ambitious scientific endeavors, including permanent lunar bases and deep-space missions to Mars. As aerospace technology continues to evolve at a breathtaking pace, this landmark achievement illuminates a future where interplanetary travel is no longer confined to science fiction, but rather an achievable scientific reality for future generations.",
+      "zh": "成功回收火箭的兩個分級代表了現代太空探索的關鍵轉變，大幅降低了外太空任務的財務門檻。傳統上，多級火箭在單次飛行後就會被丟棄，將價值數百萬美元的精密機械沉入大海。透過掌握完全的可重複使用性，科學家現在可以將資源分配給雄心勃勃的科學探索，包括永久性月球基地和前往火星的深空任務。隨著航太技術繼續以驚人的速度演進，這項具里程碑意義的成就照亮了一個未來：跨行星旅行不再局限於科幻小說，而是未來世代可以實現的科學現實。"
     }
   ],
   "vocabulary": {
-    "finite": {
-      "word": "finite",
-      "syllables": "fi·nite",
+    "monumental": {
+      "word": "monumental",
+      "syllables": "mon·u·men·tal",
       "pos": "adj. 形容詞",
-      "zh": "有限的",
-      "explanation": "在文指探測器搭載的燃料總量存在極限，無法無止境取用。",
-      "example": "Earth possesses a finite supply of clean freshwater that humanity must protect."
+      "zh": "極其重大的；里程碑式的",
+      "explanation": "形容具有極高歷史價值、重大意義或巨大影響力的創舉與事件。",
+      "example": "The discovery of electricity was a monumental achievement in human history."
     },
-    "propellant": {
-      "word": "propellant",
-      "syllables": "pro·pel·lant",
-      "pos": "n. 名詞",
-      "zh": "推進劑；火箭燃料",
-      "explanation": "指驅動火箭或太空船發動機噴射產生推力的化學燃料物質。",
-      "example": "The rocket stood on the launchpad while technicians carefully loaded liquid propellant."
-    },
-    "perpetual": {
-      "word": "perpetual",
-      "syllables": "per·pet·u·al",
+    "unprecedented": {
+      "word": "unprecedented",
+      "syllables": "un·prec·e·dent·ed",
       "pos": "adj. 形容詞",
-      "zh": "長期的；持續不休的",
-      "explanation": "形容探測器原本短暫的服役期，被成功延續為長久運作的守護狀態。",
-      "example": "Parts of Antarctica exist in perpetual darkness during the coldest winter months."
+      "zh": "史無前例的；前所未有的",
+      "explanation": "指過去從未發生過或出現過的情況，強調該創舉的獨特性。",
+      "example": "Scientists observed an unprecedented atmospheric event over the polar region."
     },
-    "momentum": {
-      "word": "momentum",
-      "syllables": "mo·men·tum",
+    "sophisticated": {
+      "word": "sophisticated",
+      "syllables": "so·phis·ti·cat·ed",
+      "pos": "adj. 形容詞",
+      "zh": "精密的；先進複雜的",
+      "explanation": "描述技術、系統或儀器高度發展、設計精巧且功能強大。",
+      "example": "Modern satellites rely on sophisticated sensors to monitor global weather patterns."
+    },
+    "scorching": {
+      "word": "scorching",
+      "syllables": "scorch·ing",
+      "pos": "adj. 形容詞",
+      "zh": "灼熱的；酷熱的",
+      "explanation": "指溫度極高以致能產生高熱燒灼效果的極端環境。",
+      "example": "Spacecraft must withstand scorching heat when re-entering Earth's atmosphere."
+    },
+    "discrepancy": {
+      "word": "discrepancy",
+      "syllables": "dis·crep·an·cy",
       "pos": "n. 名詞",
-      "zh": "動量",
-      "explanation": "物理學名詞，文中指旋轉輪累積的角動量，影響航天器的轉向與穩定。",
-      "example": "The rolling boulder gained tremendous momentum as it accelerated downhill."
+      "zh": "偏差；不一致",
+      "explanation": "指數據、計算結果或預測狀況與實際之間出現的微小誤差或不吻合。",
+      "example": "A minor discrepancy in navigation coordinates can cause a probe to miss its target."
     },
-    "accumulated": {
-      "word": "accumulate",
-      "syllables": "ac·cu·mu·late",
+    "catastrophic": {
+      "word": "catastrophic",
+      "syllables": "cat·a·stroph·ic",
+      "pos": "adj. 形容詞",
+      "zh": "災難性的；毀滅性的",
+      "explanation": "形容事件造成極為嚴重、無法挽回的損害或失敗。",
+      "example": "Engineers worked tirelessly to prevent a catastrophic failure during the launch."
+    },
+    "obstacles": {
+      "word": "obstacle",
+      "syllables": "ob·sta·cle",
+      "pos": "n. 名詞",
+      "zh": "障礙；難題",
+      "explanation": "指阻礙任務進展、使目標達成變得困難的技術挑戰或問題。",
+      "example": "The team faced many technical obstacles before successfully deploying the rover."
+    },
+    "degrading": {
+      "word": "degrade",
+      "syllables": "de·grade",
       "pos": "v. 動詞",
-      "zh": "累積；聚積",
-      "explanation": "指反作用輪在長時間吸收外力後，其轉速逐步增加並達到飽和。",
-      "example": "Snow accumulated rapidly along the mountain passes throughout the freezing night."
+      "zh": "降解；損耗品質",
+      "explanation": "指物質品質或結構完整性因嚴酷物理環境而逐漸下降受損。",
+      "example": "Extreme friction can cause the spacecraft's outer coating to degrade quickly."
     },
-    "choreographing": {
-      "word": "choreograph",
-      "syllables": "cho·re·o·graph",
+    "indispensable": {
+      "word": "indispensable",
+      "syllables": "in·dis·pen·sa·ble",
+      "pos": "adj. 形容詞",
+      "zh": "不可或缺的；必需的",
+      "explanation": "表示某事物極為重要，若缺乏它則無法成功達成目標。",
+      "example": "Physical flight tests are indispensable for verifying computer simulations."
+    },
+    "fluctuations": {
+      "word": "fluctuation",
+      "syllables": "fluc·tu·a·tion",
+      "pos": "n. 名詞",
+      "zh": "波動；起伏變化",
+      "explanation": "指大氣壓力、數值或狀況出現頻繁且不規律的快速起伏。",
+      "example": "Wind fluctuations can significantly affect the flight path of a descending rocket."
+    },
+    "pivotal": {
+      "word": "pivotal",
+      "syllables": "piv·ot·al",
+      "pos": "adj. 形容詞",
+      "zh": "關鍵的；決定性的",
+      "explanation": "形容對後續發展或長遠結果具有核心影響力的轉折點。",
+      "example": "This milestone marks a pivotal moment in the history of commercial space travel."
+    },
+    "endeavors": {
+      "word": "endeavor",
+      "syllables": "en·deav·or",
+      "pos": "n. 名詞",
+      "zh": "努力；雄心勃勃的事業",
+      "explanation": "指需要付出持續努力、智慧與資源才能實現的重大科學計畫。",
+      "example": "Exploring deep space requires international collaboration on scientific endeavors."
+    },
+    "illuminates": {
+      "word": "illuminate",
+      "syllables": "il·lu·mi·nate",
       "pos": "v. 動詞",
-      "zh": "精心編排；精密策劃",
-      "explanation": "比喻工程師如同編舞一般，無比精確地設計衛星的姿態角度與軌道飛行步調。",
-      "example": "Mission controllers are choreographing the rover's complex descent onto the Martian terrain."
-    },
-    "sustainable": {
-      "word": "sustainable",
-      "syllables": "sus·tain·a·ble",
-      "pos": "adj. 形容詞",
-      "zh": "永續的；能長期維持的",
-      "explanation": "指該導航技術能長年穩定運作而不耗盡資源的運作模式。",
-      "example": "Solar power offers a sustainable alternative to burning nonrenewable fossil fuels."
-    },
-    "daunting": {
-      "word": "daunting",
-      "syllables": "daunt·ing",
-      "pos": "adj. 形容詞",
-      "zh": "令人畏懼的；艱鉅的",
-      "explanation": "形容精準計算微小外力與角度控制時所面臨的龐大數學難題。",
-      "example": "Climbing Mount Everest remains a daunting endeavor even for veteran mountaineers."
-    },
-    "simulations": {
-      "word": "simulation",
-      "syllables": "sim·u·la·tion",
-      "pos": "n. 名詞",
-      "zh": "模擬測試",
-      "explanation": "指透過電腦軟體在虛擬環境中重複驗證太空軌道操作的科學方法。",
-      "example": "Pilots undergo rigorous flight simulations before operating commercial passenger jets."
-    },
-    "safeguarding": {
-      "word": "safeguard",
-      "syllables": "safe·guard",
-      "pos": "v. 動詞",
-      "zh": "保護；防衛",
-      "explanation": "說明這項技術既能維護精密儀器不被強光破壞，又能保全殘存燃料。",
-      "example": "Stringent laws play a vital role in safeguarding threatened wildlife habitats."
-    },
-    "burgeoning": {
-      "word": "burgeoning",
-      "syllables": "bur·geon·ing",
-      "pos": "adj. 形容詞",
-      "zh": "蓬勃發展的；迅速興起的",
-      "explanation": "用來形容當代各國與民間企業正如火如荼展開的新太空探索時代。",
-      "example": "The burgeoning commercial space industry is developing reusable launch vehicles."
-    },
-    "implications": {
-      "word": "implication",
-      "syllables": "im·pli·ca·tion",
-      "pos": "n. 名詞",
-      "zh": "深遠影響；意涵",
-      "explanation": "指該技術突破對未來各項深空探測架構與航太設計帶來的深刻改變。",
-      "example": "The discovery of subglacial water has profound implications for planetary science."
-    },
-    "ingenuity": {
-      "word": "ingenuity",
-      "syllables": "in·ge·nu·i·ty",
-      "pos": "n. 名詞",
-      "zh": "獨創性；精巧智慧",
-      "explanation": "強調科學家靈活運用物理法則以智取勝、解決浩瀚航太限制的創新能力。",
-      "example": "Human ingenuity allowed engineers to rescue the stranded submarine crew."
+      "zh": "照亮；啟發/指明",
+      "explanation": "文中比喻性地表示揭示或明確指出了未來的發展方向與前景。",
+      "example": "The new discovery illuminates future possibilities for renewable energy storage."
     }
   },
   "quiz": [
     {
       "question": "1. What is the central idea of the article?",
       "options": [
-        "A. NASA developed an innovative navigational technique that allows a lunar orbiter to conserve fuel and operate for decades.",
-        "B. Engineers have designed completely thruster-free rocket engines to replace chemical propellants on Artemis missions.",
-        "C. The Lunar Reconnaissance Orbiter has completed its mapping mission and will soon crash safely onto the Moon's surface.",
-        "D. Solar radiation pressure has caused catastrophic damage to the mechanical reaction wheels inside NASA spacecraft."
-      ],
-      "answer": 0,
-      "explanation": "全文主旨闡述 NASA 工程師透過巧妙利用自然物理力量（如太陽輻射壓），使月球勘測軌道飛行器近乎免除推進劑消耗，大幅延長數十年的任務壽命。"
-    },
-    {
-      "question": "2. According to paragraph 2, why did flight controllers historically have to fire rocket thrusters during routine operations?",
-      "options": [
-        "A. To generate electrical power for scientific instruments when flying through the Moon's shadow",
-        "B. To stabilize the spacecraft while decelerating reaction wheels that had accumulated excessive rotational speed",
-        "C. To blast away thick cosmic dust particles that constantly settled on the solar panels",
-        "D. To escape the Moon's gravitational pull and periodically return scientific samples to Earth"
+        "A. Commercial airliners are adopting space exploration technology to lower passenger travel costs.",
+        "B. SpaceX achieved an unprecedented milestone by successfully recovering both stages of its Starship rocket.",
+        "C. Computer simulations have completely replaced physical flight tests in modern aerospace engineering.",
+        "D. NASA announced plans to abandon deep-space missions to focus exclusively on Earth orbit satellites."
       ],
       "answer": 1,
-      "explanation": "根據第二段，過去反作用輪吸收外力累積角動量達極限時，控制員必須在旋轉輪減速時點燃火箭推進器以穩定探測器，此過程稱為動量卸載（momentum dump）。"
+      "explanation": "全文核心主旨講述 SpaceX 在第 16 次飛行中成功實現了星艦火箭兩個分級（Super Heavy 助推器與 Starship 上層載具）的半空回收，創下太空探索的里程碑。"
     },
     {
-      "question": "3. As used in paragraph 1, what does the word 'finite' most nearly mean?",
+      "question": "2. Which detail from paragraph 2 supports the claim that landing Starship required extreme precision?",
       "options": [
-        "A. Renewable and abundant",
-        "B. Highly dangerous and toxic",
-        "C. Limited in quantity",
-        "D. Invisible to observation"
-      ],
-      "answer": 2,
-      "explanation": "文中 'finite supply of hydrazine propellant' 意指探測器上所攜帶的聯氨燃料是「有限的、數量受限的」，對應選項 C (Limited in quantity)。"
-    },
-    {
-      "question": "4. What can be reasonably inferred from paragraph 3 regarding the calibration of the orbiter's solar arrays?",
-      "options": [
-        "A. Flight controllers prioritize capturing solar energy over protecting sensitive cameras from damage.",
-        "B. Slight mathematical miscalculations during alignment could bring catastrophic consequences to the spacecraft.",
-        "C. Sunlight delivers enough kinetic energy to knock heavy spacecraft entirely out of lunar orbit within minutes.",
-        "D. NASA completely abandons computer simulations in favor of trial-and-error testing in deep space."
+        "A. Starship traveled faster than any spacecraft previously constructed by humans.",
+        "B. Even a minor mathematical discrepancy could cause a catastrophic collision with the tower.",
+        "C. The mechanical arms were painted bright yellow so astronauts could see them clearly.",
+        "D. The Raptor engines were replaced with traditional jet engines just before touchdown."
       ],
       "answer": 1,
-      "explanation": "第三段指出「只要角度計算誤差達幾分之一度，脆弱的感測器就可能遭受強烈日光曝曬而損毀或偏離航線」，可合理推論校準工作極度嚴格，微小失誤都可能造成災難性後果。"
+      "explanation": "第二段明確指出「even a minor mathematical discrepancy could result in a catastrophic collision with the recovery superstructure」（微小的數學偏差也可能導致與回收結構發生災難性碰撞），支持了著陸過程需要絕對精準度的論點。"
     },
     {
-      "question": "5. What is the primary purpose of the fourth paragraph?",
+      "question": "3. What is the meaning of 'indispensable' as used in paragraph 3?",
       "options": [
-        "A. To detail the financial costs of designing larger fuel tanks for the commercial rocket industry",
-        "B. To argue that robotic probes should entirely replace human astronauts in future lunar exploration",
-        "C. To highlight the broader significance and future applications of the team's fuel-saving navigational breakthrough",
-        "D. To explain why the Lunar Reconnaissance Orbiter must be decommissioned before the Artemis mission begins"
+        "A. Extremely costly to purchase",
+        "B. Easily replaced by newer technology",
+        "C. Absolutely essential and necessary",
+        "D. Dangerous to perform during flight"
       ],
       "answer": 2,
-      "explanation": "第四段著重於總結該技術成就對未來深空探索、阿提米絲載人登月任務選址以及避免製造龐大沉重油箱等長遠影響與重要性。"
+      "explanation": "在第三段中，'indispensable' 用來形容實體飛行測試對於理解超音速重返動態是「絕對必要、不可或缺的」（absolutely essential and necessary）。"
     },
     {
-      "question": "6. According to the text, what direct cause allows the Lunar Reconnaissance Orbiter to shed rotational energy naturally without firing its thrusters?",
+      "question": "4. Based on paragraph 4, what can be inferred about rocket launches prior to this test flight?",
       "options": [
-        "A. Strategic angular adjustments that harness solar radiation pressure as an external environmental brake",
-        "B. Firing high-powered optical lasers directly toward the lunar surface to produce recoil",
-        "C. Deploying friction parachutes into the Moon's dense upper atmospheric layers",
-        "D. Increasing the speed of chemical combustion within the auxiliary propulsion chambers"
+        "A. Traditional rockets were significantly cheaper than re-usable space vehicles.",
+        "B. Multi-stage rockets were usually recovered by ocean ships without damage.",
+        "C. Rocket engines were built using fragile glass and ceramics.",
+        "D. Space exploration was far more expensive because rocket components were thrown away after one launch."
+      ],
+      "answer": 3,
+      "explanation": "第四段提到「Traditionally, multi-stage rockets were discarded after a single flight, casting millions of dollars worth of precision machinery into the ocean」，可推論過去的火箭在單次飛行後就被丟棄，導致太空探索成本極高。"
+    },
+    {
+      "question": "5. What is the primary purpose of paragraph 2 in the structure of the article?",
+      "options": [
+        "A. To compare SpaceX's financial profits with competitor space agencies.",
+        "B. To explain the complex aerodynamic processes and engineering mechanisms that made the recovery possible.",
+        "C. To critique the safety regulations imposed by aviation authorities.",
+        "D. To describe the personal backgrounds of the flight crew and engineers."
+      ],
+      "answer": 1,
+      "explanation": "第二段的結構目的在於解釋實現雙回收背後的科學與工程機制，包含即時空氣動力學調整、隔熱瓦、翼面控制及腹企鵝式翻轉（belly-flop maneuver）。"
+    },
+    {
+      "question": "6. According to the article, what is a direct outcome of achieving complete rocket reusability?",
+      "options": [
+        "A. Financial resources can be redirected toward ambitious goals like Moon bases and Mars missions.",
+        "B. Spacecraft will no longer require thermal heat shields during atmospheric re-entry.",
+        "C. Launch towers will no longer be necessary for future space travel.",
+        "D. Computer algorithms will no longer be needed to guide descending space vehicles."
       ],
       "answer": 0,
-      "explanation": "第三段與第二段指出，工程師透過精確調整太陽能板傾斜角度，引導太陽輻射壓（光粒子推力）作為天然煞車，使探測器自然釋放能量而無需消耗燃料。"
+      "explanation": "第四段明確指出，掌握完全可重複使用性後，科學家能大幅降低外太空任務門檻，將資源分配給建立永久月球基地與火星深空任務等雄心勃勃的科學探索。"
     }
   ],
-  "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/lro/Fuel%20Graph%202040.png?w=1228&#038;h=861&#038;fit=clip",
-  "source_url": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/",
+  "image_url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e7e1/live/01a34880-fe46-11f1-857b-116d6e26972c.jpg",
+  "source_url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
   "cloud_audio": {
     "cloud_uk_male": {
       "label": "🇬🇧 雲端真人級｜UK English Male (英式男主播)",
