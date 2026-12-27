@@ -1,197 +1,213 @@
 {
-  "selected_id": 13,
-  "date": "2026-12-25",
-  "category": "🧬 Science Frontier",
+  "selected_id": 8,
+  "date": "2026-12-27",
+  "category": "🔭 Space & Cosmos",
   "level": "US Grade 7–8 (Lexile 1050L｜CEFR B2)",
-  "title": "Stanford Scientists Discover a Surprising Seafood That May Reverse Signs of Aging",
-  "title_zh": "史丹佛科學家發現令人驚奇的海鮮，可能有助於逆轉老化跡象",
-  "image_caption": "A tiny sea creature floating in the ocean, holding the potential key to human brain rejuvenation and longevity. 一隻漂浮在海中的微小海洋生物，其體內可能蘊藏著人類大腦回春與長壽的關鍵密碼。",
+  "title": "Cosmic Siphon: Hubble Detects Host Star Stripping an Exoplanet's Atmosphere",
+  "title_zh": "宇宙吸管效應：哈伯望遠鏡目擊恆星磁場剝離系外行星大氣層",
+  "image_caption": "An artist's concept showing magnetic field lines siphoning gaseous atmospheric material from a close-orbiting exoplanet toward its parent star.（藝術概念圖展現磁力線將緊密公轉的系外行星氣體大氣層抽引至其母恆星。）",
   "paragraphs": [
     {
-      "en": "In a remarkable breakthrough that bridges marine biology and longevity research, scientists at Stanford University have identified a fascinating potential fountain of youth residing within humble sea squirts. These gelatinous, barrel-shaped marine invertebrates, often overlooked by casual beachgoers, harbor naturally occurring compounds known as plasmalogens. When researchers administered these unique lipid molecules to aged laboratory mice, they observed a staggering cascade of rejuvenating effects. The treatment successfully restored cognitive functions, diminished chronic brain inflammation, and even stimulated youthful hair growth, challenging our traditional understanding of biological aging and tissue degradation.",
-      "zh": "在一項結合海洋生物學與長壽研究的重大突破中，史丹佛大學的科學家們在不起眼的海鞘體內，找到了一個令人著迷的潛在青春之泉。這些膠狀、桶狀的海洋無脊椎動物經常被一般遊客忽略，但牠們體內卻含有稱為縮醛磷脂（plasmalogens）的天然化合物。當研究人員將這些獨特的脂質分子投給年邁的實驗小鼠時，他們觀察到了一連串驚人的回春效果。這項治療成功恢復了認知功能、減輕了大腦慢性發炎，甚至刺激了年輕的毛髮生長，挑戰了我們對生物老化與組織退化的傳統認知。"
+      "en": "Astronomers utilizing NASA’s iconic Hubble Space Telescope have captured a truly remarkable celestial phenomenon: a volatile host star actively stripping away the atmospheric layers of a close-orbiting exoplanet. Located hundreds of light-years from Earth, this dramatic cosmic interaction reveals how powerful magnetic field lines can siphon gaseous material directly toward a central star. While astrophysicists previously recognized that extreme ultraviolet radiation could induce gradual atmospheric erosion over time, this unprecedented discovery offers direct spectroscopic evidence of a magnetic funnel actively transferring planetary matter across millions of kilometers of space.",
+      "zh": "運用美國國家航空暨太空總署（NASA）標誌性的哈伯太空望遠鏡，天文學家捕捉到了一個極其罕見的天體現象：一顆不穩定的母恆星正在主動剝離一顆緊密公轉的系外行星的大氣層。這場發生在距離地球數百光年外的壯烈宇宙互動揭示了強大的磁力線如何像吸管般將氣體物質直接抽取並引導至中央恆星。儘管天體物理學家先前已知極端的紫外線輻射會隨時間推移引發漸進的大氣侵蝕，但這項前所未有的發現提供了直接的光譜證據，證實磁力通道正活躍地跨越數百萬公里的太空轉移行星物質。"
     },
     {
-      "en": "To fully comprehend the magnitude of this discovery, one must examine the specific biochemical mechanism at play. Plasmalogens are a specialized class of membrane phospholipids that are abundantly present in healthy human brain tissues but notoriously depleted as individuals grow older or suffer from neurodegenerative disorders. By supplementing the aged subjects with these vital compounds, the Stanford team effectively replenished the compromised cellular membranes within the central nervous system. This molecular intervention not only protected fragile neurons from oxidative stress but also reinstated efficient intercellular communication, thereby fostering an optimal environment for neurogenesis and cognitive recovery.",
-      "zh": "為了充分理解這項發現的重要性，我們必須檢視其中運作的特定生化機制。縮醛磷脂是一類特殊的膜磷脂，大量存在於健康的人腦組織中，但隨著人們年老或罹患神經退化性疾病而顯著減少。透過為年老的小鼠補充這些至關重要的化合物，史丹佛團隊有效地補充了中樞神經系統中受損的細胞膜。這項分子干預不僅保護了脆弱的神經元免受氧化壓力侵害，還恢復了高效的細胞間溝通，從而為神經新生和認知恢復營造了最佳環境。"
+      "en": "The complex physical mechanism driving this atmospheric decay involves dynamic electromagnetic interactions between the exoplanet and its stellar host. As the alien world continuously traverses its tight orbit, the star’s immense gravitational force combined with supersonic stellar winds exerts relentless pressure on the planet's outer gaseous envelope. Furthermore, intertwined magnetic field lines acting as invisible cosmic conduits funnel steady streams of ionized hydrogen directly toward the star's scorching outer surface. Consequently, this relentless transfer process steadily depletes the exoplanet's total mass, eventually transforming what was once a bloated gas giant into a bare, diminished planetary core over millions of years.",
+      "zh": "驅動這種大氣衰退的複雜物理機制涉及系外行星與其母恆星之間動態的電磁互動。當這顆異星世界在其緊密的軌道上持續運行時，恆星巨大的萬有引力結合超音速恆星風，對行星外層的氣體包層施加了持續不斷的壓力。此外，交織的磁力線充當著無形的宇宙管道，將源源不絕的電離氫氣直接輸送到恆星灼熱的外層表面。因此，這種持續不懈的轉移過程穩定地消耗著系外行星的總質量，最終在數百萬年的歲月中，將原本膨脹的氣體巨行星轉變成一顆裸露且縮小的行星核心。"
     },
     {
-      "en": "Despite the extraordinary promise of these laboratory findings, researchers emphasize that translating marine-derived compounds into safe, effective human therapeutics requires rigorous clinical validation. Sourcing sufficient quantities of plasmalogens sustainably without disrupting fragile marine ecosystems presents a formidable logistical challenge for biotechnologists. Furthermore, the metabolic pathways of mice do not always mirror human physiology precisely, meaning that forthcoming clinical trials must meticulously evaluate proper dosage, bioavailability, and potential adverse side effects before any anti-aging seafood supplement can hit the commercial market.",
-      "zh": "儘管這些實驗室發現展現了非凡的前景，研究人員仍強調，將海洋來源的化合物轉化為安全、有效的人類治療藥物，需要經過嚴格的臨床驗證。在不破壞脆弱海洋生態系統的情況下，以永續方式獲取足夠數量的縮醛磷脂，對生物技術學家來說是一項艱鉅的後勤挑戰。此外，小鼠的代謝途徑並不總是精確反映人類生理學，這意味著接下來的臨床試驗必須仔細評估適當劑量、生物可用性以及潛在的不良副作用，任何抗衰老海鮮補充劑才能進入商業市場。"
+      "en": "Detecting this intricate magnetic siphon presented formidable technical challenges for researchers, who relied heavily on Hubble’s specialized ultraviolet spectrograph. Measuring minute alterations in light frequencies absorbed by the escaping gas required precise calibration and sophisticated computer modeling to isolate from background noise. \"Observing this aggressive interaction provides invaluable insights into the structural evolution and ultimate survival of exoplanets,\" explained a lead astrophysicist involved in the study. The research team emphasized that understanding these extreme boundary conditions enables astronomers to accurately assess whether planets orbiting close to active stars can retain their protective atmospheres or inevitably succumb to atmospheric stripping.",
+      "zh": "探測這種複雜的磁場抽取現象對研究人員提出了相當艱巨的技術挑戰，他們高度仰賴哈伯望遠鏡專門的紫外線光譜儀。測量逃逸氣體所吸收的光頻率微小變化需要精確的校準和複雜的電腦模型，以將信號從背景雜訊中分離出來。「觀察這種劇烈的互動為系外行星的結構演化與最終存續提供了無價的洞察，」參與該研究的一位首席天體物理學家解釋道。研究團隊強調，理解這些極端的邊界條件使天文學家能夠精準評估靠近活躍恆星公轉的行星是否能夠保留其保護性大氣層，或者不可避免地屈服於大氣剝離。"
     },
     {
-      "en": "Ultimately, this investigation highlights the extraordinary wisdom of exploring biodiversity for answers to humanity's most persistent medical mysteries. As scientists continue to decode the hidden secrets of unassuming creatures like sea squirts, the boundary between science fiction and tangible medical reality begins to blur. Although humans may not achieve immortality through diet alone, harnessing these regenerative compounds represents a monumental stride toward extending healthspan. By preserving cognitive vitality and physical robustness well into advanced age, this research opens an exciting new frontier in preventive medicine and healthy aging.",
-      "zh": "歸根究底，這項研究凸顯了探索生物多樣性以尋找人類最棘手醫學謎題答案的非凡智慧。隨著科學家繼續解碼海鞘這類不起眼生物隱藏的祕密，科幻小說與具體醫療現實之間的界線開始模糊。儘管人類或許無法單靠飲食達到長生不老，但善用這些再生化合物，代表著在延長健康壽命方面邁出了巨大的一步。透過在晚年保持認知活力與身體強健，這項研究為預防醫學和健康老化開啟了一個令人興奮的新前沿。"
+      "en": "Ultimately, this pivotal discovery significantly enhances our broader understanding of planetary evolution throughout the Milky Way galaxy. By demonstrating how stellar magnetic forces can actively dictate a planet's physical destiny, scientists can refine theoretical models that predict atmospheric stability around diverse star systems. As next-generation observatories work in tandem with Hubble to investigate distant worlds, researchers anticipate determining whether magnetic siphoning represents an isolated cosmic anomaly or a widespread mechanism governing exoplanet survival across the universe.",
+      "zh": "最終，這項關鍵發現顯著增進了我們對整個銀河系中行星演化的宏觀理解。透過展示恆星磁力如何主動主導行星的物理命運，科學家可以修正預測不同恆星系統周圍大氣穩定性的理論模型。隨著下一代天文台與哈伯望遠鏡攜手合作調查遙遠的世界，研究人員期望能確定磁力抽取到底代表一種孤立的宇宙異常現象，還是主宰整個宇宙中系外行星存續的普遍機制。"
     }
   ],
   "vocabulary": {
-    "longevity": {
-      "word": "longevity",
-      "syllables": "lon·gev·i·ty",
-      "pos": "n. 名詞",
-      "zh": "長壽；壽命",
-      "explanation": "指生物能夠存活很長時間的狀態或屬性，在文中是用來探討如何透過科學研究延長人類健康的壽命。",
-      "example": "Scientists are continually studying genetic factors that contribute to human longevity and vitality."
+    "utilizing": {
+      "word": "utilize",
+      "syllables": "u·ti·lize",
+      "pos": "v. 動詞",
+      "zh": "利用；使用",
+      "explanation": "指為了特定目的或效益而有效使用資源、工具或方法。",
+      "example": "Scientists are utilizing advanced satellites to track global climate changes."
     },
-    "invertebrates": {
-      "word": "invertebrate",
-      "syllables": "in·ver·te·brate",
-      "pos": "n. 名詞 (複數)",
-      "zh": "無脊椎動物",
-      "explanation": "指體內沒有脊椎骨的動物群體，例如文中所提及的海鞘、昆蟲以及水母等生物。",
-      "example": "Marine invertebrates make up the vast majority of all animal species living in the ocean."
-    },
-    "compounds": {
-      "word": "compound",
-      "syllables": "com·pound",
-      "pos": "n. 名詞 (複數)",
-      "zh": "化合物；混合物",
-      "explanation": "由兩種或多種不同化學元素以固定比例結合而成的純物質，在文中指具有生物活性的分子。",
-      "example": "Certain plant compounds are frequently extracted for use in modern pharmaceutical drugs."
-    },
-    "rejuvenating": {
-      "word": "rejuvenate",
-      "syllables": "re·ju·ve·nate",
-      "pos": "v. 動詞 (現在分詞)",
-      "zh": "使恢復活力；使年輕化",
-      "explanation": "指讓衰老或疲憊的人事物重新獲得青春活力與機能，如同文中治療讓老鼠恢復年輕狀態。",
-      "example": "A restful night of sleep can deeply rejuvenate both your mind and exhausted body."
-    },
-    "cognitive": {
-      "word": "cognitive",
-      "syllables": "cog·ni·tive",
+    "volatile": {
+      "word": "volatile",
+      "syllables": "vol·a·tile",
       "pos": "adj. 形容詞",
-      "zh": "認知的；大腦思維的",
-      "explanation": "指大腦進行思考、學習、記憶、判斷與理解等心智活動的相關能力與歷程。",
-      "example": "Regular physical exercise is known to preserve cognitive function as people grow older."
+      "zh": "不穩定的；易變的",
+      "explanation": "形容事物或環境性質極不穩定、容易發生劇烈變化或引發反應。",
+      "example": "The volcano remains highly volatile, threatening to erupt at any moment."
     },
-    "degradation": {
-      "word": "degradation",
-      "syllables": "deg·ra·da·tion",
+    "phenomenon": {
+      "word": "phenomenon",
+      "syllables": "phe·nom·e·non",
       "pos": "n. 名詞",
-      "zh": "退化；惡化；降解",
-      "explanation": "指品質、結構或功能隨著時間推移而變差、受損或衰退的過程，在文中指生理或組織的老化。",
-      "example": "Environmental pollution accelerates the degradation of natural habitats around the globe."
+      "zh": "現象",
+      "explanation": "指在自然或社會中被觀察到、特別是值得研究的特殊事實或事件。",
+      "example": "The auroras visible in the night sky are a fascinating natural phenomenon."
     },
-    "magnitude": {
-      "word": "magnitude",
-      "syllables": "mag·ni·tude",
+    "siphon": {
+      "word": "siphon",
+      "syllables": "si·phon",
+      "pos": "v. 動詞",
+      "zh": "抽取；吸走",
+      "explanation": "指將液體或氣體（或資源）從一處連續抽引轉移至另一處。",
+      "example": "The specialized pump was designed to siphon water out of the flooded basement."
+    },
+    "erosion": {
+      "word": "erosion",
+      "syllables": "e·ro·sion",
       "pos": "n. 名詞",
-      "zh": "重大；規模；重要性",
-      "explanation": "指某事物的巨大程度、影響範圍或重要性，在文中用來強調這項科學發現的深遠意義。",
-      "example": "The scientists did not immediately realize the true magnitude of their breakthrough discovery."
+      "zh": "侵蝕；風化",
+      "explanation": "指表面物質被風、水或外力逐漸磨損、消耗或剝落的過程。",
+      "example": "Coastal erosion has significantly reduced the size of the sandy beach over decades."
     },
-    "depleted": {
+    "unprecedented": {
+      "word": "unprecedented",
+      "syllables": "un·prec·e·dent·ed",
+      "pos": "adj. 形容詞",
+      "zh": "史無前例的；前所未有的",
+      "explanation": "形容過去從未發生過、缺乏先例可循的創新或重大事件。",
+      "example": "The telescope captured images of unprecedented clarity, revealing distant galaxies."
+    },
+    "mechanism": {
+      "word": "mechanism",
+      "syllables": "mech·a·nism",
+      "pos": "n. 名詞",
+      "zh": "機制；原理",
+      "explanation": "指某一自然現象或系統運作背後的內部結構、過程或物理原理。",
+      "example": "Biologists studied the genetic mechanism that allows trees to withstand droughts."
+    },
+    "relentless": {
+      "word": "relentless",
+      "syllables": "re·lent·less",
+      "pos": "adj. 形容詞",
+      "zh": "持續不斷的；無情的",
+      "explanation": "形容某種力量、過程或行為毫不間斷、強度不減且不輕易妥協。",
+      "example": "The relentless heat wave caused severe water shortages throughout the region."
+    },
+    "depletes": {
       "word": "deplete",
       "syllables": "de·plete",
-      "pos": "v. 動詞 (過去分詞)",
-      "zh": "耗盡；大量減少",
-      "explanation": "指資源、儲備或體內物質因使用或老化而大量減少或枯竭的狀況。",
-      "example": "Intense physical training can quickly deplete your muscles' energy reserves."
+      "pos": "v. 動詞",
+      "zh": "耗盡；消耗",
+      "explanation": "指大幅減少或用盡某種資源、數量或儲備量的動態過程。",
+      "example": "Overfishing rapidly depletes the ocean's wild fish populations."
     },
-    "replenished": {
-      "word": "replenish",
-      "syllables": "re·plen·ish",
-      "pos": "v. 動詞 (過去式)",
-      "zh": "補充；把...再裝滿",
-      "explanation": "指將消耗掉或減少的資源、物資或營養成分重新補足，使其恢復到充足狀態。",
-      "example": "Hikers stopped by the fresh mountain stream to replenish their empty water bottles."
+    "formidable": {
+      "word": "formidable",
+      "syllables": "for·mi·da·ble",
+      "pos": "adj. 形容詞",
+      "zh": "艱巨的；令人敬畏的",
+      "explanation": "形容任務或障礙極具挑戰性，需要極大的努力或能力才能克服。",
+      "example": "Engineers faced a formidable challenge when designing a bridge over the deep canyon."
     },
-    "intervention": {
-      "word": "intervention",
-      "syllables": "in·ter·ven·tion",
+    "calibration": {
+      "word": "calibration",
+      "syllables": "cal·i·bra·tion",
       "pos": "n. 名詞",
-      "zh": "干預；介入治療",
-      "explanation": "為了改變某種進程、病情或狀況而採取的主動介入措施，在文中指分子層面的醫學治療。",
-      "example": "Early educational intervention can greatly help children with learning difficulties."
+      "zh": "校準；精確調整",
+      "explanation": "指對儀器或設備進行精確檢測與調整，以確保測量結果準確無誤。",
+      "example": "Regular calibration of laboratory sensors is essential for obtaining precise measurement data."
     },
-    "therapeutic": {
-      "word": "therapeutic",
-      "syllables": "ther·a·peu·tic",
-      "pos": "adj. 形容詞",
-      "zh": "治療的；有療效的",
-      "explanation": "指具有治癒疾病、舒緩身心或改善健康狀況等正面功效的藥物或療法。",
-      "example": "Painting and writing can have a profound therapeutic effect on emotional stress."
+    "inevitably": {
+      "word": "inevitably",
+      "syllables": "in·ev·i·ta·bly",
+      "pos": "adv. 副詞",
+      "zh": "不可避免地；必然地",
+      "explanation": "表示某種結果或趨勢在特定條件下勢必會發生，無法阻擋。",
+      "example": "Without proper maintenance, complex machinery will inevitably break down."
     },
-    "metabolic": {
-      "word": "metabolic",
-      "syllables": "met·a·bol·ic",
+    "pivotal": {
+      "word": "pivotal",
+      "syllables": "piv·ot·al",
       "pos": "adj. 形容詞",
-      "zh": "新陳代謝的",
-      "explanation": "指生物體內將食物轉化為能量以及處理化學物質的所有化學反應過程相關的事物。",
-      "example": "Eating smaller meals throughout the day can help keep your metabolic rate steady."
+      "zh": "關鍵性的；舉足輕重的",
+      "explanation": "形容某事具有決定性影響，能轉變後續發展的方向或結果。",
+      "example": "The discovery of antibiotics played a pivotal role in modern medical science."
+    },
+    "dictate": {
+      "word": "dictate",
+      "syllables": "dic·tate",
+      "pos": "v. 動詞",
+      "zh": "主導；決定",
+      "explanation": "指強烈影響、支配或決定某事物的發展規律、狀態或結果。",
+      "example": "Environmental conditions often dictate which plant species can successfully thrive."
     }
   },
   "quiz": [
     {
-      "question": "1. What is the central idea of this feature article?",
+      "question": "1. What is the main idea of the article?",
       "options": [
-        "A. Sea squirts are dangerous marine animals that cause severe neurodegenerative diseases.",
-        "B. Stanford scientists found that plasmalogens from sea squirts can help reverse signs of aging in mice.",
-        "C. Aging laboratory mice can learn to swim like marine invertebrates in deep ocean waters.",
-        "D. Commercial seafood companies have already started selling anti-aging supplements worldwide."
+        "A. NASA has launched a new space telescope to replace Hubble in monitoring alien stars.",
+        "B. Hubble has discovered evidence of a host star's magnetic field pulling atmosphere away from an exoplanet.",
+        "C. Scientists have confirmed that all exoplanets in close orbits quickly lose their protective atmosphere.",
+        "D. Astronomers found that magnetic fields prevent stars from emitting extreme ultraviolet radiation."
       ],
       "answer": 1,
-      "explanation": "正確答案是 B。文章主要報導史丹佛大學科學家發現海鞘中的縮醛磷脂能逆轉老鼠的老化跡象。選項 A、C 與 D 均與文本事實不符。"
+      "explanation": "全文核心旨在報導哈伯望遠鏡觀測到恆星磁場主動抽取系外行星大氣層的重大發現。"
     },
     {
-      "question": "2. According to the text, what specific effect did plasmalogen treatment have on aged laboratory mice?",
+      "question": "2. According to Paragraph 3, what instrument on Hubble was essential for detecting this phenomenon?",
       "options": [
-        "A. It caused complete memory loss and chronic brain inflammation.",
-        "B. It reduced hair growth and damaged cellular membranes.",
-        "C. It restored cognitive functions, reduced brain inflammation, and stimulated youthful hair growth.",
-        "D. It accelerated cellular degradation in the central nervous system."
+        "A. An infrared camera for measuring deep heat signatures.",
+        "B. A specialized ultraviolet spectrograph for capturing light frequency changes.",
+        "C. An optical mirror designed to magnify rocky planetary surfaces.",
+        "D. A high-energy gamma-ray sensor tracking cosmic radiation."
+      ],
+      "answer": 1,
+      "explanation": "第三段明確指出，研究人員高度仰賴哈伯的「專門紫外線光譜儀（ultraviolet spectrograph）」來捕捉逃逸氣體吸收光的微小頻率變化。"
+    },
+    {
+      "question": "3. Which word is closest in meaning to 'depletes' as used in Paragraph 2?",
+      "options": [
+        "A. Strengthens",
+        "B. Diminishes",
+        "C. Cools down",
+        "D. Expands"
+      ],
+      "answer": 1,
+      "explanation": "在第二段中，「depletes」意為「消耗；減少」，與「diminishes」（減少；使變小）意思最接近。"
+    },
+    {
+      "question": "4. What can be inferred about the future state of the exoplanet described in the text?",
+      "options": [
+        "A. It will gradually expand into a massive gas giant over the next few years.",
+        "B. It may eventually lose its outer gaseous layers and be reduced to a bare core.",
+        "C. It will push itself farther away from the star to protect its atmosphere.",
+        "D. It will absorb energy from the star to rebuild its magnetic protective field."
+      ],
+      "answer": 1,
+      "explanation": "第二段最後指出，這種持續轉移過程會穩定消耗行星總質量，最終可能在數百萬年中將其轉變成「裸露的行星核心（bare, diminished planetary core）」。"
+    },
+    {
+      "question": "5. What is the primary purpose of Paragraph 4?",
+      "options": [
+        "A. To criticize previous space missions for failing to detect magnetic fields.",
+        "B. To outline the specific technical specifications of Hubble's light sensors.",
+        "C. To explain the broader scientific impact of this discovery on planetary evolution models.",
+        "D. To announce the immediate retirement of the Hubble Space Telescope."
       ],
       "answer": 2,
-      "explanation": "正確答案是 C。根據第一段所述，給予老鼠這種化合物後，觀察到了恢復認知功能、減少大腦發炎以及刺激年輕毛髮生長的效果。"
+      "explanation": "第四段旨在說明這項關鍵發現對銀河系行星演化、理論模型修訂及未來觀測的宏觀科學價值與意義。"
     },
     {
-      "question": "3. In the second paragraph, what does the word 'depleted' most closely mean?",
+      "question": "6. According to the text, what causes gas to funnel from the exoplanet to the star?",
       "options": [
-        "A. Increased significantly",
-        "B. Exhausted or greatly reduced",
-        "C. Protected carefully",
-        "D. Recreated artificially"
-      ],
-      "answer": 1,
-      "explanation": "正確答案是 B。在文中提到這些化合物隨著年老而「depleted」，結合前後文可知是指隨著老化而大量消耗、減少或枯竭。"
-    },
-    {
-      "question": "4. Based on the third paragraph, why can scientists not immediately sell anti-aging seafood supplements to humans?",
-      "options": [
-        "A. Because sea squirts are extinct and impossible to find in the ocean.",
-        "B. Because mice physiology is identical to humans in every single way.",
-        "C. Because rigorous clinical trials are needed to ensure safety, proper dosage, and sustainable sourcing.",
-        "D. Because governments have banned all marine biology research worldwide."
-      ],
-      "answer": 2,
-      "explanation": "正確答案是 C。第三段提到需要進行嚴格的臨床試驗來評估安全性、劑量與生物可用性，同時永續採集也是一大挑戰。"
-    },
-    {
-      "question": "5. How is the text primarily structured to present its scientific findings?",
-      "options": [
-        "A. By listing chronological events from a scientist's personal diary.",
-        "B. By introducing a discovery, explaining its biochemical mechanism, addressing challenges, and concluding with global significance.",
-        "C. By debating whether seafood is better than vegetarian diets for teenagers.",
-        "D. By comparing sea squirts directly with computers and artificial intelligence."
-      ],
-      "answer": 1,
-      "explanation": "正確答案是 B。文章結構非常清晰：第一段引介突破性發現，第二段解釋生化機制，第三段討論研究挑戰與限制，第四段總結全球重要性與未來展望。"
-    },
-    {
-      "question": "6. What can be reasonably inferred about the future of anti-aging research from this article?",
-      "options": [
-        "A. Marine biodiversity holds hidden potential that may inspire revolutionary medical treatments.",
-        "B. Scientists will stop studying mice and focus entirely on ocean exploration.",
-        "C. Aging will be completely cured within the next month.",
-        "D. Dietary supplements from the ocean are guaranteed to make humans immortal."
+        "A. Intertwined magnetic field lines combined with gravitational and stellar forces.",
+        "B. Extreme friction caused by asteroids colliding with the planet's surface.",
+        "C. Rapid cooling of the planet's interior core pulling gas outwards.",
+        "D. Radio waves generated by neighboring planets pushing atmospheric matter."
       ],
       "answer": 0,
-      "explanation": "正確答案是 A。第四段指出探索生物多樣性能為醫學謎題找到答案，這暗示了海洋生物多樣性在未來醫療發展中蘊含巨大的潛力。"
+      "explanation": "第二段說明，恆星巨大的重力、超音速恆星風以及「交織的磁力線（intertwined magnetic field lines）」共同作用，將氣體抽取並輸送到恆星。"
     }
   ],
-  "image_url": "https://images.unsplash.com/photo-1474511320723-9a56873867b5?auto=format&fit=crop&w=1200&q=80",
-  "source_url": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
+  "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M84XT7P39CEM95KFQCGVY1CT.jpg?w=2048&#038;h=2048&#038;fit=clip",
+  "source_url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
   "cloud_audio": {
     "cloud_uk_male": {
       "label": "🇬🇧 雲端真人級｜UK English Male (英式男主播)",

@@ -1,0 +1,253 @@
+{
+  "selected_id": 8,
+  "date": "2026-12-27",
+  "category": "🔭 Space & Cosmos",
+  "level": "US Grade 7–8 (Lexile 1050L｜CEFR B2)",
+  "title": "Cosmic Siphon: Hubble Detects Host Star Stripping an Exoplanet's Atmosphere",
+  "title_zh": "宇宙吸管效應：哈伯望遠鏡目擊恆星磁場剝離系外行星大氣層",
+  "image_caption": "An artist's concept showing magnetic field lines siphoning gaseous atmospheric material from a close-orbiting exoplanet toward its parent star.（藝術概念圖展現磁力線將緊密公轉的系外行星氣體大氣層抽引至其母恆星。）",
+  "paragraphs": [
+    {
+      "en": "Astronomers utilizing NASA’s iconic Hubble Space Telescope have captured a truly remarkable celestial phenomenon: a volatile host star actively stripping away the atmospheric layers of a close-orbiting exoplanet. Located hundreds of light-years from Earth, this dramatic cosmic interaction reveals how powerful magnetic field lines can siphon gaseous material directly toward a central star. While astrophysicists previously recognized that extreme ultraviolet radiation could induce gradual atmospheric erosion over time, this unprecedented discovery offers direct spectroscopic evidence of a magnetic funnel actively transferring planetary matter across millions of kilometers of space.",
+      "zh": "運用美國國家航空暨太空總署（NASA）標誌性的哈伯太空望遠鏡，天文學家捕捉到了一個極其罕見的天體現象：一顆不穩定的母恆星正在主動剝離一顆緊密公轉的系外行星的大氣層。這場發生在距離地球數百光年外的壯烈宇宙互動揭示了強大的磁力線如何像吸管般將氣體物質直接抽取並引導至中央恆星。儘管天體物理學家先前已知極端的紫外線輻射會隨時間推移引發漸進的大氣侵蝕，但這項前所未有的發現提供了直接的光譜證據，證實磁力通道正活躍地跨越數百萬公里的太空轉移行星物質。"
+    },
+    {
+      "en": "The complex physical mechanism driving this atmospheric decay involves dynamic electromagnetic interactions between the exoplanet and its stellar host. As the alien world continuously traverses its tight orbit, the star’s immense gravitational force combined with supersonic stellar winds exerts relentless pressure on the planet's outer gaseous envelope. Furthermore, intertwined magnetic field lines acting as invisible cosmic conduits funnel steady streams of ionized hydrogen directly toward the star's scorching outer surface. Consequently, this relentless transfer process steadily depletes the exoplanet's total mass, eventually transforming what was once a bloated gas giant into a bare, diminished planetary core over millions of years.",
+      "zh": "驅動這種大氣衰退的複雜物理機制涉及系外行星與其母恆星之間動態的電磁互動。當這顆異星世界在其緊密的軌道上持續運行時，恆星巨大的萬有引力結合超音速恆星風，對行星外層的氣體包層施加了持續不斷的壓力。此外，交織的磁力線充當著無形的宇宙管道，將源源不絕的電離氫氣直接輸送到恆星灼熱的外層表面。因此，這種持續不懈的轉移過程穩定地消耗著系外行星的總質量，最終在數百萬年的歲月中，將原本膨脹的氣體巨行星轉變成一顆裸露且縮小的行星核心。"
+    },
+    {
+      "en": "Detecting this intricate magnetic siphon presented formidable technical challenges for researchers, who relied heavily on Hubble’s specialized ultraviolet spectrograph. Measuring minute alterations in light frequencies absorbed by the escaping gas required precise calibration and sophisticated computer modeling to isolate from background noise. \"Observing this aggressive interaction provides invaluable insights into the structural evolution and ultimate survival of exoplanets,\" explained a lead astrophysicist involved in the study. The research team emphasized that understanding these extreme boundary conditions enables astronomers to accurately assess whether planets orbiting close to active stars can retain their protective atmospheres or inevitably succumb to atmospheric stripping.",
+      "zh": "探測這種複雜的磁場抽取現象對研究人員提出了相當艱巨的技術挑戰，他們高度仰賴哈伯望遠鏡專門的紫外線光譜儀。測量逃逸氣體所吸收的光頻率微小變化需要精確的校準和複雜的電腦模型，以將信號從背景雜訊中分離出來。「觀察這種劇烈的互動為系外行星的結構演化與最終存續提供了無價的洞察，」參與該研究的一位首席天體物理學家解釋道。研究團隊強調，理解這些極端的邊界條件使天文學家能夠精準評估靠近活躍恆星公轉的行星是否能夠保留其保護性大氣層，或者不可避免地屈服於大氣剝離。"
+    },
+    {
+      "en": "Ultimately, this pivotal discovery significantly enhances our broader understanding of planetary evolution throughout the Milky Way galaxy. By demonstrating how stellar magnetic forces can actively dictate a planet's physical destiny, scientists can refine theoretical models that predict atmospheric stability around diverse star systems. As next-generation observatories work in tandem with Hubble to investigate distant worlds, researchers anticipate determining whether magnetic siphoning represents an isolated cosmic anomaly or a widespread mechanism governing exoplanet survival across the universe.",
+      "zh": "最終，這項關鍵發現顯著增進了我們對整個銀河系中行星演化的宏觀理解。透過展示恆星磁力如何主動主導行星的物理命運，科學家可以修正預測不同恆星系統周圍大氣穩定性的理論模型。隨著下一代天文台與哈伯望遠鏡攜手合作調查遙遠的世界，研究人員期望能確定磁力抽取到底代表一種孤立的宇宙異常現象，還是主宰整個宇宙中系外行星存續的普遍機制。"
+    }
+  ],
+  "vocabulary": {
+    "utilizing": {
+      "word": "utilize",
+      "syllables": "u·ti·lize",
+      "pos": "v. 動詞",
+      "zh": "利用；使用",
+      "explanation": "指為了特定目的或效益而有效使用資源、工具或方法。",
+      "example": "Scientists are utilizing advanced satellites to track global climate changes."
+    },
+    "volatile": {
+      "word": "volatile",
+      "syllables": "vol·a·tile",
+      "pos": "adj. 形容詞",
+      "zh": "不穩定的；易變的",
+      "explanation": "形容事物或環境性質極不穩定、容易發生劇烈變化或引發反應。",
+      "example": "The volcano remains highly volatile, threatening to erupt at any moment."
+    },
+    "phenomenon": {
+      "word": "phenomenon",
+      "syllables": "phe·nom·e·non",
+      "pos": "n. 名詞",
+      "zh": "現象",
+      "explanation": "指在自然或社會中被觀察到、特別是值得研究的特殊事實或事件。",
+      "example": "The auroras visible in the night sky are a fascinating natural phenomenon."
+    },
+    "siphon": {
+      "word": "siphon",
+      "syllables": "si·phon",
+      "pos": "v. 動詞",
+      "zh": "抽取；吸走",
+      "explanation": "指將液體或氣體（或資源）從一處連續抽引轉移至另一處。",
+      "example": "The specialized pump was designed to siphon water out of the flooded basement."
+    },
+    "erosion": {
+      "word": "erosion",
+      "syllables": "e·ro·sion",
+      "pos": "n. 名詞",
+      "zh": "侵蝕；風化",
+      "explanation": "指表面物質被風、水或外力逐漸磨損、消耗或剝落的過程。",
+      "example": "Coastal erosion has significantly reduced the size of the sandy beach over decades."
+    },
+    "unprecedented": {
+      "word": "unprecedented",
+      "syllables": "un·prec·e·dent·ed",
+      "pos": "adj. 形容詞",
+      "zh": "史無前例的；前所未有的",
+      "explanation": "形容過去從未發生過、缺乏先例可循的創新或重大事件。",
+      "example": "The telescope captured images of unprecedented clarity, revealing distant galaxies."
+    },
+    "mechanism": {
+      "word": "mechanism",
+      "syllables": "mech·a·nism",
+      "pos": "n. 名詞",
+      "zh": "機制；原理",
+      "explanation": "指某一自然現象或系統運作背後的內部結構、過程或物理原理。",
+      "example": "Biologists studied the genetic mechanism that allows trees to withstand droughts."
+    },
+    "relentless": {
+      "word": "relentless",
+      "syllables": "re·lent·less",
+      "pos": "adj. 形容詞",
+      "zh": "持續不斷的；無情的",
+      "explanation": "形容某種力量、過程或行為毫不間斷、強度不減且不輕易妥協。",
+      "example": "The relentless heat wave caused severe water shortages throughout the region."
+    },
+    "depletes": {
+      "word": "deplete",
+      "syllables": "de·plete",
+      "pos": "v. 動詞",
+      "zh": "耗盡；消耗",
+      "explanation": "指大幅減少或用盡某種資源、數量或儲備量的動態過程。",
+      "example": "Overfishing rapidly depletes the ocean's wild fish populations."
+    },
+    "formidable": {
+      "word": "formidable",
+      "syllables": "for·mi·da·ble",
+      "pos": "adj. 形容詞",
+      "zh": "艱巨的；令人敬畏的",
+      "explanation": "形容任務或障礙極具挑戰性，需要極大的努力或能力才能克服。",
+      "example": "Engineers faced a formidable challenge when designing a bridge over the deep canyon."
+    },
+    "calibration": {
+      "word": "calibration",
+      "syllables": "cal·i·bra·tion",
+      "pos": "n. 名詞",
+      "zh": "校準；精確調整",
+      "explanation": "指對儀器或設備進行精確檢測與調整，以確保測量結果準確無誤。",
+      "example": "Regular calibration of laboratory sensors is essential for obtaining precise measurement data."
+    },
+    "inevitably": {
+      "word": "inevitably",
+      "syllables": "in·ev·i·ta·bly",
+      "pos": "adv. 副詞",
+      "zh": "不可避免地；必然地",
+      "explanation": "表示某種結果或趨勢在特定條件下勢必會發生，無法阻擋。",
+      "example": "Without proper maintenance, complex machinery will inevitably break down."
+    },
+    "pivotal": {
+      "word": "pivotal",
+      "syllables": "piv·ot·al",
+      "pos": "adj. 形容詞",
+      "zh": "關鍵性的；舉足輕重的",
+      "explanation": "形容某事具有決定性影響，能轉變後續發展的方向或結果。",
+      "example": "The discovery of antibiotics played a pivotal role in modern medical science."
+    },
+    "dictate": {
+      "word": "dictate",
+      "syllables": "dic·tate",
+      "pos": "v. 動詞",
+      "zh": "主導；決定",
+      "explanation": "指強烈影響、支配或決定某事物的發展規律、狀態或結果。",
+      "example": "Environmental conditions often dictate which plant species can successfully thrive."
+    }
+  },
+  "quiz": [
+    {
+      "question": "1. What is the main idea of the article?",
+      "options": [
+        "A. NASA has launched a new space telescope to replace Hubble in monitoring alien stars.",
+        "B. Hubble has discovered evidence of a host star's magnetic field pulling atmosphere away from an exoplanet.",
+        "C. Scientists have confirmed that all exoplanets in close orbits quickly lose their protective atmosphere.",
+        "D. Astronomers found that magnetic fields prevent stars from emitting extreme ultraviolet radiation."
+      ],
+      "answer": 1,
+      "explanation": "全文核心旨在報導哈伯望遠鏡觀測到恆星磁場主動抽取系外行星大氣層的重大發現。"
+    },
+    {
+      "question": "2. According to Paragraph 3, what instrument on Hubble was essential for detecting this phenomenon?",
+      "options": [
+        "A. An infrared camera for measuring deep heat signatures.",
+        "B. A specialized ultraviolet spectrograph for capturing light frequency changes.",
+        "C. An optical mirror designed to magnify rocky planetary surfaces.",
+        "D. A high-energy gamma-ray sensor tracking cosmic radiation."
+      ],
+      "answer": 1,
+      "explanation": "第三段明確指出，研究人員高度仰賴哈伯的「專門紫外線光譜儀（ultraviolet spectrograph）」來捕捉逃逸氣體吸收光的微小頻率變化。"
+    },
+    {
+      "question": "3. Which word is closest in meaning to 'depletes' as used in Paragraph 2?",
+      "options": [
+        "A. Strengthens",
+        "B. Diminishes",
+        "C. Cools down",
+        "D. Expands"
+      ],
+      "answer": 1,
+      "explanation": "在第二段中，「depletes」意為「消耗；減少」，與「diminishes」（減少；使變小）意思最接近。"
+    },
+    {
+      "question": "4. What can be inferred about the future state of the exoplanet described in the text?",
+      "options": [
+        "A. It will gradually expand into a massive gas giant over the next few years.",
+        "B. It may eventually lose its outer gaseous layers and be reduced to a bare core.",
+        "C. It will push itself farther away from the star to protect its atmosphere.",
+        "D. It will absorb energy from the star to rebuild its magnetic protective field."
+      ],
+      "answer": 1,
+      "explanation": "第二段最後指出，這種持續轉移過程會穩定消耗行星總質量，最終可能在數百萬年中將其轉變成「裸露的行星核心（bare, diminished planetary core）」。"
+    },
+    {
+      "question": "5. What is the primary purpose of Paragraph 4?",
+      "options": [
+        "A. To criticize previous space missions for failing to detect magnetic fields.",
+        "B. To outline the specific technical specifications of Hubble's light sensors.",
+        "C. To explain the broader scientific impact of this discovery on planetary evolution models.",
+        "D. To announce the immediate retirement of the Hubble Space Telescope."
+      ],
+      "answer": 2,
+      "explanation": "第四段旨在說明這項關鍵發現對銀河系行星演化、理論模型修訂及未來觀測的宏觀科學價值與意義。"
+    },
+    {
+      "question": "6. According to the text, what causes gas to funnel from the exoplanet to the star?",
+      "options": [
+        "A. Intertwined magnetic field lines combined with gravitational and stellar forces.",
+        "B. Extreme friction caused by asteroids colliding with the planet's surface.",
+        "C. Rapid cooling of the planet's interior core pulling gas outwards.",
+        "D. Radio waves generated by neighboring planets pushing atmospheric matter."
+      ],
+      "answer": 0,
+      "explanation": "第二段說明，恆星巨大的重力、超音速恆星風以及「交織的磁力線（intertwined magnetic field lines）」共同作用，將氣體抽取並輸送到恆星。"
+    }
+  ],
+  "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M84XT7P39CEM95KFQCGVY1CT.jpg?w=2048&#038;h=2048&#038;fit=clip",
+  "source_url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+  "cloud_audio": {
+    "cloud_uk_male": {
+      "label": "🇬🇧 雲端真人級｜UK English Male (英式男主播)",
+      "title": "data/archive/audio/cloud_uk_male_title.mp3",
+      "paragraphs": [
+        "data/archive/audio/cloud_uk_male_p0.mp3",
+        "data/archive/audio/cloud_uk_male_p1.mp3",
+        "data/archive/audio/cloud_uk_male_p2.mp3",
+        "data/archive/audio/cloud_uk_male_p3.mp3"
+      ]
+    },
+    "cloud_us_male": {
+      "label": "🇺🇸 雲端真人級｜US English Male (美式男主播)",
+      "title": "data/archive/audio/cloud_us_male_title.mp3",
+      "paragraphs": [
+        "data/archive/audio/cloud_us_male_p0.mp3",
+        "data/archive/audio/cloud_us_male_p1.mp3",
+        "data/archive/audio/cloud_us_male_p2.mp3",
+        "data/archive/audio/cloud_us_male_p3.mp3"
+      ]
+    },
+    "cloud_uk_female": {
+      "label": "🇬🇧 雲端真人級｜UK English Female (英式女主播)",
+      "title": "data/archive/audio/cloud_uk_female_title.mp3",
+      "paragraphs": [
+        "data/archive/audio/cloud_uk_female_p0.mp3",
+        "data/archive/audio/cloud_uk_female_p1.mp3",
+        "data/archive/audio/cloud_uk_female_p2.mp3",
+        "data/archive/audio/cloud_uk_female_p3.mp3"
+      ]
+    },
+    "cloud_us_female": {
+      "label": "🇺🇸 雲端真人級｜US English Female (美式女主播)",
+      "title": "data/archive/audio/cloud_us_female_title.mp3",
+      "paragraphs": [
+        "data/archive/audio/cloud_us_female_p0.mp3",
+        "data/archive/audio/cloud_us_female_p1.mp3",
+        "data/archive/audio/cloud_us_female_p2.mp3",
+        "data/archive/audio/cloud_us_female_p3.mp3"
+      ]
+    }
+  }
+}
