@@ -1,205 +1,221 @@
 {
-  "selected_id": 2,
-  "date": "2026-12-31",
-  "category": "🌍 Planet & Wildlife",
+  "selected_id": 6,
+  "date": "2027-01-01",
+  "category": "🔭 Space & Cosmos",
   "level": "US Grade 7–8 (Lexile 1050L｜CEFR B2)",
-  "title": "Shrinking Shorelines: England’s Record Coastal Path Retreats Before the Ocean",
-  "title_zh": "退縮的海岸線：英國最長沿海步道在海洋侵蝕下被迫向內陸撤退",
-  "image_caption": "Heavy waves crash against eroding coastal cliffs along England's perimeter trail. 海浪猛烈拍打著英國環島步道沿線日益侵蝕的沿海懸崖。",
+  "title": "January Skywatching Spectacular: NASA Highlights Supermoons, Meteors, and Comets",
+  "title_zh": "一月夜空天文盛宴：美國航太總署揭示超級月亮、流星雨與彗星奇觀",
+  "image_caption": "A bright crescent Moon and Venus illuminate the dawn sky beside a glowing comet. 燦爛的微缺月與金星在黎明夜空中熠熠生輝，伴隨著閃耀的彗星身影。",
   "paragraphs": [
     {
-      "en": "Spanning nearly 2,700 miles around the British shoreline, the King Charles III England Coast Path stands as one of the world’s most ambitious continuous walking trails. However, this magnificent path faces a formidable opponent: the relentless power of the ocean. Local authorities have recently been compelled to execute emergency rerouting operations as massive sections of coastal cliffs crumble directly into the sea. Rather than attempting to permanently stabilize these shifting shorelines, conservationists are pioneering a strategy known as 'roll-back,' systematically shifting trail segments inland to accommodate unstoppable coastal erosion.",
-      "zh": "「查爾斯三世英格蘭海岸步道」綿延英國海岸線將近 2,700 英里，是全球最具野心的連續徒步步道之一。然而，這條壯麗的步道正面臨一個強大的對手：無情的海洋力量。由於巨型沿海懸崖崩塌並直接墜入大海，地方當局最近被迫執行緊急改道作業。保育人士並未企圖永久加固這些不斷變化的海岸線，而是率先採用一種稱為「滾動後退」的策略，系統性地將步道段落向內陸遷移，以因應無法阻擋的海岸侵蝕。"
+      "en": "As humankind steps into January 2027, the nocturnal canvas above offers an extraordinary celestial spectacle for stargazers across the globe. NASA astronomers have unveiled a breathtaking lineup of night-sky phenomena scheduled for the opening month of the year, transforming backyard observations into captivating science lessons. Skywatchers can anticipate a dazzling display featuring a brilliant planetary alignment of Venus and the crescent Moon, the annual peak of the Quadrantid meteor shower, and a rare opportunity to track Comet Encke as it weaves through the inner solar system. Anchoring these celestial highlights is the year's closest supermoon, an event where the lunar orb appears exceptionally luminous and noticeably enlarged against the dark cosmic expanse.",
+      "zh": "隨著人類步入 2027 年 1 月，頭頂上的夜空畫布為全球觀星者提供了一場非凡的天體盛宴。美國航太總署（NASA）的天文學家公開了今年開春首月一系列令人驚嘆的夜空現象，將後院的觀測活動轉化為引人入勝的科學課。觀星迷可以期待精彩紛呈的天象，包括金星與眉月璀璨的行星連珠、象限儀座流星雨的年度極大期，以及追蹤恩克彗星穿梭於內太陽系的難得機會。而在這些天體亮點中鼎鼎有名的，莫過於今年距離地球最近的「超級月亮」，在這場天象中，月球在漆黑浩瀚的宇宙背景襯托下，顯得格外明亮且體積明顯放大。"
     },
     {
-      "en": "The physical forces driving this rapid land loss stem from a combination of powerful wave action, unstable geology, and climate-accelerated sea level rise. When powerful ocean swells crash against the base of fragile chalk and clay cliffs, hydraulic action forces compressed air into minute fissures within the rock structure. Over time, this constant pressure creates severe undercutting, which ultimately causes massive shelf collapses. Furthermore, intense precipitation saturates the soil from above, increasing the weight of the cliffside and triggering catastrophic landslides. Consequently, paths that were safely situated several meters from the edge just months prior suddenly vanish into the churning surf below.",
-      "zh": "驅動這種快速土地流失的物理力量，源於強烈波浪作用、不穩定地質以及氣候變遷所加速的海平面上升。當強大的海洋湧浪拍打脆弱的白堊與粘土懸崖底部時，水力作用會將壓縮空氣強行推入岩石結構內微小的裂縫中。隨著時間推移，這種持續的壓力會造成嚴重的底部淘空，最終引發大規模的崖壁崩塌。此外，強降雨從上方使土壤飽和，增加了懸崖邊緣的重量並引發災難性土石流。結果，幾個月前還安全地位於距邊緣數公尺遠的步道，突然間便消失於下方翻騰的浪花之中。"
+      "en": "Understanding the orbital mechanics behind these events illuminates why January provides such a unique viewing opportunity. The Quadrantid meteor shower, known for its brief yet intense peak, occurs when Earth passes through the debris trail left behind by asteroid 2003 EH1. As these tiny cosmic particles collide with Earth's upper atmosphere at high velocities, friction heats the surrounding gas, generating brilliant streaks of light across the night sky. Meanwhile, the upcoming supermoon is a consequence of the Moon's elliptical orbit reaching perigee—its point of closest approach to Earth—which coincides precisely with its full phase. This orbital alignment enhances tidal forces on Earth while making the lunar surface appear approximately fourteen percent larger and thirty percent brighter than during its apogee, or furthest point.",
+      "zh": "瞭解這些天文事件背後的軌道力學，能讓我們明白為何 1 月能提供如此獨特的觀賞時機。象限儀座流星雨以其短暫卻強烈的極大期著稱，當地球穿過小行星 2003 EH1 留下的碎片軌跡時便會引發此現象。當這些微小的宇宙顆粒以極高速度與地球高層大氣發生碰撞時，摩擦力會加熱周圍氣體，在夜空中產生燦爛的光軌。與此同時，即將到來的超級月亮則是月球橢圓軌道到達「近地點」（即距離地球最近的一點）且恰好與滿月相位重合的結果。這種軌道對齊不僅增強了地球上的潮汐力，還使月球表面看起來比在「遠地點」（即距離地球最遠的一點）時大了大約 14%，亮度增加了 30%。"
     },
     {
-      "en": "Managing a shifting trail requires complex spatial planning and constant geological monitoring. Engineers and environmental scientists continuously evaluate satellite data and drone photography to anticipate where future failures will manifest. Instead of constructing costly concrete seawalls that often exacerbate erosion elsewhere along the shoreline, managers choose dynamic adaptation. Negotiating with landowners to relocate public paths across private agricultural fields presents significant logistical hurdles. Nevertheless, experts maintain that retreating gracefully remains the only sustainable option when confronting the dynamic strength of marine ecosystems.",
-      "zh": "管理一條會移動的步道需要複雜的空間規劃與持續的地質監測。工程師與環境科學家不斷評估衛星數據與無人機航照，以預測未來崩塌將在哪裡顯現。管理者選擇動態適應，而非建造昂貴且往往會加劇海岸線其他地方侵蝕的混凝土海堤。與土地所有者談判以將公眾步道遷移穿過私人農田，帶來了重大後勤障礙。然而專家堅持認為，在面對海洋生態系統的動態力量時，優雅地撤退仍是唯一永續的選擇。"
+      "en": "Observing these delicate celestial phenomena requires both precise timing and strategic planning, as urban light pollution and atmospheric interference frequently obscure faint cosmic targets. Astronomers emphasize that tracking Comet Encke presents a particular challenge because comets lose ice and volatile gases as they approach the Sun, creating unpredictable outgassing events that cause sudden changes in brightness. To assist amateur astronomers in navigating these obstacles, research teams suggest utilizing binocular magnification and identifying key reference landmarks, such as bright craters on the lunar surface or the brilliant beacon of Venus near the dawn horizon. These practical strategies enable novice observers to distinguish faint astronomical structures from surrounding atmospheric haze.",
+      "zh": "觀測這些精妙的天體現象既需要精準的時間掌握，也需要策略性的規劃，因為城市光害和天候大氣干擾經常會遮蔽微弱的宇宙目標。天文學家強調，追蹤恩克彗星構成了特別的挑戰，因為彗星在靠近太陽時會失去冰塊和揮發性氣體，產生不可預測的噴氣事件，從而導致亮度驟變。為了協助業餘天文学家克服這些障礙，研究團隊建議使用雙筒望遠鏡放大倍率，並確認關鍵的參考地標，例如月球表面明亮的撞擊坑或黎明地平線附近如明燈般的金星。這些實用策略能讓初學者從周圍的大氣薄霧中辨識出微弱的天體結構。"
     },
     {
-      "en": "The challenges unfolding along the English coastline reflect a global phenomenon as communities worldwide grapple with rising seas and shoreline retreat. From coastal highways in California to island nations in the Pacific, managing human infrastructure alongside changing landscapes has become an imperative priority. The ongoing adaptation of England’s coastal trail offers an educational benchmark for how humanity can harmoniously coexist with dynamic Earth processes. By accepting natural shoreline migration rather than resisting it, society demonstrates that flexibility and ecological foresight are essential tools for surviving on a rapidly changing planet.",
-      "zh": "英格蘭海岸線正在發生的挑戰反映了一種全球現象，世界各地的社區都在努力應對上升的海平面與海岸線退縮。從加州的海岸公路到太平洋的島國，在變化的地貌旁管理人類基礎設施已成為當務之急。英格蘭海岸步道的持續調適，為人類如何與動態的地球過程和諧共存提供了一個具教育意義的基準。透過接受自然的海岸線遷移而非盲目抵抗，社會證明了靈活性與生態遠見是生存於快速變化地球上的必備工具。"
+      "en": "Ultimately, these accessible astronomical events serve as a powerful reminder of our dynamic place within the cosmos, fostering global scientific curiosity across diverse communities. By encouraging students and citizen scientists to monitor celestial shifts, space agencies cultivate a broader appreciation for planetary science and orbital physics. As families step outside during chilly January evenings to gaze upward, they participate in a timeless human tradition of exploration and wonder. Whether tracing the swift path of a shooting star or analyzing the dramatic topographical features of a supermoon, skywatchers are witnessing the fundamental laws of gravity and motion in real time.",
+      "zh": "歸根結底，這些觸手可及的天文事件提醒著我們在動態宇宙中所處的位置，並在不同社群中培養全球性的科學好奇心。透過鼓勵學生和公民科學家監測天體變化，太空總署培育了人們對行星科學與軌道物理學更廣泛的欣賞。當家庭在寒烈的 1 月夜晚走到戶外仰望星空時，他們便參與了人類探索與驚奇的永恆傳統。無論是追蹤劃過夜空的流星軌跡，還是分析超級月亮的壯麗地形特徵，觀星者都在即時見證重力與運動的基本規律。"
     }
   ],
   "vocabulary": {
-    "formidable": {
-      "word": "formidable",
-      "syllables": "for·mi·da·ble",
+    "nocturnal": {
+      "word": "nocturnal",
+      "syllables": "noc·tur·nal",
       "pos": "adj. 形容詞",
-      "zh": "強大的；令人敬畏的",
-      "explanation": "形容力量或規模非常龐大，難以克服或應付。",
-      "example": "The mountain climbers faced a formidable wall of ice during the storm."
+      "zh": "夜間的",
+      "explanation": "指發生在夜晚或與夜晚相關的事物。文中用來形容夜晚的夜空畫布。",
+      "example": "Many nocturnal animals rely on keen senses to navigate through the dark forest."
     },
-    "relentless": {
-      "word": "relentless",
-      "syllables": "re·lent·less",
+    "celestial": {
+      "word": "celestial",
+      "syllables": "ce·les·tial",
       "pos": "adj. 形容詞",
-      "zh": "無情的；持續不斷的",
-      "explanation": "形容某種力量或行為不曾停止或減弱。",
-      "example": "The relentless rain flooded the low-lying areas of the village."
+      "zh": "天體的；天空的",
+      "explanation": "形容與外太空、天體（如行星、恆星）或天空相關的事物。",
+      "example": "Astronomers use optical telescopes to observe distant celestial bodies."
     },
-    "compelled": {
-      "word": "compelled",
-      "syllables": "com·pelled",
-      "pos": "v. 動詞 (過去分詞)",
-      "zh": "被迫；不得不",
-      "explanation": "指受到環境或力量所迫而必須採取行動。",
-      "example": "Due to safety concerns, the school was compelled to cancel the outdoor trip."
-    },
-    "permanently": {
-      "word": "permanently",
-      "syllables": "per·ma·nent·ly",
-      "pos": "adv. 副詞",
-      "zh": "永久地",
-      "explanation": "指狀態持續不變，長久維持下去。",
-      "example": "The historic building was permanently protected as a national landmark."
-    },
-    "fissures": {
-      "word": "fissure",
-      "syllables": "fis·sure",
+    "phenomena": {
+      "word": "phenomena",
+      "syllables": "phe·nom·e·na",
       "pos": "n. 名詞",
-      "zh": "裂縫；狹長的隙縫",
-      "explanation": "指岩石或地面因壓力而產生的細長裂痕。",
-      "example": "Water collected in the volcanic fissures and boiled into steam."
+      "zh": "現象（複數形）",
+      "explanation": "指可觀察到的事實或事件，單數形為 phenomenon。文中指各類天文景觀。",
+      "example": "Northern lights are spectacular natural phenomena seen near the polar regions."
     },
-    "catastrophic": {
-      "word": "catastrophic",
-      "syllables": "cat·a·stroph·ic",
+    "luminous": {
+      "word": "luminous",
+      "syllables": "lu·mi·nous",
       "pos": "adj. 形容詞",
-      "zh": "災難性的",
-      "explanation": "形容造成極其嚴重損害或毀滅的事件。",
-      "example": "The dam break caused a catastrophic flood that displaced thousands."
+      "zh": "發光的；夜光的",
+      "explanation": "指發出明亮光芒或在黑暗中清晰可見的事物。",
+      "example": "The fireflies created a luminous pathway along the edge of the quiet lake."
     },
-    "spatial": {
-      "word": "spatial",
-      "syllables": "spa·tial",
-      "pos": "adj. 形容詞",
-      "zh": "空間的",
-      "explanation": "與位置、區域或空間分佈相關的屬性。",
-      "example": "Urban planners analyze spatial patterns to design better bus routes."
+    "expanse": {
+      "word": "expanse",
+      "syllables": "ex·panse",
+      "pos": "n. 名詞",
+      "zh": "廣闊的區域；浩瀚",
+      "explanation": "指寬廣、連續開放的區域或空間，如夜空、大海或沙漠。",
+      "example": "The explorers gazed across the vast expanse of the icy landscape."
     },
-    "anticipate": {
-      "word": "anticipate",
-      "syllables": "an·tic·i·pate",
+    "illuminates": {
+      "word": "illuminate",
+      "syllables": "il·lu·mi·nate",
       "pos": "v. 動詞",
-      "zh": "預測；預期",
-      "explanation": "指事先察覺並為即將發生的事情做好準備。",
-      "example": "Meteorologists can anticipate major storms using modern satellite tech."
+      "zh": "闡明；照亮",
+      "explanation": "在文中文為「闡明、使清楚明白」的引申義，亦可用於指物理上的照亮。",
+      "example": "The teacher used a simple diagram to illuminate the principles of electricity."
     },
-    "manifest": {
-      "word": "manifest",
-      "syllables": "man·i·fest",
+    "velocities": {
+      "word": "velocity",
+      "syllables": "ve·loc·i·ty",
+      "pos": "n. 名詞",
+      "zh": "速度",
+      "explanation": "物理學中指物體在特定方向上的移動速度，複數形為 velocities。",
+      "example": "Spacecraft must reach incredibly high velocities to escape Earth's gravitational pull."
+    },
+    "coincides": {
+      "word": "coincide",
+      "syllables": "co·in·cide",
       "pos": "v. 動詞",
-      "zh": "顯現；表現出",
-      "explanation": "指隱蔽的變化或問題變得明顯可見。",
-      "example": "The stress in the structure began to manifest as visible cracks on the wall."
+      "zh": "同時發生；重合",
+      "explanation": "指兩個事件在時間或空間上剛好完全相同或同時進行。",
+      "example": "The school sports day coincides with the town's annual spring festival."
     },
-    "exacerbate": {
-      "word": "exacerbate",
-      "syllables": "ex·ac·er·bate",
+    "obscure": {
+      "word": "obscure",
+      "syllables": "ob·scure",
       "pos": "v. 動詞",
-      "zh": "使加劇；使惡化",
-      "explanation": "使原本就不良的情況或問題變得更加嚴重。",
-      "example": "Adding heavy traffic to narrow streets will only exacerbate the gridlock."
+      "zh": "遮蔽；使模糊",
+      "explanation": "指遮擋光線或視線，使物體難以看清或理解。",
+      "example": "Heavy clouds moved in quickly and began to obscure the mountain peak."
     },
-    "logistical": {
-      "word": "logistical",
-      "syllables": "lo·gis·ti·cal",
+    "volatile": {
+      "word": "volatile",
+      "syllables": "vol·a·tile",
       "pos": "adj. 形容詞",
-      "zh": "後勤的；組織協調的",
-      "explanation": "涉及複雜計畫、人員或資源運輸配置的細節。",
-      "example": "Delivering vaccines to remote villages presented massive logistical challenges."
+      "zh": "易揮發的；易變的",
+      "explanation": "指物質容易化為氣體揮發，或事物極易發生快速且不可預測的變化。",
+      "example": "Comets contain volatile compounds that evaporate as they approach the warm Sun."
     },
-    "imperative": {
-      "word": "imperative",
-      "syllables": "im·per·a·tive",
+    "unpredictable": {
+      "word": "unpredictable",
+      "syllables": "un·pre·dict·a·ble",
       "pos": "adj. 形容詞",
-      "zh": "極為重要的；必要的",
-      "explanation": "表示極度重要、必須立即處理或進行的事情。",
-      "example": "Reducing plastic pollution has become an imperative mission for coastal cities."
+      "zh": "不可預測的",
+      "explanation": "指無法事先預知或隨時間發生非預期變化的特性。",
+      "example": "The ocean weather proved unpredictable, changing from calm to stormy in minutes."
     },
-    "harmoniously": {
-      "word": "harmoniously",
-      "syllables": "har·mo·ni·ous·ly",
-      "pos": "adv. 副詞",
-      "zh": "和諧地；融洽地",
-      "explanation": "指不同事物配合良好、沒有衝突地並存。",
-      "example": "Architects tried to design modern buildings that coexisted harmoniously with nature."
+    "magnification": {
+      "word": "magnification",
+      "syllables": "mag·ni·fi·ca·tion",
+      "pos": "n. 名詞",
+      "zh": "放大率；放大",
+      "explanation": "指透過鏡片或儀器使物體影像看起來比實物更大的過程或程度。",
+      "example": "Under high magnification, tiny bacteria become visible to microscopic study."
+    },
+    "distinguish": {
+      "word": "distinguish",
+      "syllables": "dis·tin·guish",
+      "pos": "v. 動詞",
+      "zh": "辨識；區分",
+      "explanation": "指能辨認或區別出兩個或以上事物之間的差異。",
+      "example": "Experienced birdwatchers can easily distinguish different bird species by their calls."
+    },
+    "fostering": {
+      "word": "foster",
+      "syllables": "fos·ter",
+      "pos": "v. 動詞",
+      "zh": "培養；促進",
+      "explanation": "指鼓勵、促進特定思想、情感或關係的發展。",
+      "example": "Science fairs play a key role in fostering student interest in technology."
+    },
+    "fundamental": {
+      "word": "fundamental",
+      "syllables": "fun·da·men·tal",
+      "pos": "adj. 形容詞",
+      "zh": "基本的；根本的",
+      "explanation": "指構成核心基礎、不可或缺的法則或原則。",
+      "example": "Understanding atomic structure is fundamental to the study of chemistry."
     }
   },
   "quiz": [
     {
-      "question": "1. What is the central idea of the article?",
+      "question": "1. Which statement best encapsulates the central idea of the article?",
       "options": [
-        "A. Concrete seawalls are the most effective method for stopping ocean erosion in Britain.",
-        "B. England's long coastal path is being rerouted inland to dynamically adapt to inevitable shoreline erosion.",
-        "C. Landowners along the British coast are suing the government over public trail placement.",
-        "D. Global warming has completely destroyed the King Charles III England Coast Path."
+        "A. NASA plans to launch new satellites in January 2027 to monitor dangerous comets near Earth.",
+        "B. January 2027 presents an exceptional array of astronomical events that offer valuable scientific learning opportunities.",
+        "C. Urban light pollution has made it impossible for stargazers to observe any natural sky phenomena.",
+        "D. The Quadrantid meteor shower is the sole event driving public interest in planetary physics."
       ],
       "answer": 1,
-      "explanation": "全文核心旨在說明「查爾斯三世英格蘭海岸步道」因無情的海岸侵蝕，正採取「滾動後退」動態改道策略，向內陸遷移以因應海岸線變遷。"
+      "explanation": "全文重點介紹 2027 年 1 月即將出現的一系列豐富天象（超級月亮、流星雨、彗星、行星連珠），並說明這些天象對科學學習與全球觀星興趣的推進。"
     },
     {
-      "question": "2. Which piece of evidence best supports the claim that natural erosion along the coastal cliffs is severe and unpredictable?",
+      "question": "2. According to Paragraph 2, what specific orbital alignment creates a supermoon?",
       "options": [
-        "A. The path spans nearly 2,700 miles around the British shoreline.",
-        "B. Paths situated several meters from the edge just months prior suddenly vanish into the surf below.",
-        "C. Engineers use drone photography to plan routes across agricultural land.",
-        "D. Coastal highways in California are experiencing similar environmental challenges."
-      ],
-      "answer": 1,
-      "explanation": "文中第二段提到「幾個月前還安全地位於距邊緣數公尺遠的步道，突然間便消失於下方翻騰的浪花之中」，這直接證明了海岸侵蝕的劇烈與不可預測性。"
-    },
-    {
-      "question": "3. In paragraph 3, what does the word 'exacerbate' mean as used in the context of seawall construction?",
-      "options": [
-        "A. To permanently repair or strengthen a structure",
-        "B. To make a problem or negative condition worse",
-        "C. To prevent future natural disasters from happening",
-        "D. To measure the exact rate of coastal land loss"
-      ],
-      "answer": 1,
-      "explanation": "在第三段中，文中提到建造混凝土海堤「往往會加劇（exacerbate）海岸線其他地方的侵蝕」，因此 exacerbate 意為「使惡化、使加劇」。"
-    },
-    {
-      "question": "4. What can be inferred about the 'roll-back' strategy mentioned in the text?",
-      "options": [
-        "A. It relies on heavy engineering to stop the movement of ocean waves.",
-        "B. It accepts that nature will change the coastline and chooses long-term flexibility over resistance.",
-        "C. It requires closing the coastal path permanently to all human activity.",
-        "D. It is cheaper than negotiating path access with private agricultural landowners."
-      ],
-      "answer": 1,
-      "explanation": "根據文章最後一段與第一段， roll-back（滾動後退）策略代表接受海岸線自然遷移，選擇靈活性而非盲目抵抗，順應自然規律。"
-    },
-    {
-      "question": "5. What is the primary purpose of paragraph 4 in the overall structure of the text?",
-      "options": [
-        "A. To explain the geological chemistry of chalk and clay cliffs",
-        "B. To complain about the cost of satellite imagery and drone monitoring",
-        "C. To connect England's localized path adjustment to a global context of climate adaptation",
-        "D. To argue that human walking paths should be banned along all ocean coastlines"
+        "A. The Moon reaches its apogee while aligning directly with Venus and Mars.",
+        "B. Earth passes through the asteroid trail of 2003 EH1 during a solar eclipse.",
+        "C. The Moon reaches perigee at the exact time it enters its full moon phase.",
+        "D. The Sun's gravity pulls the Moon closer to the inner solar system."
       ],
       "answer": 2,
-      "explanation": "第四段將英格蘭海岸步道的案例提升到全球視角（提到加州公路與太平洋島國），說明人類社區如何透過靈活性與生態遠見與動態地球和諧共存。"
+      "explanation": "根據第二段內容，「超級月亮」是月球軌道到達「近地點（perigee）」且恰好與「滿月相位（full phase）」精準重合時產生的現象。"
     },
     {
-      "question": "6. According to paragraph 2, what combined causes lead to sudden shelf collapses along the cliffs?",
+      "question": "3. As used in Paragraph 2, what does the word 'coincides' most nearly mean?",
       "options": [
-        "A. Concrete seawalls, agricultural runoff, and heavy tourist walking traffic",
-        "B. Earthquakes beneath the ocean bed and high winds from winter storms",
-        "C. Hydraulic air pressure forced into rock fissures and heavy precipitation saturating upper soil",
-        "D. Drone activity, construction machinery, and rising coastal air temperatures"
+        "A. Collides violently with another object",
+        "B. Happens at the exact same time",
+        "C. Slowly fades into darkness",
+        "D. Changes direction unexpectedly"
       ],
-      "answer": 2,
-      "explanation": "第二段明確指出，浪濤的水力作用將壓縮空氣推入岩石隙縫產生淘空，加上強降雨使上方土壤飽和加重，兩者共同作用引發大規模崩塌。"
+      "answer": 1,
+      "explanation": "在文中，「coincides precisely with its full phase」意思是月球抵達近地點的時間「恰好與滿月相位同時發生」，因此「coincides」意思是「同時發生（Happens at the exact same time）」。"
+    },
+    {
+      "question": "4. What inference can be made about tracking Comet Encke based on the details in Paragraph 3?",
+      "options": [
+        "A. It requires specialized tracking because solar radiation causes unpredictable shifts in the comet's brightness.",
+        "B. It is easier to observe than the Moon because comets emit constant neon light.",
+        "C. It will only be visible to astronomers who use deep-space satellites.",
+        "D. It stays completely frozen and quiet as it passes close to the Sun."
+      ],
+      "answer": 0,
+      "explanation": "第三段提及彗星靠近太陽時會失去冰與揮發性氣體，引發不可預測的噴氣事件並導致亮度驟變，因此可推論追蹤它需要特別技巧與策略。"
+    },
+    {
+      "question": "5. What is the primary structural purpose of Paragraph 2 in the context of the article?",
+      "options": [
+        "A. To criticize city governments for failing to stop light pollution",
+        "B. To provide scientific mechanisms explaining how the highlighted events occur",
+        "C. To compare the history of NASA space launches across different decades",
+        "D. To list instructions on how to purchase high-powered optical equipment"
+      ],
+      "answer": 1,
+      "explanation": "第二段主要說明流星雨與超級月亮背後的「軌道力學與物理原理（scientific mechanisms）」，為前段提到的天象提供科學原理解釋。"
+    },
+    {
+      "question": "6. Based on the article, what causes the brilliant streaks of light during the Quadrantid meteor shower?",
+      "options": [
+        "A. Solar panels reflecting sunlight back into urban areas",
+        "B. Friction heating gas as asteroid debris collides with Earth's upper atmosphere",
+        "C. Gravitational pull from the Moon tearing small gases apart",
+        "D. Volatile explosions occurring on the surface of Venus"
+      ],
+      "answer": 1,
+      "explanation": "根據第二段：「As these tiny cosmic particles collide with Earth's upper atmosphere at high velocities, friction heats the surrounding gas, generating brilliant streaks of light...」可知光軌是由碎片高速碰撞大氣層產生摩擦加熱氣體所致。"
     }
   ],
-  "image_url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6d14/live/a1b81590-fd46-11f1-846a-eb263a05727a.jpg",
-  "source_url": "https://www.bbc.co.uk/news/articles/cmkggw51egl3o?at_medium=RSS&at_campaign=rss",
+  "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar-system/skywatching/2027/january/Quadrantid%20fireball_New%20Mexico_20200103_Mike%20Lewinski%20via%20Flickr_CC%20BY.jpg?w=2048&#038;h=2048&#038;fit=clip",
+  "source_url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
   "cloud_audio": {
     "cloud_uk_male": {
       "label": "🇬🇧 雲端真人級｜UK English Male (英式男主播)",
